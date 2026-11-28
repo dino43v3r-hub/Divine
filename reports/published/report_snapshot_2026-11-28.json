@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28",
+  "generated_at_utc": "2026-11-28T21:38:15Z",
+  "reader_role": "deaconess",
+  "lens": "repair",
+  "theologian": "Martin Luther",
+  "pattern_name": "Cross And Reversal Pattern",
+  "public_final_claim_count": 0,
+  "candidate_reference_count": 42,
+  "review_queue_count": 1030,
+  "strongest_routed_lane": "pattern_tests",
+  "strongest_routed_lane_count": 20,
+  "freshness_status": "2026-11-28 21:37 UTC",
+  "source_digest_date": "2026-11-28"
+}
