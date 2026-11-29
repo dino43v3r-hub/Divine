@@ -1,9 +1,9 @@
 Cloud Research Findings Report
 ==============================
 
-Updated: 2026-11-28T21:37:28.137810+00:00
-Total references: 15,812
-New references this run: 42
+Updated: 2026-11-29T21:42:58.868467+00:00
+Total references: 15,899
+New references this run: 87
 
 Guardrails
 ----------
@@ -17,7 +17,7 @@ Online Collection Status
 ------------------------
 - Online scholarly/indexed metadata returned from provider APIs this run.
 - Self-directed query modifiers used this run: primary source, counterargument.
-- Discovery pagination: rotating across 12 page(s) with run index 2,571, so repeated runs do not keep rereading page one.
+- Discovery pagination: rotating across 12 page(s) with run index 2,581, so repeated runs do not keep rereading page one.
 - Auto-import to local lane notes is enabled for up to 40 new candidate(s) per run. These notes are candidate notes, not human-reviewed evidence.
 - Free/keyless metadata providers available: Crossref, OpenAlex, Europe PMC, PubMed, Internet Archive, and arXiv for science/music queries.
 - OpenCitations DOI enrichment checked 25 stored DOI source(s) this run.
@@ -25,100 +25,99 @@ Online Collection Status
 - Tavily budget: 5/5 basic searches used today; 0 remaining.
 - Open-web candidates returned this run: 15.
 - Provider results returned this run:
-  - Crossref: 464
-  - Europe PMC: 117
-  - Internet Archive: 40
-  - OpenAlex: 238
-  - PubMed: 10
+  - Crossref: 465
+  - Europe PMC: 74
+  - Internet Archive: 50
+  - OpenAlex: 407
+  - PubMed: 23
   - Tavily Search: 15
   - arXiv: 50
 - Brand-new references added by provider:
-  - Crossref: 7
-  - OpenAlex: 29
-  - Tavily Search: 4
-  - arXiv: 2
+  - Crossref: 5
+  - OpenAlex: 74
+  - Tavily Search: 8
 - Total stored references by provider:
-  - Crossref: 5,240
+  - Crossref: 5,245
   - Europe PMC: 561
   - Internet Archive: 710
-  - OpenAlex: 7,752
+  - OpenAlex: 7,826
   - PubMed: 173
-  - Tavily Search: 1,118
+  - Tavily Search: 1,126
   - arXiv: 258
 
 Reference Tags
 --------------
-- art_beauty: 913
-- biblical_language_source_depth: 372
-- biblical_languages: 428
-- cultural_practice_patterns: 736
-- general_research_methods: 1,864
-- global_text_traditions: 663
-- history_memory: 825
-- holy_spirit_gifts_global: 519
-- interreligious_dream_testimony: 541
-- modern_literature_meaning: 713
-- music_math: 785
-- pattern_perception_divine_response: 633
-- podcast_testimony_patterns: 497
-- politics_justice: 769
-- psychology_patterns: 695
-- quantum_science_guardrails: 981
-- technology_ethics: 680
-- theologians_cross_era: 349
-- trinity: 776
-- unresolved_suffering: 655
-- video_teaching_patterns: 727
-- visual_media_patterns: 763
+- art_beauty: 917
+- biblical_language_source_depth: 377
+- biblical_languages: 434
+- cultural_practice_patterns: 740
+- general_research_methods: 1,881
+- global_text_traditions: 666
+- history_memory: 831
+- holy_spirit_gifts_global: 522
+- interreligious_dream_testimony: 543
+- modern_literature_meaning: 715
+- music_math: 787
+- pattern_perception_divine_response: 637
+- podcast_testimony_patterns: 502
+- politics_justice: 776
+- psychology_patterns: 697
+- quantum_science_guardrails: 982
+- technology_ethics: 683
+- theologians_cross_era: 350
+- trinity: 777
+- unresolved_suffering: 658
+- video_teaching_patterns: 730
+- visual_media_patterns: 770
 - world_language_source_sampling: 658
-- world_languages_translation: 610
+- world_languages_translation: 613
 
 Layer Routes
 ------------
-- all_texts: 3,990
-- biblical_languages: 894
-- cultural_inputs: 4,382
-- deep_sources: 5,035
-- history_inputs: 2,999
-- human_stories: 5,777
-- modern_literature: 1,562
-- music_notes: 785
-- other_religious_texts: 2,638
-- pattern_tests: 4,511
-- psychology_inputs: 4,029
-- research_documents: 2,602
-- research_documents/christian_sources: 1,069
-- theologians: 4,331
-- visual_art: 3,506
-- world_languages: 2,198
+- all_texts: 4,008
+- biblical_languages: 904
+- cultural_inputs: 4,410
+- deep_sources: 5,063
+- history_inputs: 3,023
+- human_stories: 5,813
+- modern_literature: 1,569
+- music_notes: 787
+- other_religious_texts: 2,647
+- pattern_tests: 4,534
+- psychology_inputs: 4,056
+- research_documents: 2,619
+- research_documents/christian_sources: 1,081
+- theologians: 4,351
+- visual_art: 3,524
+- world_languages: 2,212
 
 Layer Balance Watch
 -------------------
 - These layers are below 25% of the current largest layer count; prioritize direct source notes and targeted searches here:
-  - music_notes: 785
-  - biblical_languages: 894
-  - research_documents/christian_sources: 1,069
+  - music_notes: 787
+  - biblical_languages: 904
+  - research_documents/christian_sources: 1,081
 
 Quality Counts
 --------------
-- open web result: 1,118
+- open web result: 1,126
 - reference metadata: 700
-- scholarly metadata: 13,726
+- scholarly metadata: 13,805
 - scholarly preprint: 258
 - speculative-risk: 10
 
 Media Candidate Counts
 ----------------------
-- image: 524
-- podcast: 900
-- video: 969
+- image: 526
+- podcast: 906
+- video: 974
 
 Automated Evidence Counts
 -------------------------
 - do_not_strengthen_claim: 170
-- moderate_scholarly_candidate: 4,505
-- strong_scholarly_candidate: 10,165
-- weak_scholarly_candidate: 972
+- moderate_scholarly_candidate: 4,523
+- strong_scholarly_candidate: 10,226
+- weak_scholarly_candidate: 980
 
 Auto Review Approval Counts
 ---------------------------
@@ -126,270 +125,280 @@ Auto Review Approval Counts
 - Minimum score: 7
 - Open-web auto approval enabled: False
 - Warning-bearing source auto approval enabled: False
-- approved_for_review_queue: 12,314
-- not_auto_approved: 3,498
+- approved_for_review_queue: 12,381
+- not_auto_approved: 3,518
 
 New This Run By Tag
 -------------------
-- art_beauty: 2
-- cultural_practice_patterns: 2
-- general_research_methods: 3
-- history_memory: 2
-- music_math: 1
-- pattern_perception_divine_response: 1
-- podcast_testimony_patterns: 2
-- politics_justice: 1
-- quantum_science_guardrails: 4
-- trinity: 2
-- unresolved_suffering: 4
-- video_teaching_patterns: 2
-- visual_media_patterns: 6
-- world_language_source_sampling: 5
-- world_languages_translation: 5
+- art_beauty: 4
+- biblical_language_source_depth: 4
+- biblical_languages: 6
+- cultural_practice_patterns: 4
+- general_research_methods: 14
+- global_text_traditions: 3
+- history_memory: 6
+- holy_spirit_gifts_global: 3
+- interreligious_dream_testimony: 2
+- modern_literature_meaning: 1
+- music_math: 2
+- pattern_perception_divine_response: 4
+- podcast_testimony_patterns: 4
+- politics_justice: 7
+- psychology_patterns: 1
+- quantum_science_guardrails: 1
+- technology_ethics: 3
+- theologians_cross_era: 1
+- trinity: 1
+- unresolved_suffering: 3
+- video_teaching_patterns: 3
+- visual_media_patterns: 7
+- world_languages_translation: 3
 
 New This Run By Layer Route
 ---------------------------
-- all_texts: 10
-- biblical_languages: 2
-- cultural_inputs: 13
-- deep_sources: 14
-- history_inputs: 10
-- human_stories: 18
-- music_notes: 1
-- other_religious_texts: 5
-- pattern_tests: 20
-- psychology_inputs: 10
-- research_documents: 5
-- theologians: 8
-- visual_art: 11
-- world_languages: 12
+- all_texts: 17
+- biblical_languages: 10
+- cultural_inputs: 28
+- deep_sources: 25
+- history_inputs: 24
+- human_stories: 34
+- modern_literature: 6
+- music_notes: 2
+- other_religious_texts: 9
+- pattern_tests: 22
+- psychology_inputs: 25
+- research_documents: 15
+- research_documents/christian_sources: 11
+- theologians: 20
+- visual_art: 18
+- world_languages: 14
 
 New Media Candidates
 --------------------
-- image: 5
-- podcast: 2
-- video: 2
+- image: 2
+- podcast: 5
+- video: 5
 
 Newest Additions This Run
 ------------------------
-- Aspects of Dante’s theology of redemption: Eden, the Fall, and Christ in Dante with respect to Augustine (2011)
+- The Importance of the Doctrine of the Trinity in Reformed Theology (2018)
   Tags: trinity
-  Layer routes: theologians, research_documents
+  Layer routes: theologians, research_documents, history_inputs
   Source: OpenAlex | scholarly metadata
   Automated evidence: strong_scholarly_candidate (11)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: http://discovery.ucl.ac.uk/1207782/
-- A study of Matthew 8.16-17 : seeing Jesus' healing as the fulfilment of Isaiah 53.4a through narrative analysis (2017)
-  Tags: trinity
-  Layer routes: theologians, research_documents
+  URL: https://doi.org/10.24193/subbtref.63.2.03
+- The all-embracing frame: Distance in the trinitarian theology of Hans Urs von Balthasar (2015)
+  Tags: unresolved_suffering
+  Layer routes: pattern_tests, deep_sources, psychology_inputs, human_stories
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: strong_scholarly_candidate (11)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://epublications.marquette.edu/dissertations_mu/547
+- Hurting and Hiding: The Lived Experiences of Black Men Struggling with Same-Sex Attraction and Adherence to the Teachings and Beliefs of UK Black Majority Churches. (2018)
+  Tags: unresolved_suffering
+  Layer routes: pattern_tests, deep_sources, psychology_inputs, human_stories
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: moderate_scholarly_candidate (8)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: http://hdl.handle.net/10034/621141
+- A reading of the imagery of Lamentations / (2004)
+  Tags: unresolved_suffering
+  Layer routes: pattern_tests, deep_sources, psychology_inputs, human_stories, visual_art
+  Source: OpenAlex | scholarly metadata
+  Media candidate: image | review required before confidence change
+  Automated evidence: strong_scholarly_candidate (11)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://hdl.handle.net/20.500.14905/122792
+- Einstein, sacred science, and quantum leaps a comparative analysis of western science, Native science and quantum physics paradigm (2005)
+  Tags: quantum_science_guardrails
+  Layer routes: deep_sources, pattern_tests
   Source: OpenAlex | scholarly metadata
   Automated evidence: moderate_scholarly_candidate (9)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: http://hdl.handle.net/10034/620522
-- Chaucerian pathos (1992)
-  Tags: unresolved_suffering
-  Layer routes: pattern_tests, deep_sources, psychology_inputs, human_stories
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (10)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.18130/v3b059
-- Trauma, Lament, and the Bible: A Cross-Cultural Hermeneutic for Contemporary Crises (2026)
-  Tags: unresolved_suffering
-  Layer routes: pattern_tests, deep_sources, psychology_inputs, human_stories
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: http://ojs.unm.ac.id/pjss/article/view/89578
-- The Cross and the African Conscience: Reinterpreting Suffering, Power, and Deliverance Theology (2026)
-  Tags: unresolved_suffering
-  Layer routes: pattern_tests, deep_sources, psychology_inputs, human_stories
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.83855/ojmhc.oncx3wicasmlbi6fmozm
-- Between the 'Politics of mysticism' and the 'Mysticism of politics': Implications of the universal call to holiness within the Roman Catholic tradition (2009)
-  Tags: unresolved_suffering
-  Layer routes: pattern_tests, deep_sources, psychology_inputs, human_stories
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (10)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://researchbank.acu.edu.au/theses/293
-- Quantum Weiss-Weinstein bounds for quantum metrology (2015)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests
-  Source: arXiv | scholarly preprint
-  Automated evidence: moderate_scholarly_candidate (7)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: http://arxiv.org/abs/1511.08974v2
-- ProjectQ: An Open Source Software Framework for Quantum Computing (2016)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests, world_languages
-  Source: arXiv | scholarly preprint
-  Automated evidence: moderate_scholarly_candidate (7)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: http://arxiv.org/abs/1612.08091v2
-- Doing Science: Methods and Philosophy (2021)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (10)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.31234/osf.io/yegvs
-- An overview of the quantum cognition research program (2025)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.3758/s13423-025-02675-9
-- Tonal Consonance and Critical Bandwidth (1965)
+  URL: https://hdl.handle.net/10133/253
+- The Foundational Role of the Divergent Harmonic Series in Mathematics and Music — E8 Intelligence Research (2026)
   Tags: music_math
   Layer routes: music_notes, deep_sources
   Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (14)
+  Automated evidence: strong_scholarly_candidate (10)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.1121/1.1909741
-- Luck and Oppression (2011)
+  URL: https://doi.org/10.5281/zenodo.24360613
+- Etudes on the Philosophy of Music (2024)
+  Tags: music_math
+  Layer routes: music_notes, deep_sources
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: strong_scholarly_candidate (12)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://doi.org/10.1007/978-3-031-63965-4
+- Christ and the Common Life: Political Theology and the Case for Democracy (2022)
+  Tags: politics_justice
+  Layer routes: cultural_inputs, history_inputs
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: strong_scholarly_candidate (11)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://doi.org/10.51644/xmjp7645
+- Positioning sexual justice within social work teaching on human rights: countering contemporary sexuality oppression (2024)
   Tags: politics_justice
   Layer routes: cultural_inputs, history_inputs
   Source: OpenAlex | scholarly metadata
   Automated evidence: strong_scholarly_candidate (12)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.1007/s10677-010-9260-9
-- The Beauty of Color and Its Divine Meaning Taking the Medieval Clothing Art for Example (2016)
-  Tags: art_beauty
-  Layer routes: visual_art, cultural_inputs
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (10)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.2991/icadce-16.2016.32
-- The Symbols of Eternal Return and the Eternal Return of Symbols in Freidrich Nietzsche's Also Sprach Zarathustra (2015)
-  Tags: art_beauty
-  Layer routes: visual_art, cultural_inputs
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: moderate_scholarly_candidate (9)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: http://hdl.handle.net/10315/30058
-- Understanding Iconography: A method to allow Rich Picture Interpretation to improve (2013)
-  Tags: visual_media_patterns
-  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Media candidate: image | review required before confidence change
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://napier-repository.worktribe.com/output/181168
-- The Singing Meatballs: Religious Discourse, Social Crisis, And Personal Transformation In The Art Of Sister Mary Corita Kent (2026)
-  Tags: visual_media_patterns
-  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests
+  URL: https://doi.org/10.1080/02615479.2024.2358821
+- Religion, Social Inequality, and the Moral Imagination: Constructing a Justice-Oriented Civic Vision (2026)
+  Tags: politics_justice
+  Layer routes: cultural_inputs, history_inputs
   Source: OpenAlex | scholarly metadata
   Automated evidence: strong_scholarly_candidate (11)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.47998/ikad.1996302
-- Outrageous: Defending the art of free expression (2021)
-  Tags: visual_media_patterns
-  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.1177/2336825x211064760
-- The Desire to See Otherwise: Using Photography to Introduce Visual Activism in the Norwegian Lower Secondary English Subject (2026)
-  Tags: visual_media_patterns
-  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Media candidate: image | review required before confidence change
-  Automated evidence: moderate_scholarly_candidate (8)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://hdl.handle.net/11250/5549995
-- The Routledge Companion to Global Photographies (2024)
-  Tags: visual_media_patterns
-  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Media candidate: image | review required before confidence change
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: http://dx.doi.org/10.4324/9781003368328
-- The politics of looking:: photography and memory in (post-)dictatorship Argentina (2004)
-  Tags: visual_media_patterns
-  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests, history_inputs
-  Source: OpenAlex | scholarly metadata
-  Media candidate: image | review required before confidence change
-  Automated evidence: moderate_scholarly_candidate (9)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: http://etheses.dur.ac.uk/3016/
-- Antibody // Traumatic Entanglement, Eco-Poethics, and Speculative Horror as Survivor Futurisms (2021)
-  Tags: podcast_testimony_patterns
-  Layer routes: human_stories, psychology_inputs, theologians, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Media candidate: podcast | review required before confidence change
-  Automated evidence: moderate_scholarly_candidate (8)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://unbscholar.lib.unb.ca/handle/1882/37300
-- “BEING WITH GOD”: PRAYER BIOGRAPHIES, MYSTICISM IN OLD AGE, AND COMPASSIONATE LOVE AMONG OLDER JESUITS (2024)
-  Tags: podcast_testimony_patterns
-  Layer routes: human_stories, psychology_inputs, theologians, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Media candidate: podcast | review required before confidence change
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://digitalcommons.unomaha.edu/gerontologystudent/1
-- Four Artworks on the Theory and Practice of Citizenship (2026)
-  Tags: video_teaching_patterns
-  Layer routes: theologians, human_stories, cultural_inputs, pattern_tests, visual_art
-  Source: OpenAlex | scholarly metadata
-  Media candidate: video | review required before confidence change
-  Automated evidence: moderate_scholarly_candidate (8)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://hdl.handle.net/20.500.14721/39631
-- Ethical Formation: The Theological Virtues (2016)
-  Tags: video_teaching_patterns
-  Layer routes: theologians, human_stories, cultural_inputs, pattern_tests
-  Source: Crossref | scholarly metadata
-  Media candidate: video | review required before confidence change
-  Automated evidence: strong_scholarly_candidate (10)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://doi.org/10.1007/978-3-319-42667-9_7
-- The Routledge Companion to Literature and Trauma (2020)
-  Tags: history_memory
-  Layer routes: history_inputs, theologians, psychology_inputs
+  URL: https://doi.org/10.35629/9467-14115864
+- The end of law and other miracles: On the limitations of apocalyptic political theologies (2024)
+  Tags: politics_justice
+  Layer routes: cultural_inputs, history_inputs
   Source: OpenAlex | scholarly metadata
   Automated evidence: strong_scholarly_candidate (13)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.4324/9781351025225
-- Proclaiming and Embodying Peace in Pacifist Japan: a Reformed Church Perspective (2024)
-  Tags: history_memory
-  Layer routes: history_inputs, theologians
+  URL: https://doi.org/10.1080/0039338x.2024.2406747
+- The politics of virtue: animals, theology and abortion. (1991)
+  Tags: politics_justice
+  Layer routes: cultural_inputs, history_inputs
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: moderate_scholarly_candidate (9)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://pubmed.ncbi.nlm.nih.gov/11659497
+- Simple Readers (Mis)Reading Profound Matter in English: The Lollard Heresy of Reading and its Effects on English Vernacular Theological Writing in the Late Fourteenth and Fifteenth Centuries (2012)
+  Tags: politics_justice
+  Layer routes: cultural_inputs, history_inputs
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: moderate_scholarly_candidate (9)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: http://hdl.handle.net/10222/15807
+- Co-wives in context: Muslim women�s lived experiences of polygyny and intersectional justice in Cape Town (2025)
+  Tags: politics_justice
+  Layer routes: cultural_inputs, history_inputs, human_stories
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: moderate_scholarly_candidate (8)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://hdl.handle.net/10566/24453
+- An examination of the Tree of Life and Tree of Knowledge In Irish Christian art and iconography (2016)
+  Tags: art_beauty
+  Layer routes: visual_art, cultural_inputs
+  Source: OpenAlex | scholarly metadata
+  Media candidate: image | review required before confidence change
+  Automated evidence: strong_scholarly_candidate (10)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: http://hdl.handle.net/10379/6231
+- Korean Han and the Postcolonial Afterlives of "The Beauty of Sorrow" (2017)
+  Tags: art_beauty
+  Layer routes: visual_art, cultural_inputs
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: strong_scholarly_candidate (14)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://doi.org/10.1353/ks.2017.0026
+- ISLAMIC ART AND ARCHITECTURE: THE INTERSECTION OF THEOLOGY, CULTURE, AND AESTHETICS IN THE MUSLIM WORLD (2026)
+  Tags: art_beauty
+  Layer routes: visual_art, cultural_inputs, other_religious_texts
   Source: OpenAlex | scholarly metadata
   Automated evidence: strong_scholarly_candidate (12)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.54195/ef18835
-- Introduction: The Sacred in the Secular in European Literature (2018)
-  Tags: world_languages_translation
-  Layer routes: world_languages, all_texts
+  URL: https://doi.org/10.70177/jnis.v3i1.3462
+- Moral facts and scientific fiction: 19th century theological reactions to Darwinism in Germany (2005)
+  Tags: art_beauty
+  Layer routes: visual_art, cultural_inputs, modern_literature
   Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (10)
+  Automated evidence: strong_scholarly_candidate (11)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: http://dx.doi.org/10.59860/wph.i5881a6
-- The Impact of Translation on Sacred Literature | Religion and Literature Class Notes (n.d.)
-  Tags: world_languages_translation
-  Layer routes: world_languages, all_texts
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
+  URL: https://researchonline.lse.ac.uk/id/eprint/22544/1/0405Kleeberg.pdf
+- Conclusion: Retrieving the Counter-Archive Beyond Yugoslavia (2020)
+  Tags: visual_media_patterns
+  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests
+  Source: Crossref | scholarly metadata
+  Automated evidence: moderate_scholarly_candidate (9)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://doi.org/10.1515/9783110682069-006
+- A counter-history of art (1997)
+  Tags: visual_media_patterns
+  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests, history_inputs
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: moderate_scholarly_candidate (8)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://researchportal.murdoch.edu.au/esploro/outputs/doctoral/A-counter-history-of-art/991005542394307891
+- The Art of Hegel’s Aesthetics: Hegelian Philosophy and the Perspectives of Art History (2018)
+  Tags: visual_media_patterns
+  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests, history_inputs
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: strong_scholarly_candidate (13)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://doi.org/10.30965/9783846762851
+- Spirituality and Quality of Life: An Empirical-theological Exploration among Filipino Migrants in the Netherlands (2006)
+  Tags: visual_media_patterns
+  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests, all_texts
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: moderate_scholarly_candidate (8)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: http://hdl.handle.net/2066/39489
+- God, Master of Arts: On the Relation between Art and Religion (2007)
+  Tags: visual_media_patterns
+  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: strong_scholarly_candidate (12)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://doi.org/10.1080/15665399.2007.10819950
+- Books on the border land : a Mennonite woman's memoir of reading and remembering the sacred (2010)
+  Tags: visual_media_patterns
+  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests, modern_literature
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: moderate_scholarly_candidate (9)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: http://hdl.handle.net/10464/3067
+- THE PROMISE OF THE INDEX IN CONTEMPORARY DOCUMENTARY PERFORMANCE (2018)
+  Tags: visual_media_patterns
+  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests
+  Source: OpenAlex | scholarly metadata
+  Media candidate: video | review required before confidence change
+  Automated evidence: strong_scholarly_candidate (12)
   Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://fiveable.me/religion-literature/unit-2/impact-translation-sacred-literature/study-guide/YxJV57nt1oNYcAOg
-- (PDF) Doubting BDAG on Doubt: A Lexical Examination of διακρίνω and its Theological Ramifications (n.d.)
-  Tags: world_languages_translation
-  Layer routes: world_languages, all_texts, history_inputs, biblical_languages, deep_sources
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (6)
+  URL: https://doi.org/10.7146/nja.v27i55-56.110753
+- Past in Common (2023)
+  Tags: podcast_testimony_patterns
+  Layer routes: human_stories, psychology_inputs, theologians, pattern_tests
+  Source: OpenAlex | scholarly metadata
+  Media candidate: podcast | review required before confidence change
+  Automated evidence: strong_scholarly_candidate (12)
   Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://www.academia.edu/37884019/Doubting_BDAG_on_Doubt_A_Lexical_Examination_of_%CE%B4%CE%B9%CE%B1%CE%BA%CF%81%CE%AF%CE%BD%CF%89_and_its_Theological_Ramifications
-- ANCIENT TRANSLATIONS AND REVIEWS OF THE HOLY SCRIPTURES IN THE GREEK LANGUAGE. CONTRIBUTION TO THE HISTORY OF BIBLICAL TRANSLATIONS (n.d.)
-  Tags: world_languages_translation
-  Layer routes: world_languages, all_texts, history_inputs, biblical_languages
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
+  URL: https://doi.org/10.4324/9781003231097-6
+- The use of Appreciative Inquiry to change theological understandings of secular work in an Independent Pentecostal Church setting (2025)
+  Tags: podcast_testimony_patterns
+  Layer routes: human_stories, psychology_inputs, theologians, pattern_tests
+  Source: OpenAlex | scholarly metadata
+  Media candidate: podcast | review required before confidence change
+  Automated evidence: strong_scholarly_candidate (10)
   Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://journals.azbuki.bg/foreignlanguages/ancient-translations-and-reviews-of-the-holy-scriptures-in-the-greek-language-contribution-to-the-history-of-biblical-translations/view
+  URL: https://ray.yorksj.ac.uk/id/eprint/14236/1/The%20use%20of%20Appreciative%20Inquiry%20to%20change%20theological%20understandings%20of%20secular%20work%20in%20an%20Independent%20Pentecostal%20Church%20setting.pdf
+- Introduction: Bearing Magnifcent Witness (2026)
+  Tags: podcast_testimony_patterns
+  Layer routes: human_stories, psychology_inputs, theologians, pattern_tests
+  Source: OpenAlex | scholarly metadata
+  Media candidate: podcast | review required before confidence change
+  Automated evidence: strong_scholarly_candidate (11)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://doi.org/10.55476/001c.165842
+- Stewarding Privilege: Transitioning to Millennial Leadership in Christian Family Foundations (2020)
+  Tags: podcast_testimony_patterns
+  Layer routes: human_stories, psychology_inputs, theologians, pattern_tests
+  Source: OpenAlex | scholarly metadata
+  Media candidate: podcast | review required before confidence change
+  Automated evidence: strong_scholarly_candidate (12)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://digitalcommons.georgefox.edu/dmin/385
+- Medicalisation of sadness, depression and spiritual distress (2015)
+  Tags: video_teaching_patterns
+  Layer routes: theologians, human_stories, cultural_inputs, pattern_tests, all_texts
+  Source: OpenAlex | scholarly metadata
+  Media candidate: video | review required before confidence change
+  Automated evidence: strong_scholarly_candidate (11)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://discovery.ucl.ac.uk/id/eprint/1461034/
 
 Recent Candidate Sources
 ------------------------
@@ -621,5 +630,4 @@ Recent Candidate Sources
 
 Collector Errors
 ----------------
-- search_europe_pmc failed for podcast_testimony_patterns: The read operation timed out
-- search_openalex failed for biblical_languages: HTTP Error 429: Too Many Requests
+- search_europe_pmc failed for politics_justice: The read operation timed out

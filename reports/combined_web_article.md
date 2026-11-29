@@ -2,7 +2,7 @@
 
 _A GitHub-readable article drawn from the generated reports._
 
-Generated: `2026-11-28 21:38 UTC`
+Generated: `2026-11-29 21:44 UTC`
 
 ## How To Read This Page
 
@@ -1233,72 +1233,72 @@ Backend: Media assets now enter the index through captions, transcripts, sidecar
 
 Corpus Summary
 --------------
-- Indexed documents: 6150
-- Indexed text documents: 6150
+- Indexed documents: 6189
+- Indexed text documents: 6189
 - Indexed media assets: 0
-- Graph nodes: 6131
-- Graph edges: 36552
+- Graph nodes: 6170
+- Graph edges: 36757
 - Multimodal assets needing review: {}
 
 Reviewer: Where is the strongest reviewed-note weight right now?
-Backend: theologians (1120 notes), cultural_inputs (889 notes), research_documents (847 notes), world_languages (664 notes).
+Backend: theologians (1123 notes), cultural_inputs (896 notes), research_documents (856 notes), world_languages (665 notes).
 
 Reviewer: Which leading patterns are showing up most often?
 Backend: Image Of God Pattern (11), Trinity-As-Behavior Pattern (9), Cross And Reversal Pattern (8), Creation-To-Consciousness Pattern (8), Providence And Contingency Pattern (8).
 
 Reviewer: Which review rules are most visible?
-Backend: practical_use (6118), counter_reading (6106), evidence (6047), machine_label_boundary (5978).
+Backend: practical_use (6157), counter_reading (6145), evidence (6086), machine_label_boundary (6017).
 
 Lane Coverage
 -------------
 Backend: Here is the lane map. High counts are invitations to review more carefully, not permission to overclaim.
-- all_texts: 264 documents; 519 declared reviewed notes
-- biblical_languages: 297 documents; 426 declared reviewed notes
-- cultural_inputs: 889 documents; 889 declared reviewed notes
+- all_texts: 266 documents; 521 declared reviewed notes
+- biblical_languages: 299 documents; 428 declared reviewed notes
+- cultural_inputs: 896 documents; 896 declared reviewed notes
 - deep_sources: 397 documents; 414 declared reviewed notes
-- history_inputs: 317 documents; 572 declared reviewed notes
+- history_inputs: 322 documents; 577 declared reviewed notes
 - human_stories: 144 documents; 144 declared reviewed notes
 - modern_literature: 236 documents; 236 declared reviewed notes
-- other_religious_texts: 196 documents; 451 declared reviewed notes
-- pattern_tests: 247 documents; 251 declared reviewed notes
-- psychology_inputs: 574 documents; 574 declared reviewed notes
-- research_documents: 800 documents; 847 declared reviewed notes
-- theologians: 751 documents; 1120 declared reviewed notes
-- visual_art: 503 documents; 503 declared reviewed notes
-- world_languages: 535 documents; 664 declared reviewed notes
+- other_religious_texts: 198 documents; 453 declared reviewed notes
+- pattern_tests: 248 documents; 252 declared reviewed notes
+- psychology_inputs: 576 documents; 576 declared reviewed notes
+- research_documents: 809 documents; 856 declared reviewed notes
+- theologians: 754 documents; 1123 declared reviewed notes
+- visual_art: 508 documents; 508 declared reviewed notes
+- world_languages: 536 documents; 665 declared reviewed notes
 
 Confidence Tiers
 ----------------
 Reviewer: Are these tiers final verdicts?
 Backend: No. They sort review work. When a source passes every research evidence-test rule, I auto-promote it to reviewed_evidence_ready. When it also passes every public-final evidence-test rule, I auto-promote it to public_final_ready.
 - candidate_lead: 113 documents
-- developing_evidence: 6036 documents
+- developing_evidence: 6075 documents
 - reviewed_evidence_ready: 1 documents
 
 Promotion Rule Coverage
 -----------------------
 Backend: These counts show where the evidence testing queue should focus before sources strengthen claims or become final public evidence.
-- evidence: 6047 rule-present; 0 reviewed companion; 2 machine-drafted; 101 still missing of 6150
-- interpretation: 1066 rule-present; 993 reviewed companion; 2 machine-drafted; 5082 still missing of 6150
-- discernment: 2629 rule-present; 598 reviewed companion; 0 machine-drafted; 3521 still missing of 6150
-- analogy: 1034 rule-present; 976 reviewed companion; 0 machine-drafted; 5116 still missing of 6150
-- practical_use: 6118 rule-present; 0 reviewed companion; 0 machine-drafted; 32 still missing of 6150
-- counter_reading: 6106 rule-present; 0 reviewed companion; 1 machine-drafted; 43 still missing of 6150
-- failure_condition: 1046 rule-present; 932 reviewed companion; 1 machine-drafted; 5103 still missing of 6150
-- pastoral_safety: 72 rule-present; 3 reviewed companion; 407 machine-drafted; 5671 still missing of 6150
-- ecclesial_review: 10 rule-present; 2 reviewed companion; 449 machine-drafted; 5691 still missing of 6150
-- liturgical_grounding: 67 rule-present; 2 reviewed companion; 429 machine-drafted; 5654 still missing of 6150
-- promotion_restraint: 89 rule-present; 2 reviewed companion; 441 machine-drafted; 5620 still missing of 6150
-- machine_label_boundary: 5978 rule-present; 0 reviewed companion; 2 machine-drafted; 170 still missing of 6150
-- scripture_anchor: 5 rule-present; 1 reviewed companion; 0 machine-drafted; 6145 still missing of 6150
-- doctrinal_fit: 3 rule-present; 1 reviewed companion; 0 machine-drafted; 6147 still missing of 6150
-- no_unresolved_pastoral_harm: 2 rule-present; 1 reviewed companion; 0 machine-drafted; 6148 still missing of 6150
-- no_abuse_enabling_language: 2 rule-present; 1 reviewed companion; 0 machine-drafted; 6148 still missing of 6150
-- no_science_overclaim: 49 rule-present; 1 reviewed companion; 0 machine-drafted; 6101 still missing of 6150
-- no_comparative_flattening: 8 rule-present; 1 reviewed companion; 0 machine-drafted; 6142 still missing of 6150
-- does_not_prove_boundary: 18 rule-present; 1 reviewed companion; 0 machine-drafted; 6132 still missing of 6150
-- plain_language_public_summary: 3 rule-present; 1 reviewed companion; 0 machine-drafted; 6147 still missing of 6150
-- final_promotion_restraint: 2 rule-present; 1 reviewed companion; 0 machine-drafted; 6148 still missing of 6150
+- evidence: 6086 rule-present; 0 reviewed companion; 2 machine-drafted; 101 still missing of 6189
+- interpretation: 1066 rule-present; 993 reviewed companion; 2 machine-drafted; 5121 still missing of 6189
+- discernment: 2638 rule-present; 598 reviewed companion; 0 machine-drafted; 3551 still missing of 6189
+- analogy: 1034 rule-present; 976 reviewed companion; 0 machine-drafted; 5155 still missing of 6189
+- practical_use: 6157 rule-present; 0 reviewed companion; 0 machine-drafted; 32 still missing of 6189
+- counter_reading: 6145 rule-present; 0 reviewed companion; 1 machine-drafted; 43 still missing of 6189
+- failure_condition: 1046 rule-present; 932 reviewed companion; 1 machine-drafted; 5142 still missing of 6189
+- pastoral_safety: 72 rule-present; 3 reviewed companion; 407 machine-drafted; 5710 still missing of 6189
+- ecclesial_review: 10 rule-present; 2 reviewed companion; 449 machine-drafted; 5730 still missing of 6189
+- liturgical_grounding: 68 rule-present; 2 reviewed companion; 429 machine-drafted; 5692 still missing of 6189
+- promotion_restraint: 89 rule-present; 2 reviewed companion; 441 machine-drafted; 5659 still missing of 6189
+- machine_label_boundary: 6017 rule-present; 0 reviewed companion; 2 machine-drafted; 170 still missing of 6189
+- scripture_anchor: 5 rule-present; 1 reviewed companion; 0 machine-drafted; 6184 still missing of 6189
+- doctrinal_fit: 3 rule-present; 1 reviewed companion; 0 machine-drafted; 6186 still missing of 6189
+- no_unresolved_pastoral_harm: 2 rule-present; 1 reviewed companion; 0 machine-drafted; 6187 still missing of 6189
+- no_abuse_enabling_language: 2 rule-present; 1 reviewed companion; 0 machine-drafted; 6187 still missing of 6189
+- no_science_overclaim: 49 rule-present; 1 reviewed companion; 0 machine-drafted; 6140 still missing of 6189
+- no_comparative_flattening: 8 rule-present; 1 reviewed companion; 0 machine-drafted; 6181 still missing of 6189
+- does_not_prove_boundary: 18 rule-present; 1 reviewed companion; 0 machine-drafted; 6171 still missing of 6189
+- plain_language_public_summary: 3 rule-present; 1 reviewed companion; 0 machine-drafted; 6186 still missing of 6189
+- final_promotion_restraint: 2 rule-present; 1 reviewed companion; 0 machine-drafted; 6187 still missing of 6189
 
 Promotion Blockers
 ------------------
@@ -1346,18 +1346,18 @@ Review Rule Mentions
 Reviewer: What do the review-rule counts tell us?
 Backend: They tell us where the project is learning caution. Missing rules mark places for the next human review pass.
 
-- evidence: 6047 documents
+- evidence: 6086 documents
 - interpretation: 1066 documents
-- discernment: 2629 documents
+- discernment: 2638 documents
 - analogy: 1034 documents
-- practical_use: 6118 documents
-- counter_reading: 6106 documents
+- practical_use: 6157 documents
+- counter_reading: 6145 documents
 - failure_condition: 1046 documents
 - pastoral_safety: 72 documents
 - ecclesial_review: 10 documents
-- liturgical_grounding: 67 documents
+- liturgical_grounding: 68 documents
 - promotion_restraint: 89 documents
-- machine_label_boundary: 5978 documents
+- machine_label_boundary: 6017 documents
 - scripture_anchor: 5 documents
 - doctrinal_fit: 3 documents
 - no_unresolved_pastoral_harm: 2 documents
@@ -1430,19 +1430,19 @@ Pattern acceptance rule: patterns are secondary observations. They must be teste
 
 Latest Run Snapshot
 -------------------
-Collector run: 2026-11-28T21:37:27.523364+00:00
-Retained cloud candidate references: 15,812
-Brand-new candidate references this run: 42
-Top new routed layers: pattern_tests: 20, human_stories: 18, deep_sources: 14, cultural_inputs: 13
-New evidence mix: strong_scholarly_candidate: 27, moderate_scholarly_candidate: 11, weak_scholarly_candidate: 4
-New provider mix: OpenAlex: 29, Crossref: 7, Tavily Search: 4, arXiv: 2
+Collector run: 2026-11-29T21:42:58.063627+00:00
+Retained cloud candidate references: 15,899
+Brand-new candidate references this run: 87
+Top new routed layers: human_stories: 34, cultural_inputs: 28, deep_sources: 25, psychology_inputs: 25
+New evidence mix: strong_scholarly_candidate: 61, moderate_scholarly_candidate: 18, weak_scholarly_candidate: 8
+New provider mix: OpenAlex: 74, Tavily Search: 8, Crossref: 5
 Query modifiers used: primary source, counterargument
 
 Journal Entry: What I Am Learning
 ---------------------------------
 I am reading this run as a conversation between what just arrived and what the project already thinks it sees.
 The older pattern map still points first toward Image Of God Pattern. Around it, I keep seeing related pressure from Cross And Reversal Pattern, Creation-To-Consciousness Pattern.
-The newest material is pulling my attention toward pattern_tests, especially around visual_media_patterns. That does not overturn the older map, but it changes what I should ask next.
+The newest material is pulling my attention toward human_stories, especially around general_research_methods. That does not overturn the older map, but it changes what I should ask next.
 My current thought is this: the new sources are less like final answers and more like fresh witnesses. Their strongest common quality is scholarly metadata, so I should let them sharpen questions before I let them strengthen claims.
 I also notice that Science Guardrail remains a live test. If the pattern cannot survive that friction, then it is probably only an attractive idea, not a disciplined theological insight.
 
@@ -1509,15 +1509,15 @@ This chart is a navigation aid, not a proof scale. Longer bars show where the cu
 
 Layer                         Signal                         Count     Reading
 -----                         ------                         -----     -------
-Physical Order                ##########..................   10,358  high internal signal
-Mathematical Structure        ########....................    7,706  high internal signal
-Mathematical Theophany        ####........................    4,387  high internal signal
-Quantum Probability           #...........................      250  moderate internal signal
-Life And Consciousness        ######################......   22,143  high internal signal
-Meaning And Logos             ############################   27,865  high internal signal
-Moral Response                ################............   15,625  high internal signal
-Worship And Community         ###############.............   15,104  high internal signal
-Transformation                ################............   15,918  high internal signal
+Physical Order                ##########..................   10,401  high internal signal
+Mathematical Structure        ########....................    7,747  high internal signal
+Mathematical Theophany        ####........................    4,419  high internal signal
+Quantum Probability           #...........................      232  early signal
+Life And Consciousness        ######################......   22,309  high internal signal
+Meaning And Logos             ############################   28,051  high internal signal
+Moral Response                ################............   15,719  high internal signal
+Worship And Community         ###############.............   15,163  high internal signal
+Transformation                ################............   15,994  high internal signal
 
 Reader note: Mathematical Theophany is deliberately placed between mathematical structure and the rest of the model. It asks whether order, pattern, symmetry, logic, infinity, and beauty may be read as secondary creaturely signs under Christ and Scripture, while keeping alternative explanations visible.
 
@@ -1527,19 +1527,19 @@ Use this as the table of contents for the argument. Each chapter has a main move
 
 No.  Pattern Family                 Signal   Status
 ---  --------------                 ------   ------
-1    Image Of God Pattern            80,737  high internal signal; not proof
+1    Image Of God Pattern            81,242  high internal signal; not proof
      Movement: Mind -> Symbol -> Moral Agency -> Relationship -> Worship
      Test: Do not collapse the image of God into intelligence alone.
-2    Cross And Reversal Pattern      59,408  high internal signal; not proof
+2    Cross And Reversal Pattern      59,764  high internal signal; not proof
      Movement: Power -> Humility | Violence -> Forgiveness | Suffering -> Redemption | Death -> Resurrection
      Test: Do not romanticize suffering or ignore injustice.
-3    Creation-To-Consciousness P...  63,230  high internal signal; not proof
+3    Creation-To-Consciousness P...  63,592  high internal signal; not proof
      Movement: Physical Order -> Life -> Consciousness -> Moral Awareness -> Worship
      Test: Avoid implying a simple linear proof from physics to worship.
-4    Trinity-As-Behavior Pattern     54,141  high internal signal; not proof
+4    Trinity-As-Behavior Pattern     54,446  high internal signal; not proof
      Movement: Father Creates -> Son Redeems -> Spirit Transforms
      Test: Keep the Trinity theological and relational, not merely symbolic psychology.
-5    Moral Transformation Pattern    46,647  high internal signal; not proof
+5    Moral Transformation Pattern    46,876  high internal signal; not proof
      Movement: Sin -> Conviction -> Repentance -> Forgiveness -> New Life
      Test: Do not reduce grace to self-improvement psychology.
 
@@ -1557,17 +1557,17 @@ Fresh research movements:
 - Psychology or human-story candidates grew in the latest collector run; separate lived repair from overclaimed theological interpretation.
 - Deep-source candidates grew in the latest collector run; review qualified evidence and counterarguments before strengthening claims.
 
-Most active new tags: visual_media_patterns: 6, world_languages_translation: 5, world_language_source_sampling: 5, unresolved_suffering: 4
-Most active new layers: pattern_tests: 20, human_stories: 18, deep_sources: 14, cultural_inputs: 13
-Newest source-quality mix: scholarly metadata: 36, open web result: 4, scholarly preprint: 2
+Most active new tags: general_research_methods: 14, politics_justice: 7, visual_media_patterns: 7, history_memory: 6
+Most active new layers: human_stories: 34, cultural_inputs: 28, deep_sources: 25, psychology_inputs: 25
+Newest source-quality mix: scholarly metadata: 79, open web result: 8
 
 Fresh source leads to review first:
-- Tonal Consonance and Critical Bandwidth (1965) | OpenAlex | layers: music_notes, deep_sources | review use: may increase confidence after claim-scope and counterargument checks
-- The Routledge Companion to Literature and Trauma (2020) | OpenAlex | layers: history_inputs, theologians, psychology_inputs | review use: may increase confidence after claim-scope and counterargument checks
-- Luck and Oppression (2011) | OpenAlex | layers: cultural_inputs, history_inputs | review use: may increase confidence after claim-scope and counterargument checks
-- Is There a Paradox in Amending a Sacred Text (2009) | OpenAlex | layers: world_languages, all_texts | review use: may increase confidence after claim-scope and counterargument checks
-- Understanding Christianity in the history of African religion: An engagement with theological and anthropological perspectives in the pursuit of interdisciplinary dialogue (2014) | OpenAlex | layers: world_languages, all_texts, other_religious_texts, history_inputs | review use: may increase confidence after claim-scope and counterargument checks
-- Liberation Theology and Praxis in Contemporary Latin America: As it Was in the Beginning? (2024) | OpenAlex | layers: world_languages, all_texts, other_religious_texts | review use: may increase confidence after claim-scope and counterargument checks
+- Theories of Lexical Semantics (2009) | OpenAlex | layers: world_languages, all_texts | review use: may increase confidence after claim-scope and counterargument checks
+- Korean Han and the Postcolonial Afterlives of "The Beauty of Sorrow" (2017) | OpenAlex | layers: visual_art, cultural_inputs | review use: may increase confidence after claim-scope and counterargument checks
+- War landscapes as ‘battlefields’ of collective memories: reading the Reflections at Bukit Chandu, Singapore (2005) | OpenAlex | layers: history_inputs, theologians | review use: may increase confidence after claim-scope and counterargument checks
+- The Art of Hegel’s Aesthetics: Hegelian Philosophy and the Perspectives of Art History (2018) | OpenAlex | layers: visual_art, human_stories, cultural_inputs, pattern_tests, history_inputs | review use: may increase confidence after claim-scope and counterargument checks
+- African Perspectives on Religion and Climate Change (2022) | OpenAlex | layers: all_texts, other_religious_texts, modern_literature | review use: may increase confidence after claim-scope and counterargument checks
+- Bias in the Science and Religion Dialogue? A Critique of “Nature of Evidence in Religion and Natural Science” (2021) | OpenAlex | layers: research_documents, deep_sources | review use: may increase confidence after claim-scope and counterargument checks
 
 Reader rule: this new material can change the questions immediately, but it should not strengthen a claim until the original source and counterarguments are reviewed.
 
@@ -1589,10 +1589,10 @@ Pressure test: Test against dementia, disability, racism, caste, poverty, trauma
 Daily-life practice: Treat the person in front of you as bearing dignity before achievement. Practice listening, protection, patience, advocacy, and worship that includes the weak and overlooked.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Life And Consciousness: high internal signal (22,143 signals)
-- Meaning And Logos: high internal signal (27,865 signals)
-- Moral Response: high internal signal (15,625 signals)
-- Worship And Community: high internal signal (15,104 signals)
+- Life And Consciousness: high internal signal (22,309 signals)
+- Meaning And Logos: high internal signal (28,051 signals)
+- Moral Response: high internal signal (15,719 signals)
+- Worship And Community: high internal signal (15,163 signals)
 
 Chapter 2: Cross And Reversal Pattern
 -------------------------------------
@@ -1609,9 +1609,9 @@ Pressure test: Test against abuse, domestic violence, spiritual manipulation, st
 Daily-life practice: Practice humility, truth-telling, forgiveness with boundaries, justice for victims, and hope that does not deny wounds.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Meaning And Logos: high internal signal (27,865 signals)
-- Moral Response: high internal signal (15,625 signals)
-- Transformation: high internal signal (15,918 signals)
+- Meaning And Logos: high internal signal (28,051 signals)
+- Moral Response: high internal signal (15,719 signals)
+- Transformation: high internal signal (15,994 signals)
 
 Chapter 3: Creation-To-Consciousness Pattern
 --------------------------------------------
@@ -1628,10 +1628,10 @@ Pressure test: Test against evolution debates, disability, animal consciousness,
 Daily-life practice: Practice wonder, stewardship, embodied care, learning, humility, and worship that honors creation without confusing creation with the Creator.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Physical Order: high internal signal (10,358 signals)
-- Life And Consciousness: high internal signal (22,143 signals)
-- Moral Response: high internal signal (15,625 signals)
-- Worship And Community: high internal signal (15,104 signals)
+- Physical Order: high internal signal (10,401 signals)
+- Life And Consciousness: high internal signal (22,309 signals)
+- Moral Response: high internal signal (15,719 signals)
+- Worship And Community: high internal signal (15,163 signals)
 
 Chapter 4: Trinity-As-Behavior Pattern
 --------------------------------------
@@ -1648,9 +1648,9 @@ Pressure test: Test against modalism, tritheism, vague symbolism, authoritarian 
 Daily-life practice: Receive creation as gift, follow Christ in concrete obedience, and test Spirit-led change by love, holiness, humility, unity, and service.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Physical Order: high internal signal (10,358 signals)
-- Meaning And Logos: high internal signal (27,865 signals)
-- Transformation: high internal signal (15,918 signals)
+- Physical Order: high internal signal (10,401 signals)
+- Meaning And Logos: high internal signal (28,051 signals)
+- Transformation: high internal signal (15,994 signals)
 
 Chapter 5: Moral Transformation Pattern
 ---------------------------------------
@@ -1667,9 +1667,9 @@ Pressure test: abuse, cheap grace, unresolved harm, and failed repair tests
 Daily-life practice: practice confession, accountability, repair, and mercy without denial.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Moral Response: high internal signal (15,625 signals)
-- Transformation: high internal signal (15,918 signals)
-- Worship And Community: high internal signal (15,104 signals)
+- Moral Response: high internal signal (15,719 signals)
+- Transformation: high internal signal (15,994 signals)
+- Worship And Community: high internal signal (15,163 signals)
 
 Everyday Case Studies
 ---------------------
@@ -1685,38 +1685,38 @@ Other religions and cultures: The pattern should compare respectfully. Christian
 
 What The Research Currently Suggests
 ------------------------------------
-The project has analyzed 6,470 local documents across research, theology, music, culture, pressure tests, source reviews, and synthesis lanes.
-The daily collector has retained 15,812 cloud candidate references, including 42 brand-new candidates in the latest run.
+The project has analyzed 6,510 local documents across research, theology, music, culture, pressure tests, source reviews, and synthesis lanes.
+The daily collector has retained 15,899 cloud candidate references, including 87 brand-new candidates in the latest run.
 The current corpus most visibly repeats pattern families led by Image Of God Pattern, Cross And Reversal Pattern, Creation-To-Consciousness Pattern, Trinity-As-Behavior Pattern, and Moral Transformation Pattern.
 These are best understood as chapters in an ongoing research book. They are not final proof claims.
 
 What Changed In The Latest Collection
 -------------------------------------
-Daily collector updated: 2026-11-28T21:37:27.523364+00:00
-Retained cloud candidate references: 15,812
-Brand-new candidate references this run: 42
+Daily collector updated: 2026-11-29T21:42:58.063627+00:00
+Retained cloud candidate references: 15,899
+Brand-new candidate references this run: 87
 
 Newest evidence movement by routed layer:
-- pattern_tests: 20
-- human_stories: 18
-- deep_sources: 14
-- cultural_inputs: 13
-- world_languages: 12
-- visual_art: 11
-- all_texts: 10
-- history_inputs: 10
+- human_stories: 34
+- cultural_inputs: 28
+- deep_sources: 25
+- psychology_inputs: 25
+- history_inputs: 24
+- pattern_tests: 22
+- theologians: 20
+- visual_art: 18
 
 Newest automated evidence mix:
-- strong_scholarly_candidate: 27
-- moderate_scholarly_candidate: 11
-- weak_scholarly_candidate: 4
+- strong_scholarly_candidate: 61
+- moderate_scholarly_candidate: 18
+- weak_scholarly_candidate: 8
 
 Newest sources shaping today's questions:
-- Aspects of Dante’s theology of redemption: Eden, the Fall, and Christ in Dante with respect to Augustine (2011) | layers: theologians, research_documents | evidence: strong_scholarly_candidate
-- A study of Matthew 8.16-17 : seeing Jesus' healing as the fulfilment of Isaiah 53.4a through narrative analysis (2017) | layers: theologians, research_documents | evidence: moderate_scholarly_candidate
-- Chaucerian pathos (1992) | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: strong_scholarly_candidate
-- Trauma, Lament, and the Bible: A Cross-Cultural Hermeneutic for Contemporary Crises (2026) | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: strong_scholarly_candidate
-- The Cross and the African Conscience: Reinterpreting Suffering, Power, and Deliverance Theology (2026) | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: strong_scholarly_candidate
+- The Importance of the Doctrine of the Trinity in Reformed Theology (2018) | layers: theologians, research_documents, history_inputs | evidence: strong_scholarly_candidate
+- The all-embracing frame: Distance in the trinitarian theology of Hans Urs von Balthasar (2015) | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: strong_scholarly_candidate
+- Hurting and Hiding: The Lived Experiences of Black Men Struggling with Same-Sex Attraction and Adherence to the Teachings and Beliefs of UK Black Majority Churches. (2018) | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: moderate_scholarly_candidate
+- A reading of the imagery of Lamentations / (2004) | layers: pattern_tests, deep_sources, psychology_inputs, human_stories, visual_art | evidence: strong_scholarly_candidate
+- Einstein, sacred science, and quantum leaps a comparative analysis of western science, Native science and quantum physics paradigm (2005) | layers: deep_sources, pattern_tests | evidence: moderate_scholarly_candidate
 
 Reader note: cloud candidates change the research questions immediately, but they should strengthen conclusions only after source review.
 
@@ -1724,7 +1724,7 @@ Reader note: cloud candidates change the research questions immediately, but the
 Top-Five Pattern Competition
 ----------------------------
 The top five should compete under pressure before being merged into one master pattern.
-Current pressure-test material is most concentrated in: Science Guardrail (495), Suffering Without Resolution (424), Counterexample Pressure (241), Injustice And Corruption (71), Practical Case Study (39).
+Current pressure-test material is most concentrated in: Science Guardrail (497), Suffering Without Resolution (425), Counterexample Pressure (242), Injustice And Corruption (71), Practical Case Study (39).
 
 1. Image Of God Pattern
 - Best use: connects mind, symbol, moral agency, relationship, dignity, and worship.
@@ -1773,20 +1773,20 @@ Claims that should not be promoted without more review:
 Source Lane Balance
 -------------------
 The assistant should not strengthen broad claims while relevant lanes are thin.
-- biblical_languages: 426 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: original-language depth before using Greek, Hebrew, Aramaic, or translation claims.
-- world_languages: 664 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: global translation, metaphor, oral tradition, and language-family breadth.
-- all_texts: 519 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: sacred, wisdom, legal, poetic, ritual, oral, and philosophical comparison.
-- other_religious_texts: 451 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: respectful comparison across traditions without flattening differences.
-- theologians: 1,120 notes; target 30-75, review cap 120; above review cap - pause unless thin lanes are growing. Purpose: primary-text theology and disagreements across eras.
-- history_inputs: 572 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: power, conflict, memory, reform, and consequences.
-- visual_art: 503 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: image, form, gesture, beauty, lament, glory, and iconography.
-- psychology_inputs: 574 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: pattern perception, attachment, trauma, habit, desire, identity, and repair.
+- biblical_languages: 428 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: original-language depth before using Greek, Hebrew, Aramaic, or translation claims.
+- world_languages: 665 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: global translation, metaphor, oral tradition, and language-family breadth.
+- all_texts: 521 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: sacred, wisdom, legal, poetic, ritual, oral, and philosophical comparison.
+- other_religious_texts: 453 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: respectful comparison across traditions without flattening differences.
+- theologians: 1,123 notes; target 30-75, review cap 120; above review cap - pause unless thin lanes are growing. Purpose: primary-text theology and disagreements across eras.
+- history_inputs: 577 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: power, conflict, memory, reform, and consequences.
+- visual_art: 508 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: image, form, gesture, beauty, lament, glory, and iconography.
+- psychology_inputs: 576 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: pattern perception, attachment, trauma, habit, desire, identity, and repair.
 - human_stories: 144 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: lived grief, repair, vocation, community, and transformation.
-- cultural_inputs: 889 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: politics, economics, technology, ecology, health, work, and education.
+- cultural_inputs: 896 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: politics, economics, technology, ecology, health, work, and education.
 - modern_literature: 236 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: narrative recurrence and limits through literature summaries.
 - deep_sources: 414 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: math, statistics, science, suffering, and counterargument guardrails.
-- pattern_tests: 251 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: pressure tests that challenge claims without becoming the whole project.
-- research_documents: 848 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: method, cloud review, claim rules, ledgers, and synthesis policy.
+- pattern_tests: 252 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: pressure tests that challenge claims without becoming the whole project.
+- research_documents: 857 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: method, cloud review, claim rules, ledgers, and synthesis policy.
 No lane is below its minimum target, but broad claims still need source-specific review.
 
 Reviewed Source Packs
@@ -1965,11 +1965,11 @@ Evidence Versus Discernment
 
 Current Corpus Shape
 --------------------
-Documents analyzed across all lanes: 6,470
-Top-pattern source documents: 5,262
-Pressure-test documents: 247
-Theologian documents: 751
-Dedicated synthesis documents: 3,066
+Documents analyzed across all lanes: 6,510
+Top-pattern source documents: 5,294
+Pressure-test documents: 248
+Theologian documents: 754
+Dedicated synthesis documents: 3,085
 
 The Main Pattern Chapters
 -------------------------
@@ -1991,10 +1991,10 @@ Pressure test: Test against dementia, disability, racism, caste, poverty, trauma
 Daily-life practice: Treat the person in front of you as bearing dignity before achievement. Practice listening, protection, patience, advocacy, and worship that includes the weak and overlooked.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Life And Consciousness: high internal signal (22,143 signals)
-- Meaning And Logos: high internal signal (27,865 signals)
-- Moral Response: high internal signal (15,625 signals)
-- Worship And Community: high internal signal (15,104 signals)
+- Life And Consciousness: high internal signal (22,309 signals)
+- Meaning And Logos: high internal signal (28,051 signals)
+- Moral Response: high internal signal (15,719 signals)
+- Worship And Community: high internal signal (15,163 signals)
 
 Chapter 2: Cross And Reversal Pattern
 -------------------------------------
@@ -2011,9 +2011,9 @@ Pressure test: Test against abuse, domestic violence, spiritual manipulation, st
 Daily-life practice: Practice humility, truth-telling, forgiveness with boundaries, justice for victims, and hope that does not deny wounds.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Meaning And Logos: high internal signal (27,865 signals)
-- Moral Response: high internal signal (15,625 signals)
-- Transformation: high internal signal (15,918 signals)
+- Meaning And Logos: high internal signal (28,051 signals)
+- Moral Response: high internal signal (15,719 signals)
+- Transformation: high internal signal (15,994 signals)
 
 Chapter 3: Creation-To-Consciousness Pattern
 --------------------------------------------
@@ -2030,10 +2030,10 @@ Pressure test: Test against evolution debates, disability, animal consciousness,
 Daily-life practice: Practice wonder, stewardship, embodied care, learning, humility, and worship that honors creation without confusing creation with the Creator.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Physical Order: high internal signal (10,358 signals)
-- Life And Consciousness: high internal signal (22,143 signals)
-- Moral Response: high internal signal (15,625 signals)
-- Worship And Community: high internal signal (15,104 signals)
+- Physical Order: high internal signal (10,401 signals)
+- Life And Consciousness: high internal signal (22,309 signals)
+- Moral Response: high internal signal (15,719 signals)
+- Worship And Community: high internal signal (15,163 signals)
 
 Chapter 4: Trinity-As-Behavior Pattern
 --------------------------------------
@@ -2050,9 +2050,9 @@ Pressure test: Test against modalism, tritheism, vague symbolism, authoritarian 
 Daily-life practice: Receive creation as gift, follow Christ in concrete obedience, and test Spirit-led change by love, holiness, humility, unity, and service.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Physical Order: high internal signal (10,358 signals)
-- Meaning And Logos: high internal signal (27,865 signals)
-- Transformation: high internal signal (15,918 signals)
+- Physical Order: high internal signal (10,401 signals)
+- Meaning And Logos: high internal signal (28,051 signals)
+- Transformation: high internal signal (15,994 signals)
 
 Chapter 5: Moral Transformation Pattern
 ---------------------------------------
@@ -2069,9 +2069,9 @@ Pressure test: abuse, cheap grace, unresolved harm, and failed repair tests
 Daily-life practice: practice confession, accountability, repair, and mercy without denial.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Moral Response: high internal signal (15,625 signals)
-- Transformation: high internal signal (15,918 signals)
-- Worship And Community: high internal signal (15,104 signals)
+- Moral Response: high internal signal (15,719 signals)
+- Transformation: high internal signal (15,994 signals)
+- Worship And Community: high internal signal (15,163 signals)
 
 Everyday Case Studies
 ---------------------
@@ -2105,79 +2105,79 @@ Research Detail: Pattern Families
 1. Image Of God Pattern
 -----------------------
 Status: high internal signal; not proof
-Layer signal total: 80,737
+Layer signal total: 81,242
 Layers present: 4/4
 Pattern: Mind -> Symbol -> Moral Agency -> Relationship -> Worship
 Interpretation: Human beings are pattern-recognizing, meaning-making, morally accountable, relational creatures. Christianity interprets this through the image of God.
 Layer support:
-- Life And Consciousness: 22,143 (high internal signal)
-- Meaning And Logos: 27,865 (high internal signal)
-- Moral Response: 15,625 (high internal signal)
-- Worship And Community: 15,104 (high internal signal)
+- Life And Consciousness: 22,309 (high internal signal)
+- Meaning And Logos: 28,051 (high internal signal)
+- Moral Response: 15,719 (high internal signal)
+- Worship And Community: 15,163 (high internal signal)
 Evidence needed: Genesis, theological anthropology, cognitive science, social cognition, moral psychology, and worship studies.
 Risk to avoid: Do not collapse the image of God into intelligence alone.
 
 2. Cross And Reversal Pattern
 -----------------------------
 Status: high internal signal; not proof
-Layer signal total: 59,408
+Layer signal total: 59,764
 Layers present: 3/3
 Pattern: Power -> Humility | Violence -> Forgiveness | Suffering -> Redemption | Death -> Resurrection
 Interpretation: Jesus introduces a reversal pattern where transformation comes through sacrifice, mercy, and resurrection hope.
 Layer support:
-- Meaning And Logos: 27,865 (high internal signal)
-- Moral Response: 15,625 (high internal signal)
-- Transformation: 15,918 (high internal signal)
+- Meaning And Logos: 28,051 (high internal signal)
+- Moral Response: 15,719 (high internal signal)
+- Transformation: 15,994 (high internal signal)
 Evidence needed: Gospels, Pauline theology, creeds, atonement theology, martyrdom studies, and psychology of forgiveness.
 Risk to avoid: Do not romanticize suffering or ignore injustice.
 
 3. Creation-To-Consciousness Pattern
 ------------------------------------
 Status: high internal signal; not proof
-Layer signal total: 63,230
+Layer signal total: 63,592
 Layers present: 4/4
 Pattern: Physical Order -> Life -> Consciousness -> Moral Awareness -> Worship
 Interpretation: The universe contains layers that move from matter and law toward life, mind, responsibility, and worship.
 Layer support:
-- Physical Order: 10,358 (high internal signal)
-- Life And Consciousness: 22,143 (high internal signal)
-- Moral Response: 15,625 (high internal signal)
-- Worship And Community: 15,104 (high internal signal)
+- Physical Order: 10,401 (high internal signal)
+- Life And Consciousness: 22,309 (high internal signal)
+- Moral Response: 15,719 (high internal signal)
+- Worship And Community: 15,163 (high internal signal)
 Evidence needed: Physics, biology, cognitive science, theological anthropology, and anthropology of worship.
 Risk to avoid: Avoid implying a simple linear proof from physics to worship.
 
 4. Trinity-As-Behavior Pattern
 ------------------------------
 Status: high internal signal; not proof
-Layer signal total: 54,141
+Layer signal total: 54,446
 Layers present: 3/3
 Pattern: Father Creates -> Son Redeems -> Spirit Transforms
 Interpretation: Christian belief forms a behavioral map: humans receive life, encounter redemption, and are changed into a new way of living.
 Layer support:
-- Physical Order: 10,358 (high internal signal)
-- Meaning And Logos: 27,865 (high internal signal)
-- Transformation: 15,918 (high internal signal)
+- Physical Order: 10,401 (high internal signal)
+- Meaning And Logos: 28,051 (high internal signal)
+- Transformation: 15,994 (high internal signal)
 Evidence needed: Creeds, Trinitarian theology, Christology, pneumatology, worship practice, and lived Christian formation.
 Risk to avoid: Keep the Trinity theological and relational, not merely symbolic psychology.
 
 5. Moral Transformation Pattern
 -------------------------------
 Status: high internal signal; not proof
-Layer signal total: 46,647
+Layer signal total: 46,876
 Layers present: 3/3
 Pattern: Sin -> Conviction -> Repentance -> Forgiveness -> New Life
 Interpretation: Christianity repeatedly frames human behavior as transformable, not fixed. The pattern is moral repair through grace.
 Layer support:
-- Moral Response: 15,625 (high internal signal)
-- Transformation: 15,918 (high internal signal)
-- Worship And Community: 15,104 (high internal signal)
+- Moral Response: 15,719 (high internal signal)
+- Transformation: 15,994 (high internal signal)
+- Worship And Community: 15,163 (high internal signal)
 Evidence needed: Scripture, Augustine, pastoral theology, moral psychology, forgiveness research, and spiritual formation studies.
 Risk to avoid: Do not reduce grace to self-improvement psychology.
 
 Top-Five Pattern Competition
 ----------------------------
 The top five should compete under pressure before being merged into one master pattern.
-Current pressure-test material is most concentrated in: Science Guardrail (495), Suffering Without Resolution (424), Counterexample Pressure (241), Injustice And Corruption (71), Practical Case Study (39).
+Current pressure-test material is most concentrated in: Science Guardrail (497), Suffering Without Resolution (425), Counterexample Pressure (242), Injustice And Corruption (71), Practical Case Study (39).
 
 1. Image Of God Pattern
 - Best use: connects mind, symbol, moral agency, relationship, dignity, and worship.
@@ -2226,20 +2226,20 @@ Claims that should not be promoted without more review:
 Source Lane Balance
 -------------------
 The assistant should not strengthen broad claims while relevant lanes are thin.
-- biblical_languages: 426 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: original-language depth before using Greek, Hebrew, Aramaic, or translation claims.
-- world_languages: 664 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: global translation, metaphor, oral tradition, and language-family breadth.
-- all_texts: 519 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: sacred, wisdom, legal, poetic, ritual, oral, and philosophical comparison.
-- other_religious_texts: 451 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: respectful comparison across traditions without flattening differences.
-- theologians: 1,120 notes; target 30-75, review cap 120; above review cap - pause unless thin lanes are growing. Purpose: primary-text theology and disagreements across eras.
-- history_inputs: 572 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: power, conflict, memory, reform, and consequences.
-- visual_art: 503 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: image, form, gesture, beauty, lament, glory, and iconography.
-- psychology_inputs: 574 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: pattern perception, attachment, trauma, habit, desire, identity, and repair.
+- biblical_languages: 428 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: original-language depth before using Greek, Hebrew, Aramaic, or translation claims.
+- world_languages: 665 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: global translation, metaphor, oral tradition, and language-family breadth.
+- all_texts: 521 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: sacred, wisdom, legal, poetic, ritual, oral, and philosophical comparison.
+- other_religious_texts: 453 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: respectful comparison across traditions without flattening differences.
+- theologians: 1,123 notes; target 30-75, review cap 120; above review cap - pause unless thin lanes are growing. Purpose: primary-text theology and disagreements across eras.
+- history_inputs: 577 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: power, conflict, memory, reform, and consequences.
+- visual_art: 508 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: image, form, gesture, beauty, lament, glory, and iconography.
+- psychology_inputs: 576 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: pattern perception, attachment, trauma, habit, desire, identity, and repair.
 - human_stories: 144 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: lived grief, repair, vocation, community, and transformation.
-- cultural_inputs: 889 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: politics, economics, technology, ecology, health, work, and education.
+- cultural_inputs: 896 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: politics, economics, technology, ecology, health, work, and education.
 - modern_literature: 236 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: narrative recurrence and limits through literature summaries.
 - deep_sources: 414 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: math, statistics, science, suffering, and counterargument guardrails.
-- pattern_tests: 251 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: pressure tests that challenge claims without becoming the whole project.
-- research_documents: 848 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: method, cloud review, claim rules, ledgers, and synthesis policy.
+- pattern_tests: 252 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: pressure tests that challenge claims without becoming the whole project.
+- research_documents: 857 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: method, cloud review, claim rules, ledgers, and synthesis policy.
 No lane is below its minimum target, but broad claims still need source-specific review.
 
 Reviewed Source Packs
@@ -2282,7 +2282,7 @@ Use it for family conflict, work, grief, spiritual gifts, interreligious encount
 Cloud Reference Discipline
 --------------------------
 - Reviewed cloud-reference markers: 5
-- Unreviewed cloud-reference markers: 54
+- Unreviewed cloud-reference markers: 58
 - Cloud references are leads until the original source, author expertise, date, venue, and counterarguments are checked.
 
 Assistant Behavior Rules
@@ -2353,8 +2353,8 @@ This chapter summarizes the newest retained research movement. The details matte
 
 Latest Collector Development
 ----------------------------
-Daily collector updated: 2026-11-28T21:37:27.523364+00:00
-Brand-new candidate references this run: 42
+Daily collector updated: 2026-11-29T21:42:58.063627+00:00
+Brand-new candidate references this run: 87
 New candidate pattern movements:
 - Theologian-source candidates grew in the latest collector run; review era, primary source, doctrine, disagreement, and pressure points.
 - Visual-art candidates grew in the latest collector run; examine actual form, composition, symbol, beauty, lament, and counter-reading.
@@ -2375,61 +2375,69 @@ New candidate pattern movements:
 - High-quality scholarly leads arrived today; use them only for claim-scoped confidence after source review, not absolute proof.
 
 New material by lane:
-- visual_media_patterns: 6
-- world_languages_translation: 5
-- world_language_source_sampling: 5
-- unresolved_suffering: 4
-- quantum_science_guardrails: 4
-- general_research_methods: 3
-- trinity: 2
-- art_beauty: 2
-- podcast_testimony_patterns: 2
-- video_teaching_patterns: 2
-- history_memory: 2
-- cultural_practice_patterns: 2
-- music_math: 1
-- politics_justice: 1
-- pattern_perception_divine_response: 1
+- general_research_methods: 14
+- politics_justice: 7
+- visual_media_patterns: 7
+- history_memory: 6
+- biblical_languages: 6
+- art_beauty: 4
+- podcast_testimony_patterns: 4
+- biblical_language_source_depth: 4
+- pattern_perception_divine_response: 4
+- cultural_practice_patterns: 4
+- unresolved_suffering: 3
+- video_teaching_patterns: 3
+- world_languages_translation: 3
+- global_text_traditions: 3
+- holy_spirit_gifts_global: 3
+- technology_ethics: 3
+- music_math: 2
+- interreligious_dream_testimony: 2
+- trinity: 1
+- quantum_science_guardrails: 1
+- psychology_patterns: 1
+- modern_literature_meaning: 1
+- theologians_cross_era: 1
 
 New material by routed layer:
-- pattern_tests: 20
-- human_stories: 18
-- deep_sources: 14
-- cultural_inputs: 13
-- world_languages: 12
-- visual_art: 11
-- all_texts: 10
-- history_inputs: 10
-- psychology_inputs: 10
-- theologians: 8
-- other_religious_texts: 5
-- research_documents: 5
-- biblical_languages: 2
-- music_notes: 1
+- human_stories: 34
+- cultural_inputs: 28
+- deep_sources: 25
+- psychology_inputs: 25
+- history_inputs: 24
+- pattern_tests: 22
+- theologians: 20
+- visual_art: 18
+- all_texts: 17
+- research_documents: 15
+- world_languages: 14
+- research_documents/christian_sources: 11
+- biblical_languages: 10
+- other_religious_texts: 9
+- modern_literature: 6
+- music_notes: 2
 
 New material quality mix:
-- scholarly metadata: 36
-- open web result: 4
-- scholarly preprint: 2
+- scholarly metadata: 79
+- open web result: 8
 
 New material automated evidence:
-- strong_scholarly_candidate: 27
-- moderate_scholarly_candidate: 11
-- weak_scholarly_candidate: 4
+- strong_scholarly_candidate: 61
+- moderate_scholarly_candidate: 18
+- weak_scholarly_candidate: 8
 
 Newest sources to review:
-- Aspects of Dante’s theology of redemption: Eden, the Fall, and Christ in Dante with respect to Augustine (2011) | tags: trinity | layers: theologians, research_documents | evidence: strong_scholarly_candidate (11)
-- A study of Matthew 8.16-17 : seeing Jesus' healing as the fulfilment of Isaiah 53.4a through narrative analysis (2017) | tags: trinity | layers: theologians, research_documents | evidence: moderate_scholarly_candidate (9)
-- Chaucerian pathos (1992) | tags: unresolved_suffering | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: strong_scholarly_candidate (10)
-- Trauma, Lament, and the Bible: A Cross-Cultural Hermeneutic for Contemporary Crises (2026) | tags: unresolved_suffering | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: strong_scholarly_candidate (11)
-- The Cross and the African Conscience: Reinterpreting Suffering, Power, and Deliverance Theology (2026) | tags: unresolved_suffering | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: strong_scholarly_candidate (11)
-- Between the 'Politics of mysticism' and the 'Mysticism of politics': Implications of the universal call to holiness within the Roman Catholic tradition (2009) | tags: unresolved_suffering | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: strong_scholarly_candidate (10)
-- Quantum Weiss-Weinstein bounds for quantum metrology (2015) | tags: quantum_science_guardrails | layers: deep_sources, pattern_tests | evidence: moderate_scholarly_candidate (7)
-- ProjectQ: An Open Source Software Framework for Quantum Computing (2016) | tags: quantum_science_guardrails | layers: deep_sources, pattern_tests, world_languages | evidence: moderate_scholarly_candidate (7)
+- The Importance of the Doctrine of the Trinity in Reformed Theology (2018) | tags: trinity | layers: theologians, research_documents, history_inputs | evidence: strong_scholarly_candidate (11)
+- The all-embracing frame: Distance in the trinitarian theology of Hans Urs von Balthasar (2015) | tags: unresolved_suffering | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: strong_scholarly_candidate (11)
+- Hurting and Hiding: The Lived Experiences of Black Men Struggling with Same-Sex Attraction and Adherence to the Teachings and Beliefs of UK Black Majority Churches. (2018) | tags: unresolved_suffering | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: moderate_scholarly_candidate (8)
+- A reading of the imagery of Lamentations / (2004) | tags: unresolved_suffering | layers: pattern_tests, deep_sources, psychology_inputs, human_stories, visual_art | evidence: strong_scholarly_candidate (11)
+- Einstein, sacred science, and quantum leaps a comparative analysis of western science, Native science and quantum physics paradigm (2005) | tags: quantum_science_guardrails | layers: deep_sources, pattern_tests | evidence: moderate_scholarly_candidate (9)
+- The Foundational Role of the Divergent Harmonic Series in Mathematics and Music — E8 Intelligence Research (2026) | tags: music_math | layers: music_notes, deep_sources | evidence: strong_scholarly_candidate (10)
+- Etudes on the Philosophy of Music (2024) | tags: music_math | layers: music_notes, deep_sources | evidence: strong_scholarly_candidate (12)
+- Christ and the Common Life: Political Theology and the Case for Democracy (2022) | tags: politics_justice | layers: cultural_inputs, history_inputs | evidence: strong_scholarly_candidate (11)
 
 Collector warnings:
-- search_europe_pmc failed for podcast_testimony_patterns: The read operation timed out
-- search_openalex failed for biblical_languages: HTTP Error 429: Too Many Requests
+- search_europe_pmc failed for politics_justice: The read operation timed out
 The Pattern In Ordinary Life
 ----------------------------
 A divine pattern is not only an idea on a page. It is a way of learning to notice how God may be calling human beings toward truth, love, repair, worship, and hope.
@@ -2484,10 +2492,10 @@ Pressure test: Test against dementia, disability, racism, caste, poverty, trauma
 Daily-life practice: Treat the person in front of you as bearing dignity before achievement. Practice listening, protection, patience, advocacy, and worship that includes the weak and overlooked.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Life And Consciousness: high internal signal (20,195 signals)
-- Meaning And Logos: high internal signal (27,693 signals)
-- Moral Response: high internal signal (15,478 signals)
-- Worship And Community: high internal signal (14,780 signals)
+- Life And Consciousness: high internal signal (20,353 signals)
+- Meaning And Logos: high internal signal (27,879 signals)
+- Moral Response: high internal signal (15,572 signals)
+- Worship And Community: high internal signal (14,839 signals)
 
 Chapter 2: Cross And Reversal Pattern
 -------------------------------------
@@ -2504,9 +2512,9 @@ Pressure test: Test against abuse, domestic violence, spiritual manipulation, st
 Daily-life practice: Practice humility, truth-telling, forgiveness with boundaries, justice for victims, and hope that does not deny wounds.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Meaning And Logos: high internal signal (27,693 signals)
-- Moral Response: high internal signal (15,478 signals)
-- Transformation: high internal signal (15,119 signals)
+- Meaning And Logos: high internal signal (27,879 signals)
+- Moral Response: high internal signal (15,572 signals)
+- Transformation: high internal signal (15,192 signals)
 
 Chapter 3: Creation-To-Consciousness Pattern
 --------------------------------------------
@@ -2523,10 +2531,10 @@ Pressure test: Test against evolution debates, disability, animal consciousness,
 Daily-life practice: Practice wonder, stewardship, embodied care, learning, humility, and worship that honors creation without confusing creation with the Creator.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Physical Order: high internal signal (10,152 signals)
-- Life And Consciousness: high internal signal (20,195 signals)
-- Moral Response: high internal signal (15,478 signals)
-- Worship And Community: high internal signal (14,780 signals)
+- Physical Order: high internal signal (10,195 signals)
+- Life And Consciousness: high internal signal (20,353 signals)
+- Moral Response: high internal signal (15,572 signals)
+- Worship And Community: high internal signal (14,839 signals)
 
 Chapter 4: Trinity-As-Behavior Pattern
 --------------------------------------
@@ -2543,9 +2551,9 @@ Pressure test: Test against modalism, tritheism, vague symbolism, authoritarian 
 Daily-life practice: Receive creation as gift, follow Christ in concrete obedience, and test Spirit-led change by love, holiness, humility, unity, and service.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Physical Order: high internal signal (10,152 signals)
-- Meaning And Logos: high internal signal (27,693 signals)
-- Transformation: high internal signal (15,119 signals)
+- Physical Order: high internal signal (10,195 signals)
+- Meaning And Logos: high internal signal (27,879 signals)
+- Transformation: high internal signal (15,192 signals)
 
 Chapter 5: Moral Transformation Pattern
 ---------------------------------------
@@ -2562,9 +2570,9 @@ Pressure test: abuse, cheap grace, unresolved harm, and failed repair tests
 Daily-life practice: practice confession, accountability, repair, and mercy without denial.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Moral Response: high internal signal (15,478 signals)
-- Transformation: high internal signal (15,119 signals)
-- Worship And Community: high internal signal (14,780 signals)
+- Moral Response: high internal signal (15,572 signals)
+- Transformation: high internal signal (15,192 signals)
+- Worship And Community: high internal signal (14,839 signals)
 
 
 Research Detail For The Five Patterns
@@ -2573,72 +2581,72 @@ Research Detail For The Five Patterns
 1. Image Of God Pattern
 -----------------------
 Status: high internal signal; not proof
-Layer signal total: 78,146
+Layer signal total: 78,643
 Layers present: 4/4
 Pattern: Mind -> Symbol -> Moral Agency -> Relationship -> Worship
 Interpretation: Human beings are pattern-recognizing, meaning-making, morally accountable, relational creatures. Christianity interprets this through the image of God.
 Layer support:
-- Life And Consciousness: 20,195 (high internal signal)
-- Meaning And Logos: 27,693 (high internal signal)
-- Moral Response: 15,478 (high internal signal)
-- Worship And Community: 14,780 (high internal signal)
+- Life And Consciousness: 20,353 (high internal signal)
+- Meaning And Logos: 27,879 (high internal signal)
+- Moral Response: 15,572 (high internal signal)
+- Worship And Community: 14,839 (high internal signal)
 Evidence needed: Genesis, theological anthropology, cognitive science, social cognition, moral psychology, and worship studies.
 Risk to avoid: Do not collapse the image of God into intelligence alone.
 
 2. Cross And Reversal Pattern
 -----------------------------
 Status: high internal signal; not proof
-Layer signal total: 58,290
+Layer signal total: 58,643
 Layers present: 3/3
 Pattern: Power -> Humility | Violence -> Forgiveness | Suffering -> Redemption | Death -> Resurrection
 Interpretation: Jesus introduces a reversal pattern where transformation comes through sacrifice, mercy, and resurrection hope.
 Layer support:
-- Meaning And Logos: 27,693 (high internal signal)
-- Moral Response: 15,478 (high internal signal)
-- Transformation: 15,119 (high internal signal)
+- Meaning And Logos: 27,879 (high internal signal)
+- Moral Response: 15,572 (high internal signal)
+- Transformation: 15,192 (high internal signal)
 Evidence needed: Gospels, Pauline theology, creeds, atonement theology, martyrdom studies, and psychology of forgiveness.
 Risk to avoid: Do not romanticize suffering or ignore injustice.
 
 3. Creation-To-Consciousness Pattern
 ------------------------------------
 Status: high internal signal; not proof
-Layer signal total: 60,605
+Layer signal total: 60,959
 Layers present: 4/4
 Pattern: Physical Order -> Life -> Consciousness -> Moral Awareness -> Worship
 Interpretation: The universe contains layers that move from matter and law toward life, mind, responsibility, and worship.
 Layer support:
-- Physical Order: 10,152 (high internal signal)
-- Life And Consciousness: 20,195 (high internal signal)
-- Moral Response: 15,478 (high internal signal)
-- Worship And Community: 14,780 (high internal signal)
+- Physical Order: 10,195 (high internal signal)
+- Life And Consciousness: 20,353 (high internal signal)
+- Moral Response: 15,572 (high internal signal)
+- Worship And Community: 14,839 (high internal signal)
 Evidence needed: Physics, biology, cognitive science, theological anthropology, and anthropology of worship.
 Risk to avoid: Avoid implying a simple linear proof from physics to worship.
 
 4. Trinity-As-Behavior Pattern
 ------------------------------
 Status: high internal signal; not proof
-Layer signal total: 52,964
+Layer signal total: 53,266
 Layers present: 3/3
 Pattern: Father Creates -> Son Redeems -> Spirit Transforms
 Interpretation: Christian belief forms a behavioral map: humans receive life, encounter redemption, and are changed into a new way of living.
 Layer support:
-- Physical Order: 10,152 (high internal signal)
-- Meaning And Logos: 27,693 (high internal signal)
-- Transformation: 15,119 (high internal signal)
+- Physical Order: 10,195 (high internal signal)
+- Meaning And Logos: 27,879 (high internal signal)
+- Transformation: 15,192 (high internal signal)
 Evidence needed: Creeds, Trinitarian theology, Christology, pneumatology, worship practice, and lived Christian formation.
 Risk to avoid: Keep the Trinity theological and relational, not merely symbolic psychology.
 
 5. Moral Transformation Pattern
 -------------------------------
 Status: high internal signal; not proof
-Layer signal total: 45,377
+Layer signal total: 45,603
 Layers present: 3/3
 Pattern: Sin -> Conviction -> Repentance -> Forgiveness -> New Life
 Interpretation: Christianity repeatedly frames human behavior as transformable, not fixed. The pattern is moral repair through grace.
 Layer support:
-- Moral Response: 15,478 (high internal signal)
-- Transformation: 15,119 (high internal signal)
-- Worship And Community: 14,780 (high internal signal)
+- Moral Response: 15,572 (high internal signal)
+- Transformation: 15,192 (high internal signal)
+- Worship And Community: 14,839 (high internal signal)
 Evidence needed: Scripture, Augustine, pastoral theology, moral psychology, forgiveness research, and spiritual formation studies.
 Risk to avoid: Do not reduce grace to self-improvement psychology.
 
@@ -2648,7 +2656,7 @@ Top-five guardrail:
 Top-Five Pattern Competition
 ----------------------------
 The top five should compete under pressure before being merged into one master pattern.
-Current pressure-test material is most concentrated in: Science Guardrail (495), Suffering Without Resolution (424), Counterexample Pressure (241), Injustice And Corruption (71), Practical Case Study (39).
+Current pressure-test material is most concentrated in: Science Guardrail (497), Suffering Without Resolution (425), Counterexample Pressure (242), Injustice And Corruption (71), Practical Case Study (39).
 
 1. Image Of God Pattern
 - Best use: connects mind, symbol, moral agency, relationship, dignity, and worship.
@@ -2697,20 +2705,20 @@ Claims that should not be promoted without more review:
 Source Lane Balance
 -------------------
 The assistant should not strengthen broad claims while relevant lanes are thin.
-- biblical_languages: 426 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: original-language depth before using Greek, Hebrew, Aramaic, or translation claims.
-- world_languages: 664 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: global translation, metaphor, oral tradition, and language-family breadth.
-- all_texts: 519 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: sacred, wisdom, legal, poetic, ritual, oral, and philosophical comparison.
-- other_religious_texts: 451 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: respectful comparison across traditions without flattening differences.
-- theologians: 1,120 notes; target 30-75, review cap 120; above review cap - pause unless thin lanes are growing. Purpose: primary-text theology and disagreements across eras.
-- history_inputs: 572 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: power, conflict, memory, reform, and consequences.
-- visual_art: 503 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: image, form, gesture, beauty, lament, glory, and iconography.
-- psychology_inputs: 574 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: pattern perception, attachment, trauma, habit, desire, identity, and repair.
+- biblical_languages: 428 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: original-language depth before using Greek, Hebrew, Aramaic, or translation claims.
+- world_languages: 665 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: global translation, metaphor, oral tradition, and language-family breadth.
+- all_texts: 521 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: sacred, wisdom, legal, poetic, ritual, oral, and philosophical comparison.
+- other_religious_texts: 453 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: respectful comparison across traditions without flattening differences.
+- theologians: 1,123 notes; target 30-75, review cap 120; above review cap - pause unless thin lanes are growing. Purpose: primary-text theology and disagreements across eras.
+- history_inputs: 577 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: power, conflict, memory, reform, and consequences.
+- visual_art: 508 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: image, form, gesture, beauty, lament, glory, and iconography.
+- psychology_inputs: 576 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: pattern perception, attachment, trauma, habit, desire, identity, and repair.
 - human_stories: 144 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: lived grief, repair, vocation, community, and transformation.
-- cultural_inputs: 889 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: politics, economics, technology, ecology, health, work, and education.
+- cultural_inputs: 896 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: politics, economics, technology, ecology, health, work, and education.
 - modern_literature: 236 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: narrative recurrence and limits through literature summaries.
 - deep_sources: 414 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: math, statistics, science, suffering, and counterargument guardrails.
-- pattern_tests: 251 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: pressure tests that challenge claims without becoming the whole project.
-- research_documents: 848 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: method, cloud review, claim rules, ledgers, and synthesis policy.
+- pattern_tests: 252 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: pressure tests that challenge claims without becoming the whole project.
+- research_documents: 857 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: method, cloud review, claim rules, ledgers, and synthesis policy.
 No lane is below its minimum target, but broad claims still need source-specific review.
 
 Reviewed Source Packs
@@ -2750,17 +2758,17 @@ Practice loop:
 - Review: look for fruit over time: love, truth, humility, justice, patience, and hope.
 Use it for family conflict, work, grief, spiritual gifts, interreligious encounter, justice, creativity, and pattern perception; review the fruit before strengthening the claim.
 - Trinitarian signal: strong Trinitarian signal
-- Father: 7,884
-- Son: 6,827
-- Holy Spirit: 1,853
+- Father: 8,007
+- Son: 6,839
+- Holy Spirit: 1,863
 
 Strongest research layers:
-- Life And Consciousness: 7,273
-- Meaning And Logos: 6,167
-- Physical Order: 2,696
-- Moral Response: 2,509
-- Transformation: 2,230
-- Worship And Community: 1,648
+- Life And Consciousness: 7,364
+- Meaning And Logos: 6,240
+- Physical Order: 2,699
+- Moral Response: 2,537
+- Transformation: 2,236
+- Worship And Community: 1,661
 
 Music-note science/math support:
 - Mathematical Structure: 323
@@ -2777,27 +2785,27 @@ Lyric meaning support:
 - Moral Confrontation: 12
 
 Cultural meaning support:
-- Desire And Longing: 967
-- Moral Confrontation: 620
-- Creation And Order: 168
+- Desire And Longing: 974
+- Moral Confrontation: 626
+- Creation And Order: 169
 - Communal Practice: 133
-- Transformation And Hope: 130
+- Transformation And Hope: 131
 
 Cross-layer synthesis support:
-- Psychological Process: 3,259
-- Counter-Reading: 3,095
-- Historical Context: 2,426
-- Language Semantics: 1,965
+- Psychological Process: 3,276
+- Counter-Reading: 3,114
+- Historical Context: 2,453
+- Language Semantics: 1,966
 - Embodied Practice: 902
-- Original-Language Witness: 831
-- Depth: early synthesis signal: 1,530
-- Depth: contextual interpretation: 687
-- Depth: lens detected but still word-heavy: 608
+- Original-Language Witness: 833
+- Depth: early synthesis signal: 1,542
+- Depth: contextual interpretation: 688
+- Depth: lens detected but still word-heavy: 614
 - Depth: multi-lens understanding: 169
 - Depth: cross-layer synthesis: 72
 
 Comparative validity support:
-- useful counter-reading, not validation: 679
+- useful counter-reading, not validation: 683
 - shared-human pattern signal: 84
 - explicit Trinitarian overlap; check source context: 40
 - strong shared-human pattern; Trinitarian claim still needs Christian sources: 37
@@ -2811,12 +2819,12 @@ Global language/text coverage:
 
 Cloud reference review:
 - Reviewed cloud-reference markers: 5
-- Unreviewed cloud-reference markers: 54
+- Unreviewed cloud-reference markers: 58
 - Treat cloud references as leads until checked against original sources, author expertise, date, publication venue, and counterarguments.
 
 Theologian pattern-design support:
-- Trinity: 613
-- Pneumatology: 446
+- Trinity: 615
+- Pneumatology: 448
 - Christology: 365
 - Theodicy And Suffering: 314
 - Creation: 213
@@ -2824,12 +2832,12 @@ Theologian pattern-design support:
 
 Pressure-test result:
 ---------------------
-- needs deeper review but still plausible: 134
+- needs deeper review but still plausible: 135
 - resilient under pressure: 113
 
 Hold-under-friction result:
 ---------------------------
-- not enough friction to judge hold: 132
+- not enough friction to judge hold: 133
 - pressure present but hold question is underdeveloped: 104
 - provisionally holds; needs stronger review: 8
 - does not hold yet under this friction: 2
@@ -2935,10 +2943,10 @@ Pressure test: Test against dementia, disability, racism, caste, poverty, trauma
 Daily-life practice: Treat the person in front of you as bearing dignity before achievement. Practice listening, protection, patience, advocacy, and worship that includes the weak and overlooked.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Life And Consciousness: high internal signal (20,195 signals)
-- Meaning And Logos: high internal signal (27,693 signals)
-- Moral Response: high internal signal (15,478 signals)
-- Worship And Community: high internal signal (14,780 signals)
+- Life And Consciousness: high internal signal (20,353 signals)
+- Meaning And Logos: high internal signal (27,879 signals)
+- Moral Response: high internal signal (15,572 signals)
+- Worship And Community: high internal signal (14,839 signals)
 
 Chapter 2: Cross And Reversal Pattern
 -------------------------------------
@@ -2955,9 +2963,9 @@ Pressure test: Test against abuse, domestic violence, spiritual manipulation, st
 Daily-life practice: Practice humility, truth-telling, forgiveness with boundaries, justice for victims, and hope that does not deny wounds.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Meaning And Logos: high internal signal (27,693 signals)
-- Moral Response: high internal signal (15,478 signals)
-- Transformation: high internal signal (15,119 signals)
+- Meaning And Logos: high internal signal (27,879 signals)
+- Moral Response: high internal signal (15,572 signals)
+- Transformation: high internal signal (15,192 signals)
 
 Chapter 3: Creation-To-Consciousness Pattern
 --------------------------------------------
@@ -2974,10 +2982,10 @@ Pressure test: Test against evolution debates, disability, animal consciousness,
 Daily-life practice: Practice wonder, stewardship, embodied care, learning, humility, and worship that honors creation without confusing creation with the Creator.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Physical Order: high internal signal (10,152 signals)
-- Life And Consciousness: high internal signal (20,195 signals)
-- Moral Response: high internal signal (15,478 signals)
-- Worship And Community: high internal signal (14,780 signals)
+- Physical Order: high internal signal (10,195 signals)
+- Life And Consciousness: high internal signal (20,353 signals)
+- Moral Response: high internal signal (15,572 signals)
+- Worship And Community: high internal signal (14,839 signals)
 
 Chapter 4: Trinity-As-Behavior Pattern
 --------------------------------------
@@ -2994,9 +3002,9 @@ Pressure test: Test against modalism, tritheism, vague symbolism, authoritarian 
 Daily-life practice: Receive creation as gift, follow Christ in concrete obedience, and test Spirit-led change by love, holiness, humility, unity, and service.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Physical Order: high internal signal (10,152 signals)
-- Meaning And Logos: high internal signal (27,693 signals)
-- Transformation: high internal signal (15,119 signals)
+- Physical Order: high internal signal (10,195 signals)
+- Meaning And Logos: high internal signal (27,879 signals)
+- Transformation: high internal signal (15,192 signals)
 
 Chapter 5: Moral Transformation Pattern
 ---------------------------------------
@@ -3013,9 +3021,9 @@ Pressure test: abuse, cheap grace, unresolved harm, and failed repair tests
 Daily-life practice: practice confession, accountability, repair, and mercy without denial.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Moral Response: high internal signal (15,478 signals)
-- Transformation: high internal signal (15,119 signals)
-- Worship And Community: high internal signal (14,780 signals)
+- Moral Response: high internal signal (15,572 signals)
+- Transformation: high internal signal (15,192 signals)
+- Worship And Community: high internal signal (14,839 signals)
 
 
 Research Detail
@@ -3024,79 +3032,79 @@ Research Detail
 1. Image Of God Pattern
 -----------------------
 Status: high internal signal; not proof
-Layer signal total: 78,146
+Layer signal total: 78,643
 Layers present: 4/4
 Pattern: Mind -> Symbol -> Moral Agency -> Relationship -> Worship
 Interpretation: Human beings are pattern-recognizing, meaning-making, morally accountable, relational creatures. Christianity interprets this through the image of God.
 Layer support:
-- Life And Consciousness: 20,195 (high internal signal)
-- Meaning And Logos: 27,693 (high internal signal)
-- Moral Response: 15,478 (high internal signal)
-- Worship And Community: 14,780 (high internal signal)
+- Life And Consciousness: 20,353 (high internal signal)
+- Meaning And Logos: 27,879 (high internal signal)
+- Moral Response: 15,572 (high internal signal)
+- Worship And Community: 14,839 (high internal signal)
 Evidence needed: Genesis, theological anthropology, cognitive science, social cognition, moral psychology, and worship studies.
 Risk to avoid: Do not collapse the image of God into intelligence alone.
 
 2. Cross And Reversal Pattern
 -----------------------------
 Status: high internal signal; not proof
-Layer signal total: 58,290
+Layer signal total: 58,643
 Layers present: 3/3
 Pattern: Power -> Humility | Violence -> Forgiveness | Suffering -> Redemption | Death -> Resurrection
 Interpretation: Jesus introduces a reversal pattern where transformation comes through sacrifice, mercy, and resurrection hope.
 Layer support:
-- Meaning And Logos: 27,693 (high internal signal)
-- Moral Response: 15,478 (high internal signal)
-- Transformation: 15,119 (high internal signal)
+- Meaning And Logos: 27,879 (high internal signal)
+- Moral Response: 15,572 (high internal signal)
+- Transformation: 15,192 (high internal signal)
 Evidence needed: Gospels, Pauline theology, creeds, atonement theology, martyrdom studies, and psychology of forgiveness.
 Risk to avoid: Do not romanticize suffering or ignore injustice.
 
 3. Creation-To-Consciousness Pattern
 ------------------------------------
 Status: high internal signal; not proof
-Layer signal total: 60,605
+Layer signal total: 60,959
 Layers present: 4/4
 Pattern: Physical Order -> Life -> Consciousness -> Moral Awareness -> Worship
 Interpretation: The universe contains layers that move from matter and law toward life, mind, responsibility, and worship.
 Layer support:
-- Physical Order: 10,152 (high internal signal)
-- Life And Consciousness: 20,195 (high internal signal)
-- Moral Response: 15,478 (high internal signal)
-- Worship And Community: 14,780 (high internal signal)
+- Physical Order: 10,195 (high internal signal)
+- Life And Consciousness: 20,353 (high internal signal)
+- Moral Response: 15,572 (high internal signal)
+- Worship And Community: 14,839 (high internal signal)
 Evidence needed: Physics, biology, cognitive science, theological anthropology, and anthropology of worship.
 Risk to avoid: Avoid implying a simple linear proof from physics to worship.
 
 4. Trinity-As-Behavior Pattern
 ------------------------------
 Status: high internal signal; not proof
-Layer signal total: 52,964
+Layer signal total: 53,266
 Layers present: 3/3
 Pattern: Father Creates -> Son Redeems -> Spirit Transforms
 Interpretation: Christian belief forms a behavioral map: humans receive life, encounter redemption, and are changed into a new way of living.
 Layer support:
-- Physical Order: 10,152 (high internal signal)
-- Meaning And Logos: 27,693 (high internal signal)
-- Transformation: 15,119 (high internal signal)
+- Physical Order: 10,195 (high internal signal)
+- Meaning And Logos: 27,879 (high internal signal)
+- Transformation: 15,192 (high internal signal)
 Evidence needed: Creeds, Trinitarian theology, Christology, pneumatology, worship practice, and lived Christian formation.
 Risk to avoid: Keep the Trinity theological and relational, not merely symbolic psychology.
 
 5. Moral Transformation Pattern
 -------------------------------
 Status: high internal signal; not proof
-Layer signal total: 45,377
+Layer signal total: 45,603
 Layers present: 3/3
 Pattern: Sin -> Conviction -> Repentance -> Forgiveness -> New Life
 Interpretation: Christianity repeatedly frames human behavior as transformable, not fixed. The pattern is moral repair through grace.
 Layer support:
-- Moral Response: 15,478 (high internal signal)
-- Transformation: 15,119 (high internal signal)
-- Worship And Community: 14,780 (high internal signal)
+- Moral Response: 15,572 (high internal signal)
+- Transformation: 15,192 (high internal signal)
+- Worship And Community: 14,839 (high internal signal)
 Evidence needed: Scripture, Augustine, pastoral theology, moral psychology, forgiveness research, and spiritual formation studies.
 Risk to avoid: Do not reduce grace to self-improvement psychology.
 
 Top-Five Pattern Competition
 ----------------------------
 The top five should compete under pressure before being merged into one master pattern.
-Current pressure-test material is most concentrated in: Science Guardrail (495), Suffering Without Resolution (424), Counterexample Pressure (241), Injustice And Corruption (71), Practical Case Study (39).
+Current pressure-test material is most concentrated in: Science Guardrail (497), Suffering Without Resolution (425), Counterexample Pressure (242), Injustice And Corruption (71), Practical Case Study (39).
 
 1. Image Of God Pattern
 - Best use: connects mind, symbol, moral agency, relationship, dignity, and worship.
@@ -3196,8 +3204,8 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Documents analyzed: 801
-Total analyzed words: 881,230
+Documents analyzed: 810
+Total analyzed words: 890,165
 The strongest signal is currently around God and Divine Attributes, Theology and Logos, Creation and Order. This suggests the research set is beginning to connect conceptual, human, and analytical dimensions.
 
 Christ-Centered Foundation
@@ -3215,32 +3223,32 @@ Pattern acceptance rule: patterns are secondary observations. They must be teste
 
 Theme Signals
 -------------
-- God and Divine Attributes: 25,452
-- Theology and Logos: 6,291
-- Creation and Order: 6,111
-- Jesus and Christology: 5,559
-- Faith and Trust: 3,454
-- Philosophy and Meaning: 3,317
-- Moral Transformation: 3,174
-- Physics and Natural Law: 3,104
-- Anthropology and Culture: 3,044
-- Spirituality and Worship: 1,907
-- Mathematics and Intelligibility: 1,181
-- Holy Spirit and Pneumatology: 998
-- Mathematical Theophany: 972
-- AI and Pattern Recognition: 793
-- Quantum Physics and Uncertainty: 158
-- Biology and Neuroscience: 128
+- God and Divine Attributes: 25,467
+- Theology and Logos: 6,367
+- Creation and Order: 6,186
+- Jesus and Christology: 5,563
+- Faith and Trust: 3,599
+- Philosophy and Meaning: 3,319
+- Moral Transformation: 3,199
+- Anthropology and Culture: 3,195
+- Physics and Natural Law: 3,108
+- Spirituality and Worship: 1,915
+- Mathematics and Intelligibility: 1,191
+- Holy Spirit and Pneumatology: 1,004
+- Mathematical Theophany: 990
+- AI and Pattern Recognition: 816
+- Quantum Physics and Uncertainty: 140
+- Biology and Neuroscience: 129
 
 Trinitarian Pattern Lens
 ------------------------
 Signal: strong Trinitarian signal
 The analyzer treats Father, Son, and Holy Spirit as distinct persons and one God. It looks for each person separately, then checks whether the corpus keeps them relationally connected.
-- Father: 7,884
+- Father: 8,007
   Role: Source, Creator, giver of being, providential care, and holy authority.
-- Son: 6,827
+- Son: 6,839
   Role: Word/Logos, revelation, incarnation, redemption, reconciliation, and resurrection.
-- Holy Spirit: 1,853
+- Holy Spirit: 1,863
   Role: Living presence, conviction, gifts, communion, sanctification, and transformation.
 
 Trinitarian Evidence Samples
@@ -3278,19 +3286,19 @@ Trinitarian Co-Presence Samples
 Meaning Guardrails
 ------------------
 The analyzer now checks whether a pattern has contextual movement, not only repeated vocabulary.
-- Creation And Order: 6,020
-- Desire And Longing: 4,187
-- Transformation And Hope: 3,798
-- Moral Confrontation: 3,232
-- Communal Practice: 2,726
-- Alienation And Lament: 2,161
+- Creation And Order: 6,035
+- Desire And Longing: 4,210
+- Transformation And Hope: 3,816
+- Moral Confrontation: 3,318
+- Communal Practice: 2,731
+- Alienation And Lament: 2,170
 
 Source Review Guardrails
 ------------------------
-- Scholarly Or Scientific Source: 5,057
-- Primary Or Classical Source: 1,119
-- Practical Lived Source: 644
-- Unreviewed Cloud Reference: 54
+- Scholarly Or Scientific Source: 5,276
+- Primary Or Classical Source: 1,145
+- Practical Lived Source: 660
+- Unreviewed Cloud Reference: 58
 - Speculative Source: 46
 - Reviewed Cloud Reference: 5
 - Cloud references are candidate leads until reviewed against the original source, author qualifications, publication context, and counterarguments.
@@ -3301,23 +3309,23 @@ Model: Physical Order -> Mathematical Structure -> Mathematical Theophany -> Qua
 The corpus contains evidence across every layer of the proposed model. This supports treating layered convergence as a serious research hypothesis, not as proof of divine reality.
 
 Layer Scores:
-- Physical Order: 2,696 (high internal signal)
+- Physical Order: 2,699 (high internal signal)
   Test: Is reality described as ordered, law-like, created, or providential?
-- Mathematical Structure: 655 (moderate internal signal)
+- Mathematical Structure: 656 (moderate internal signal)
   Test: Does the corpus connect reality with mathematical or logical intelligibility?
-- Mathematical Theophany: 1,332 (high internal signal)
+- Mathematical Theophany: 1,352 (high internal signal)
   Test: Can mathematical order, pattern, symmetry, logic, infinity, or beauty be read cautiously as secondary signs within creation after Christ, Scripture, doctrine, and rival explanations remain in view?
-- Quantum Probability: 193 (early signal)
+- Quantum Probability: 175 (early signal)
   Test: Does the corpus include disciplined uncertainty rather than simple determinism?
-- Life And Consciousness: 7,273 (high internal signal)
+- Life And Consciousness: 7,364 (high internal signal)
   Test: Does the corpus connect ordered reality with life, mind, or personhood?
-- Meaning And Logos: 6,167 (high internal signal)
+- Meaning And Logos: 6,240 (high internal signal)
   Test: Does the corpus connect intelligibility with meaning, Logos, wisdom, or truth?
-- Moral Response: 2,509 (high internal signal)
+- Moral Response: 2,537 (high internal signal)
   Test: Does the corpus connect meaning with moral accountability or response?
-- Worship And Community: 1,648 (high internal signal)
+- Worship And Community: 1,661 (high internal signal)
   Test: Does the corpus connect belief with embodied practice and community?
-- Transformation: 2,230 (high internal signal)
+- Transformation: 2,236 (high internal signal)
   Test: Does the corpus connect divine presence with personal or communal change?
 
 Layer Evidence Samples
@@ -3379,18 +3387,18 @@ Transformation
 
 Hypothesis Test Domains
 -----------------------
-- Historical Theology: 7,023 (strongly represented)
-- Scripture And Early Christian Logos: 3,431 (strongly represented)
-- Philosophy Of Science: 2,882 (strongly represented)
-- World Languages And Translation: 1,985 (strongly represented)
-- History And Cultural Memory: 1,462 (strongly represented)
-- Physics And Quantum Mechanics: 1,460 (strongly represented)
-- Visual Art And Symbol: 1,064 (strongly represented)
-- Cognitive Science: 1,059 (strongly represented)
-- Mathematical Theophany: 973 (strongly represented)
-- Anthropology And Psychology Of Worship: 855 (strongly represented)
-- Philosophy Of Mathematics: 569 (strongly represented)
-- Biblical Greek And Hebrew: 568 (strongly represented)
+- Historical Theology: 7,022 (strongly represented)
+- Scripture And Early Christian Logos: 3,447 (strongly represented)
+- Philosophy Of Science: 2,884 (strongly represented)
+- World Languages And Translation: 2,042 (strongly represented)
+- History And Cultural Memory: 1,564 (strongly represented)
+- Physics And Quantum Mechanics: 1,445 (strongly represented)
+- Visual Art And Symbol: 1,095 (strongly represented)
+- Cognitive Science: 1,083 (strongly represented)
+- Mathematical Theophany: 993 (strongly represented)
+- Anthropology And Psychology Of Worship: 885 (strongly represented)
+- Biblical Greek And Hebrew: 668 (strongly represented)
+- Philosophy Of Mathematics: 570 (strongly represented)
 
 Repeated Terms
 --------------
@@ -3400,20 +3408,20 @@ Repeated Terms
 - lord: 8,280
 - him: 7,086
 - said: 5,700
-- review: 4,833
+- review: 5,207
 - there: 4,703
 - man: 4,487
-- source: 4,189
+- source: 4,234
 - things: 4,033
 - will: 3,847
-- metadata: 3,334
+- metadata: 3,612
 - obj: 3,239
 - were: 3,189
 - one: 2,885
 - out: 2,776
 - you: 2,699
+- candidate: 2,605
 - israel: 2,578
-- king: 2,548
 
 Cross-Disciplinary Pattern Candidates
 -------------------------------------
@@ -3539,8 +3547,8 @@ God and Divine Attributes
 - cross_layer_source_specific_casebook.md: ## Case 4: Gifts Of The Holy Ghost Across Cultures  - Theologian lane: gifts must be ordered by love, fruit, doctrine, and communal   discernment.
 - daily_cloud_reference_review_log.md: - Counterargument: technical quantum work does not support vague claims about   prayer, consciousness, or God.
 - daily_cloud_reference_review_log.md: ### Melanchthon and Patristic Thought  - Queue route: theologians, christian sources - Current label: candidate_lead_only - Reason: Metadata suggests relevance to Reformation reception of patristic   Christ, grace, Trinity, and creation themes, but no summary was available.
-- daily_evaluation_queue.md: ### The Symbols of Eternal Return and the Eternal Return of Symbols in Freidrich Nietzsche's Also Sprach Zarathustra  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: art_beauty - Layer routes: visual_
-- daily_evaluation_queue.md: ### “BEING WITH GOD”: PRAYER BIOGRAPHIES, MYSTICISM IN OLD AGE, AND COMPASSIONATE LOVE AMONG OLDER JESUITS  - Review status: machine_assessed_strong_scholarly_candidate - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: podcast_testimon
+- daily_evaluation_queue.md: ### God, Master of Arts: On the Relation between Art and Religion  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: visual_media_patterns - Layer routes: visual_art, human_stories, cultu
+- daily_evaluation_queue.md: - URL: https://memrabiblia.org/en/etymology  Hebrew הַלְלוּיָהּ (hallelujah) Praise the Lord### Messiah Hebrew מָשִׁיחַ (mashiach) / Μεσσίας (Messias) Anointed one### Christ Greek Χριστός (Christos) Anointed one### Logos Greek λόγος (logos) Word; reason; discourse### Agape Greek 
 - divine_pattern_concept.md: The broader vision is not about creating a digital god.
 - evidence_discernment_distinction.md: It asks what the pattern may mean before God and how a person or community should respond.
 - evidence_discernment_distinction.md: It may say, for example, that Christians interpret order, Logos, moral response, and transformation through Father, Son, and Holy Spirit.
@@ -3728,6 +3736,8 @@ Faith and Trust
 - beyond_doctrinal_assent_a_bowen_informed_review_and_contextual_pastoral_framewor_6fcb432dcb4a.md: - Keep confidence effect as none until this note is manually reviewed.
 - beyond_normative_developmental_scripts_reading_for_reproductive_becomings_in_con_252954d02a8d.md: Genres  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-18T17:29:04.528051+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: dissertation - Year: 2026 - URL: https://hdl.handle.net/1773/57765 - 
 - beyond_normative_developmental_scripts_reading_for_reproductive_becomings_in_con_252954d02a8d.md: - Keep confidence effect as none until this note is manually reviewed.
+- bias_in_the_science_and_religion_dialogue_a_critique_of_nature_of_evidence_in_re_653505390fc8.md: A Critique of “Nature of Evidence in Religion and Natural Science”  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article -
+- bias_in_the_science_and_religion_dialogue_a_critique_of_nature_of_evidence_in_re_653505390fc8.md: - Keep confidence effect as none until this note is manually reviewed.
 - birthing_justice_towards_a_feminist_liberation_theo_ethical_analysis_of_economic_dcd30baf1f87.md: # Birthing justice: Towards a feminist liberation theo-ethical analysis of economic justice and maternal mortality  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-29T17:33:11.103780+00:00  ## Candidate Metadat
 - birthing_justice_towards_a_feminist_liberation_theo_ethical_analysis_of_economic_dcd30baf1f87.md: - Keep confidence effect as none until this note is manually reviewed.
 - black_gold_trustworthiness_in_artistic_research_seen_from_the_sidelines_of_arts_06f8ce09bce7.md: # Black gold: trustworthiness in artistic research (seen from the sidelines of arts and health)  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-14T15:44:49.346284+00:00  ## Candidate Metadata  - Provider: Cros
@@ -3938,6 +3948,8 @@ Faith and Trust
 - comparative_theology_sociological_enquiry_and_power_relations_4e843e2cba1a.md: - Keep confidence effect as none until this note is manually reviewed.
 - comparative_theology_today_3fefb104475b.md: # Comparative Theology Today  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-30T16:29:34.809277+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: other - Year: 2010 - URL: https://doi.org/10.10
 - comparative_theology_today_3fefb104475b.md: - Keep confidence effect as none until this note is manually reviewed.
+- complexity_theory_and_the_historical_study_of_religion_navigating_the_transdisci_3b44280740d9.md: # Complexity theory and the historical study of religion: navigating the transdisciplinary space between the Humanities and the Natural Sciences  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.0636
+- complexity_theory_and_the_historical_study_of_religion_navigating_the_transdisci_3b44280740d9.md: - Keep confidence effect as none until this note is manually reviewed.
 - computational_social_science_and_sociology_3c2350d65c7e.md: # Computational Social Science and Sociology  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-14T05:04:45.149428+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article - Year: 2020 - URL: htt
 - computational_social_science_and_sociology_3c2350d65c7e.md: - Keep confidence effect as none until this note is manually reviewed.
 - conclusion_cce9a6cdef65.md: # CONCLUSION  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-19T03:21:01.083306+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 2015 - URL: https://doi.org/10.2307/j.ctt1
@@ -4094,6 +4106,8 @@ Faith and Trust
 - ethics_and_technology_some_issues_c638c6b8a3bf.md: - Keep confidence effect as none until this note is manually reviewed.
 - ethics_in_politics_why_it_matters_more_than_ever_and_how_it_can_make_a_differenc_2b7dbeb39048.md: # Ethics in politics : why it matters more than ever and how it can make a difference  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-20T14:40:39.383091+00:00  ## Candidate Metadata  - Provider: OpenAlex - Sou
 - ethics_in_politics_why_it_matters_more_than_ever_and_how_it_can_make_a_differenc_2b7dbeb39048.md: - Keep confidence effect as none until this note is manually reviewed.
+- ethics_of_care_as_practical_theology_in_muslim_women_s_gender_jihad_communities_c0ada24d326a.md: # Ethics of Care as Practical Theology in Muslim Women's Gender Jihad Communities: a Synthesis of Four Dimensions  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata
+- ethics_of_care_as_practical_theology_in_muslim_women_s_gender_jihad_communities_c0ada24d326a.md: - Keep confidence effect as none until this note is manually reviewed.
 - ethics_power_and_academic_corruption_b360ec317447.md: - URL: https://doi.org/10.2139/ssrn.1872073 - DOI: 10.2139/ssrn.1872073 - Tags: general_research_methods - Layer routes: research_documents, deep_sources - Primary layer: research_documents - Media kind: none - Requires multimodal review: False - Automated evidence: moderate_scho
 - ethics_power_and_academic_corruption_b360ec317447.md: - Keep confidence effect as none until this note is manually reviewed.
 - evidence_on_human_origins_a_rediscovered_source_in_the_upper_siwaliks_of_norther_ee761333b0d3.md: # Evidence on Human Origins A Rediscovered Source in the Upper Siwaliks of Northern Pakistan  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-25T16:43:15.783787+00:00  ## Candidate Metadata  - Provider: Crossre
@@ -4106,6 +4120,8 @@ Faith and Trust
 - expanding_the_scope_and_implications_of_energy_research_a_guide_to_key_themes_an_c393b671da0c.md: - Keep confidence effect as none until this note is manually reviewed.
 - expert_consensus_methods_in_the_humanities_an_exploration_of_their_potential_0f239d2696bc.md: # Expert Consensus Methods In The Humanities - An Exploration of their Potential  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-20T18:17:56.271338+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source t
 - expert_consensus_methods_in_the_humanities_an_exploration_of_their_potential_0f239d2696bc.md: - Keep confidence effect as none until this note is manually reviewed.
+- explorations_in_reconciliation_new_directions_in_theology_34eeb0bc8bc5.md: # Explorations in Reconciliation: New Directions in Theology  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: book - Year: 20
+- explorations_in_reconciliation_new_directions_in_theology_34eeb0bc8bc5.md: - Keep confidence effect as none until this note is manually reviewed.
 - exploring_co_teaching_in_higher_education_core_elements_for_a_practical_approach_35c557b45c4a.md: # Exploring co-teaching in higher education: Core elements for a practical approach  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-05T15:15:17.732092+00:00  ## Candidate Metadata  - Provider: OpenAlex - Sourc
 - exploring_co_teaching_in_higher_education_core_elements_for_a_practical_approach_35c557b45c4a.md: - Keep confidence effect as none until this note is manually reviewed.
 - exploring_the_boundaries_between_epigenetics_and_religiosity_spirituality_a_syst_a95440e62536.md: Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-31T19:50:47.682139+00:00  ## Candidate Metadata  - Provider: PubMed - Source type: Journal Article - Year: 2026 - URL: https://pubmed.ncbi.nlm.nih.gov/42552725/ -
@@ -4194,6 +4210,8 @@ Faith and Trust
 - hearing_voices_demonic_and_divine_2f7c94e39095.md: - Keep confidence effect as none until this note is manually reviewed.
 - heartbeat_ee822093a086.md: # Heartbeat  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-26T16:20:31.116421+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135/9781
 - heartbeat_ee822093a086.md: - Keep confidence effect as none until this note is manually reviewed.
+- heaven_and_earth_a_systematic_review_of_theories_on_the_relationship_between_rel_15220211e916.md: # Heaven and earth: a systematic review of theories on the relationship between religion and environmental behaviour  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metad
+- heaven_and_earth_a_systematic_review_of_theories_on_the_relationship_between_rel_15220211e916.md: - Keep confidence effect as none until this note is manually reviewed.
 - heidegger_ai_textual_research_investigations_die_berwindung_der_metaphysik_overc_a069a21d453a.md: - URL: https://philarchive.org/rec/FERHAT-23 - DOI: none - Tags: general_research_methods - Layer routes: research_documents, deep_sources - Primary layer: research_documents - Media kind: none - Requires multimodal review: False - Automated evidence: strong_scholarly_candidate (
 - heidegger_ai_textual_research_investigations_die_berwindung_der_metaphysik_overc_a069a21d453a.md: - Keep confidence effect as none until this note is manually reviewed.
 - heidegger_ai_textual_research_investigations_nietzsche_and_metahistories_german_b847c428b2fe.md: # Heidegger AI Textual Research Investigations: Nietzsche and Metahistories German Idealism  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-03T20:31:38.165788+00:00  ## Candidate Metadata  - Provider: OpenAlex
@@ -4364,6 +4382,8 @@ Faith and Trust
 - liberation_theology_in_asia_be7cf01ca2b7.md: - Keep confidence effect as none until this note is manually reviewed.
 - liberation_theology_modernity_and_sexual_difference_6a93f69ddbf3.md: # Liberation Theology, Modernity and Sexual Difference  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-26T19:51:42.233313+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 
 - liberation_theology_modernity_and_sexual_difference_6a93f69ddbf3.md: - Keep confidence effect as none until this note is manually reviewed.
+- liberation_theology_the_latin_american_christian_response_to_transnational_capit_29f3b0b8e818.md: # Liberation Theology: The Latin American Christian Response to Transnational Capitalism  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata  - Provider: OpenAlex - 
+- liberation_theology_the_latin_american_christian_response_to_transnational_capit_29f3b0b8e818.md: - Keep confidence effect as none until this note is manually reviewed.
 - libraries_427d1e8865ec.md: # Libraries  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-14T19:06:22.839605+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135/9781
 - libraries_427d1e8865ec.md: - Keep confidence effect as none until this note is manually reviewed.
 - lifetime_exposure_to_suicide_and_current_use_of_suicide_prevention_competencies_35385e7c5c20.md: Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-26T22:55:57.376160+00:00  ## Candidate Metadata  - Provider: Europe PMC - Source type: scholarly metadata - Year: 2026 - URL: https://doi.org/10.1007/s10943-026-0
@@ -4460,6 +4480,8 @@ Faith and Trust
 - newman_theology_and_the_crisis_of_liberal_education_3038b907e600.md: - Keep confidence effect as none until this note is manually reviewed.
 - no_right_to_retreat_why_the_left_needs_reconnaissance_in_force_and_an_expansion_a010cbd27917.md: # No Right to Retreat: Why the Left Needs Reconnaissance in Force and an Expansion Strategy Today  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-15T18:05:01.609706+00:00  ## Candidate Metadata  - Provider: Op
 - no_right_to_retreat_why_the_left_needs_reconnaissance_in_force_and_an_expansion_a010cbd27917.md: - Keep confidence effect as none until this note is manually reviewed.
+- non_religious_pastoral_care_a_practical_guide_2a6fb74a33d8.md: # Non-religious pastoral care: a practical guide  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 201
+- non_religious_pastoral_care_a_practical_guide_2a6fb74a33d8.md: - Keep confidence effect as none until this note is manually reviewed.
 - non_standard_models_and_the_sociology_of_cosmology_adcf556a602f.md: # Non-standard Models and the Sociology of Cosmology  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-24T14:38:06.793781+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: preprint - Year: 2013 -
 - non_standard_models_and_the_sociology_of_cosmology_adcf556a602f.md: - Keep confidence effect as none until this note is manually reviewed.
 - note_on_methodology_the_coefficient_of_variation_5459e1767a49.md: # Note on Methodology: The Coefficient of Variation  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-22T14:18:11.850767+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 
@@ -4498,6 +4520,8 @@ Faith and Trust
 - pastoral_care_and_environmental_justice_in_okavango_water_governance_97a2aeb7e989.md: - Keep confidence effect as none until this note is manually reviewed.
 - pastoral_care_in_practical_theology_93caff7c11ed.md: # Pastoral Care in Practical Theology  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-26T22:55:57.376160+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 2018 - URL: ht
 - pastoral_care_in_practical_theology_93caff7c11ed.md: - Keep confidence effect as none until this note is manually reviewed.
+- pastoral_supervision_an_annotated_bibliography_4cd7e4a2e61f.md: # Pastoral Supervision: An Annotated Bibliography  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 20
+- pastoral_supervision_an_annotated_bibliography_4cd7e4a2e61f.md: - Keep confidence effect as none until this note is manually reviewed.
 - pastoral_theology_and_catastrophic_disaster_7f62f06655c8.md: # Pastoral Theology and Catastrophic Disaster  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-24T14:38:06.793781+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 2006 -
 - pastoral_theology_and_catastrophic_disaster_7f62f06655c8.md: - Keep confidence effect as none until this note is manually reviewed.
 - pastoral_theology_as_public_theology_in_relation_to_the_clinic_f5af1d26ab0b.md: # PASTORAL THEOLOGY AS PUBLIC THEOLOGY IN RELATION TO THE CLINIC  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-31T15:59:34.095223+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-art
@@ -4800,6 +4824,8 @@ Faith and Trust
 - the_concept_of_education_religion_philosophy_ethics_and_science_8648125298a3.md: - Keep confidence effect as none until this note is manually reviewed.
 - the_conflict_of_the_faculties_perspectives_on_artistic_research_and_academia_cbafb6952a51.md: Perspectives on Artistic Research and Academia  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-14T04:42:23.635030+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: book - Year: 2012 - URL: http
 - the_conflict_of_the_faculties_perspectives_on_artistic_research_and_academia_cbafb6952a51.md: - Keep confidence effect as none until this note is manually reviewed.
+- the_continuum_of_control_legal_religious_medical_and_aesthetic_regulation_of_the_9d19b98fe896.md: # The Continuum of Control: Legal, Religious, Medical, and Aesthetic Regulation of the Female Body Across History  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata
+- the_continuum_of_control_legal_religious_medical_and_aesthetic_regulation_of_the_9d19b98fe896.md: - Keep confidence effect as none until this note is manually reviewed.
 - the_contribution_of_law_to_interdisciplinary_conversations_on_law_and_religion_f15060946f98.md: # The contribution of law to interdisciplinary conversations on law and religion  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-18T17:08:48.057590+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source t
 - the_contribution_of_law_to_interdisciplinary_conversations_on_law_and_religion_f15060946f98.md: - Keep confidence effect as none until this note is manually reviewed.
 - the_craft_of_interdisciplinary_research_and_methods_in_0ff20518ac2b.md: - URL: https://policyreview.info/articles/analysis/introduction-interdisciplinary-research-methods-cybersecurity - DOI: none - Tags: general_research_methods - Layer routes: research_documents, deep_sources, visual_art, human_stories - Primary layer: research_documents - Media ki
@@ -5099,13 +5125,13 @@ Faith and Trust
 - cloud_reference_review_checklist.md: Confidence effect: mark whether the source can increase confidence, only    generate questions, or should be rejected.
 - cloud_reference_review_policy.md: Evidence rule:  Unreviewed cloud references can suggest research questions, but they should not increase confidence in a divine pattern.
 - cloud_reference_review_policy.md: It does not make the source reviewed evidence, does not increase confidence, and does not bypass original-source, author, publication-context, or counterargument checks.
-- cloud_references_summary.md: - Tags: world_languages_translation - Layer routes: world_languages, all_texts - Primary layer: world_languages - Provider: OpenAlex - Quality: scholarly metadata - Media kind: none - Requires multimodal review: False - Automated evidence: strong_scholarly_candidate (11) - Auto r
 - cloud_references_summary.md: - Tags: world_languages_translation - Layer routes: world_languages, all_texts - Primary layer: world_languages - Provider: Tavily Search - Quality: open web result - Media kind: none - Requires multimodal review: False - Automated evidence: weak_scholarly_candidate (4) - Auto re
+- cloud_references_summary.md: ## The role of offensive metaphors in Chinese diplomatic discourse  - Tags: world_languages_translation - Layer routes: world_languages, all_texts - Primary layer: world_languages - Provider: OpenAlex - Quality: scholarly metadata - Media kind: none - Requires multimodal review: 
 - cross_layer_source_specific_casebook.md: - Pattern signal: suffering, love, injustice, witness, and hope converge.
 - daily_cloud_reference_review_log.md: ### There is Hope for a Tree: Lament and Hope in Conversation with Polydoxy  - Queue route: visual_art, cultural_inputs, history_inputs, all_texts - Current label: reviewed_limited_evidence - Reason: Abstract suggests contemporary theology, lament, hope, multiplicity,   apophatic
 - daily_cloud_reference_review_log.md: - Small claim allowed: some contemporary theological sources connect lament,   hope, and ecological pressure.
 - daily_evaluation_queue.md: Review rule: unreviewed daily candidates can shape research questions, but they should not increase confidence in a divine pattern until the original source, author expertise, source type, publication context, and counterarguments are checked.
-- daily_evaluation_queue.md: ## Newest Candidate Material  ### Aspects of Dante’s theology of redemption: Eden, the Fall, and Christ in Dante with respect to Augustine  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tag
+- daily_evaluation_queue.md: ## Newest Candidate Material  ### The Importance of the Doctrine of the Trinity in Reformed Theology  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians
 - divine_pattern_concept.md: It is about using AI as an analytical tool to explore connections between science, faith, and human experience.
 - evidence_discernment_distinction.md: A disciplined theological assistant must separate what has been observed from how faith discerns and practices what has been observed.
 - evidence_discernment_distinction.md: It must become discernible in human life as truthful attention, moral response, community practice, spiritual formation, service, repair, lament, hope, or worship.
@@ -5215,8 +5241,8 @@ Jesus and Christology
 - cross_layer_source_specific_casebook.md: - Biblical-language lane: cross, suffering, witness, Spirit, and resurrection   vocabulary must be read in context.
 - daily_cloud_reference_review_log.md: ### Melanchthon and Patristic Thought  - Queue route: theologians, christian sources - Current label: candidate_lead_only - Reason: Metadata suggests relevance to Reformation reception of patristic   Christ, grace, Trinity, and creation themes, but no summary was available.
 - daily_cloud_reference_review_log.md: - Small claim allowed: possible source for cross-era theologian continuity.
-- daily_evaluation_queue.md: ## Newest Candidate Material  ### Aspects of Dante’s theology of redemption: Eden, the Fall, and Christ in Dante with respect to Augustine  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tag
-- daily_evaluation_queue.md: ### A study of Matthew 8.16-17 : seeing Jesus' healing as the fulfilment of Isaiah 53.4a through narrative analysis  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: trinity - Layer routes: theologians
+- daily_evaluation_queue.md: ### Christ and the Common Life: Political Theology and the Case for Democracy  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: politics_justice - Layer routes: cultural_inputs, history_
+- daily_evaluation_queue.md: Matthew 1:23 draws on this Greek wording to frame Jesus’ birth.
 - evidence_discernment_distinction.md: It may say, for example, that Christians interpret order, Logos, moral response, and transformation through Father, Son, and Holy Spirit.
 - external_review_protocol.md: ### Theologian Or Historical Theologian  Primary questions:  - Does the claim preserve orthodox boundaries around Trinity, incarnation,   creation, sin, grace, resurrection, and new creation?
 - friction_layer.md: - Christian resolution: Christianity emphasizes grace, redemption through Christ, and transformation by the Holy Spirit.
@@ -5277,7 +5303,8 @@ Holy Spirit and Pneumatology
 - cross_layer_source_specific_casebook.md: ## Case 2: Translation Of Spirit / Breath / Wind  - World-language lane: terms for breath, wind, life, spirit, and divine agency   differ across languages.
 - daily_cloud_reference_review_log.md: ### Dwelling Amid Ruins: Hope, Lament, and Necropolitics  - Queue route: visual_art, cultural_inputs - Current label: candidate_lead_only - Reason: Metadata suggests lament, hope, ruins, and necropolitics, but no   summary was available.
 - daily_cloud_reference_review_log.md: - Smallest claim allowed: Nicene confession explicitly names Father, Son, and   Holy Spirit and is a strong doctrinal anchor for Trinitarian boundary-setting.
-- daily_evaluation_queue.md: ### The Abraham story as theological inspiration for pastoral care – a practical theological study based on a creational reading of the book of Genesis  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument
+- daily_evaluation_queue.md: - URL: https://memrabiblia.org/en/etymology  Hebrew הַלְלוּיָהּ (hallelujah) Praise the Lord### Messiah Hebrew מָשִׁיחַ (mashiach) / Μεσσίας (Messias) Anointed one### Christ Greek Χριστός (Christos) Anointed one### Logos Greek λόγος (logos) Word; reason; discourse### Agape Greek 
+- daily_evaluation_queue.md: ### The ethic of traditional communities and the spirit of healing justice : a grounded comparative analysis of three communities  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: cultural_practice_pat
 - evidence_discernment_distinction.md: It may say, for example, that Christians interpret order, Logos, moral response, and transformation through Father, Son, and Holy Spirit.
 - friction_layer.md: - Christian resolution: Christianity emphasizes grace, redemption through Christ, and transformation by the Holy Spirit.
 - friction_layer.md: - Christian resolution: Christianity emphasizes spiritual formation, grace, repentance, sanctification, and love that is not limited to the socially excellent.
@@ -5391,8 +5418,8 @@ Creation and Order
 - cross_layer_source_specific_casebook.md: - Language lane: wisdom terms carry different social and theological fields.
 - daily_cloud_reference_review_log.md: - Small claim allowed: historical sources may connect music theory, cosmology,   and mathematical order.
 - daily_cloud_reference_review_log.md: - Counterargument: perception research does not prove divine order.
-- daily_evaluation_queue.md: ## Newest Candidate Material  ### Aspects of Dante’s theology of redemption: Eden, the Fall, and Christ in Dante with respect to Augustine  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tag
-- daily_evaluation_queue.md: ### A study of Matthew 8.16-17 : seeing Jesus' healing as the fulfilment of Isaiah 53.4a through narrative analysis  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: trinity - Layer routes: theologians
+- daily_evaluation_queue.md: ## Newest Candidate Material  ### The Importance of the Doctrine of the Trinity in Reformed Theology  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians
+- daily_evaluation_queue.md: ### The all-embracing frame: Distance in the trinitarian theology of Hans Urs von Balthasar  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: unresolved_suffering - Layer routes: pattern
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - divine_pattern_concept.md: Research areas include theological concepts of divine order and Logos, genetic and neurological research related to spirituality, anthropological patterns in worship and religious behavior, and AI systems capable of large-scale pattern recognition across disciplines.
 - evidence_discernment_distinction.md: It may say, for example, that Christians interpret order, Logos, moral response, and transformation through Father, Son, and Holy Spirit.
@@ -5625,14 +5652,14 @@ Theology and Logos
 - cloud_reference_promotion_decision_log.md: - Author or venue context: the listed creator is `DIVINE RADIO ONLINE`; this is   not enough by itself to establish scholarly, ecclesial, historical, or   theological authority.
 - cloud_reference_promotion_decision_log.md: It may generate research questions for history,   politics, public theology, and media-rhetoric review, but it must not   strengthen any divine-pattern claim.
 - cloud_reference_review_policy.md: Evidence rule:  Unreviewed cloud references can suggest research questions, but they should not increase confidence in a divine pattern.
-- cloud_references_summary.md: ## The nature and measurement of meaning.
 - cloud_references_summary.md: - Tags: world_languages_translation - Layer routes: world_languages, all_texts - Primary layer: world_languages - Provider: Tavily Search - Quality: open web result - Media kind: none - Requires multimodal review: False - Automated evidence: weak_scholarly_candidate (4) - Auto re
+- cloud_references_summary.md: ## The theological significance of an analysis of the meaning of love from the perspective of the philosophy of theology  - Tags: world_languages_translation - Layer routes: world_languages, all_texts - Primary layer: world_languages - Provider: OpenAlex - Quality: scholarly meta
 - cross_layer_source_specific_casebook.md: ## Case 2: Translation Of Spirit / Breath / Wind  - World-language lane: terms for breath, wind, life, spirit, and divine agency   differ across languages.
 - cross_layer_source_specific_casebook.md: ## Case 3: Wisdom Across Traditions  - All-texts lane: wisdom literature, proverbs, philosophy, and moral teaching.
 - daily_cloud_reference_review_log.md: - Small claim allowed: historical sources may connect music theory, cosmology,   and mathematical order.
 - daily_cloud_reference_review_log.md: - Counterargument: perception research does not prove divine order.
 - daily_evaluation_queue.md: Review rule: unreviewed daily candidates can shape research questions, but they should not increase confidence in a divine pattern until the original source, author expertise, source type, publication context, and counterarguments are checked.
-- daily_evaluation_queue.md: ## Newest Candidate Material  ### Aspects of Dante’s theology of redemption: Eden, the Fall, and Christ in Dante with respect to Augustine  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tag
+- daily_evaluation_queue.md: ## Newest Candidate Material  ### The Importance of the Doctrine of the Trinity in Reformed Theology  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians
 - divine_pattern_concept.md: # Divine Pattern Concept  Over the past few weeks, I have been exploring an idea at the intersection of AI, theology, genetics, anthropology, and pattern recognition.
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - evidence_discernment_distinction.md: # Evidence And Discernment Distinction  Type: theological method rule Source status: active discipline rule  The Divine project should investigate recurring structures, archetypes, and narrative motifs without turning every recurrence into proof.
@@ -5707,6 +5734,8 @@ Spirituality and Worship
 - application_of_the_pcr_method_to_detect_the_falsification_of_sheep_milk_with_goa_c8de0c94f99a.md: The liturgical link is not that PCR is sacramental or symbolic proof, but that Christian worship trains truthful acknowledgment before God and neighbor; the technical source can only illustrate the need for honest witness.
 - argumentation_and_interdisciplinarity_reflections_from_the_oxford_argumentation_2a64d089a105.md: # Argumentation and interdisciplinarity: reflections from the Oxford Argumentation in Religion and Science Project | Disciplinary and Interdisciplinary Science Education Research | Springer Nature Link  Source status: auto-imported cloud candidate; not human-reviewed evidence Rev
 - argumentation_and_interdisciplinarity_reflections_from_the_oxford_argumentation_2a64d089a105.md: - URL: https://link.springer.com/article/10.1186/s43031-019-0006-9 - DOI: none - Tags: general_research_methods - Layer routes: research_documents, deep_sources, visual_art - Primary layer: research_documents - Media kind: none - Requires multimodal review: False - Automated evid
+- bias_in_the_science_and_religion_dialogue_a_critique_of_nature_of_evidence_in_re_653505390fc8.md: # Bias in the Science and Religion Dialogue?
+- bias_in_the_science_and_religion_dialogue_a_critique_of_nature_of_evidence_in_re_653505390fc8.md: A Critique of “Nature of Evidence in Religion and Natural Science”  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article -
 - book_review_a_more_profound_alleluia_theology_and_worship_in_harmony_ee1c835b96b7.md: # Book Review: A More Profound Alleluia: Theology and Worship in Harmony  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-17T19:07:22.346166+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: jou
 - book_review_an_outline_of_christian_worship_124c5f296b11.md: # Book Review: An Outline of Christian Worship  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-29T17:00:41.134653+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 1998 
 - book_review_christianity_and_comparative_religion_337956580fa9.md: # Book Review: Christianity and Comparative Religion  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-30T15:52:33.918461+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year:
@@ -5739,6 +5768,7 @@ Spirituality and Worship
 - cognitive_science_and_the_naturalness_of_religion_3b8690c4623e.md: # Cognitive Science and the Naturalness of Religion  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-17T12:23:28.879884+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article - Year: 2010 - U
 - comparative_theology_a_critical_and_methodological_perspective_9789004358461_900_f7c300578627.md: Contents Comparative Theology A Critical and Methodological Perspective 1 Paul Hedges Abstract 1 Keywords 1 Introduction 2 Part 1: Defining, Exploring, and Mapping a Field 5 The Old, the New, the Historical, and the Global 5 Key Figures: Comparative Theology and Comparative Relig
 - comparative_theology_after_religion_d8cbba3fe76f.md: # Comparative Theology after Religion?
+- complexity_theory_and_the_historical_study_of_religion_navigating_the_transdisci_3b44280740d9.md: # Complexity theory and the historical study of religion: navigating the transdisciplinary space between the Humanities and the Natural Sciences  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.0636
 - decolonising_theology_and_reconstructing_religious_identity_in_postcolonialniger_b83119d81989.md: # DECOLONISING THEOLOGY AND RECONSTRUCTING RELIGIOUS IDENTITY IN POSTCOLONIALNIGERIA: AN INTERDISCIPLINARY STUDY OF HISTORY AND RELIGION  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-14T19:05:40.329758+00:00
 - deep_silences_a_spiritual_autoethnography_reclaiming_inner_space_and_silence_as_fc77bc1ee624.md: # Deep silences : a spiritual autoethnography : reclaiming inner space and silence as a locus of the sacred  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-14T14:52:42.479830+00:00  ## Candidate Metadata  - Pr
 - divine_providence_natural_contingency_and_the_doctrine_of_transcendence_bdbacfde3aac.md: # Divine Providence, Natural Contingency, and the Doctrine of Transcendence  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-20T15:51:17.558731+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: 
@@ -5750,6 +5780,7 @@ Spirituality and Worship
 - faith_hope_and_the_love_of_money_ethics_economics_and_the_creation_of_crisis_5e3321323471.md: # Faith, hope and the love of money: ethics, economics and the creation of crisis  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-29T17:33:11.103780+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source 
 - five_times_daily_the_dynamics_of_prayer_worship_among_muslim_immigrants_in_st_jo_e2e0dd4ef07d.md: # Five times daily: the dynamics of prayer worship among Muslim immigrants in St.
 - gender_religion_and_nationalism_locating_muslim_women_in_indian_nationalist_disc_ef2576553891.md: # Gender, Religion and Nationalism: Locating Muslim women in Indian Nationalist Discourse in Momtaz Shah Nawaz’s The Heart Divided  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-14T19:05:40.329758+00:00  ## C
+- heaven_and_earth_a_systematic_review_of_theories_on_the_relationship_between_rel_15220211e916.md: # Heaven and earth: a systematic review of theories on the relationship between religion and environmental behaviour  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metad
 - historical_theology_and_spiritual_formation_a_call_494c0c8bd9fd.md: # Historical Theology and Spiritual Formation: A Call  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-28T15:19:17.325647+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year
 - home_interdisciplinary_humanities_collins_memorial_library_at_university_of_puge_d552215f29c4.md: The focus of this guide is mostly on interdisciplinary research in the humanities; you also may wish to consult the subject guides for specific disciplines within the humanities (Art, Literature, Music, History, Philosophy, Religion, Theatre).**.
 - humanities_research_approaches_in_the_humanities_social_sciences_or_sciences_res_7bb71091426d.md: - URL: https://libguides.wustl.edu/researchapproaches/humanities - DOI: none - Tags: general_research_methods - Layer routes: research_documents, deep_sources, visual_art, history_inputs, world_languages - Primary layer: research_documents - Media kind: none - Requires multimodal
@@ -5848,8 +5879,8 @@ Spirituality and Worship
 - cloud_references_summary.md: ## The translation of sacred texts  - Tags: world_languages_translation - Layer routes: world_languages, all_texts - Primary layer: world_languages - Provider: Crossref - Quality: scholarly metadata - Media kind: none - Requires multimodal review: False - Automated evidence: mode
 - daily_cloud_reference_review_log.md: - Counterargument: technical quantum work does not support vague claims about   prayer, consciousness, or God.
 - daily_cloud_reference_review_log.md: - Counterargument: science metadata does not support claims about divine action,   prayer, consciousness, or proof of God.
-- daily_evaluation_queue.md: ### “BEING WITH GOD”: PRAYER BIOGRAPHIES, MYSTICISM IN OLD AGE, AND COMPASSIONATE LOVE AMONG OLDER JESUITS  - Review status: machine_assessed_strong_scholarly_candidate - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: podcast_testimon
-- daily_evaluation_queue.md: ### Introduction: The Sacred in the Secular in European Literature  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: world_languages_translation - Layer routes: world_languages, all_text
+- daily_evaluation_queue.md: ### Einstein, sacred science, and quantum leaps a comparative analysis of western science, Native science and quantum physics paradigm  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: quantum_science_
+- daily_evaluation_queue.md: ### Religion, Social Inequality, and the Moral Imagination: Constructing a Justice-Oriented Civic Vision  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: politics_justice - Layer routes
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - divine_pattern_concept.md: It is about using AI as an analytical tool to explore connections between science, faith, and human experience.
 - evidence_discernment_distinction.md: A disciplined theological assistant must separate what has been observed from how faith discerns and practices what has been observed.
@@ -5944,6 +5975,7 @@ Biology and Neuroscience
 - cross_layer_source_specific_casebook.md: - Pattern signal: life, presence, and transformation are often embodied.
 - daily_cloud_reference_review_log.md: - Counterargument: technical quantum work does not support vague claims about   prayer, consciousness, or God.
 - daily_cloud_reference_review_log.md: - Counterargument: science metadata does not support claims about divine action,   prayer, consciousness, or proof of God.
+- daily_evaluation_queue.md: ### Genetics, religion and identity: a study of British Bangladeshis (2004-7)  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: cultural_practice_patterns - Layer routes: cultural_inputs
 - divine_pattern_concept.md: # Divine Pattern Concept  Over the past few weeks, I have been exploring an idea at the intersection of AI, theology, genetics, anthropology, and pattern recognition.
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - evidence_discernment_distinction.md: Practice a small embodied response.
@@ -5979,6 +6011,7 @@ Physics and Natural Law
 - a_unified_hypothesis_of_creation_and_consciousness_perception_enabled_by_a_unive_939c17cac463.md: We propose a unified hypothesis in which 'creation' is any entity or process with a beginning and an end in space and time.
 - an_agenda_for_future_social_sciences_and_humanities_research_on_energy_efficienc_8612dc675ce3.md: # An agenda for future Social Sciences and Humanities research on energy efficiency: 100 priority research questions  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-12T14:58:06.885862+00:00  ## Candidate Metad
 - causality_34a51da8f1e3.md: # Causality  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-01T19:13:13.261712+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135/9781
+- complexity_theory_and_the_historical_study_of_religion_navigating_the_transdisci_3b44280740d9.md: # Complexity theory and the historical study of religion: navigating the transdisciplinary space between the Humanities and the Natural Sciences  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.0636
 - deep_silences_a_spiritual_autoethnography_reclaiming_inner_space_and_silence_as_fc77bc1ee624.md: # Deep silences : a spiritual autoethnography : reclaiming inner space and silence as a locus of the sacred  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-14T14:52:42.479830+00:00  ## Candidate Metadata  - Pr
 - discerning_providence_how_the_reign_of_god_in_liberation_theology_explicates_div_aadf3f3571eb.md: In general, these and past treatments consolidate established discussions (such as those concerning divine action and causality, human and divine agency and the problem of suffering) rather than engaging liberative theologies of any variety.
 - divine_providence_in_the_clockwork_universe_5664578878ec.md: # Divine Providence in the Clockwork Universe  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-15T18:28:24.277995+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 2016 - UR
@@ -6023,6 +6056,7 @@ Physics and Natural Law
 - daily_cloud_reference_review_log.md: ### Quantum / Measurement / Physics Routed Candidates  - Queue route: deep_sources, pattern_tests - Current label: reviewed_limited_evidence - Reason: Technical metadata can help identify qualified science sources, but   arXiv/preprint or abstract-level material cannot support br
 - daily_cloud_reference_review_log.md: - Small claim allowed: quantum measurement, uncertainty, and physical law are   technical subjects requiring qualified sources and narrow wording.
 - daily_evaluation_queue.md: # Daily Evaluation Queue  This file is generated by internet_source_collector.py every time the daily cloud research workflow runs.
+- daily_evaluation_queue.md: ### Einstein, sacred science, and quantum leaps a comparative analysis of western science, Native science and quantum physics paradigm  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: quantum_science_
 - external_review_protocol.md: - Are probability, causality, quantum theory, neuroscience, and AI claims kept   narrow?
 - friction_layer.md: ### Darwin and Natural Selection  - Domain: Science <-> Theology - Evidence score: -1 - Evidence effect: serious_challenge_to_simple_design_arguments - Confidence: provisional - Review status: needs_science_source_review - Observation: Complex life can arise through natural proce
 - gold_standard_corpus_plan.md: Include philosophy of science, probability/statistics, mathematics, physics, AI pattern recognition, neuroscience, or biology only where source scope is clear.
@@ -6158,7 +6192,7 @@ Mathematics and Intelligibility
 - daily_cloud_reference_review_log.md: - Small claim allowed: historical sources may connect music theory, cosmology,   and mathematical order.
 - daily_cloud_reference_review_log.md: ### Quantum continuous measurements  - Queue route: deep_sources, pattern_tests - Current label: reviewed_limited_evidence - Reason: arXiv preprint appears technical and relevant to measurement and   stochastic quantum descriptions.
 - daily_evaluation_queue.md: Review rule: unreviewed daily candidates can shape research questions, but they should not increase confidence in a divine pattern until the original source, author expertise, source type, publication context, and counterarguments are checked.
-- daily_evaluation_queue.md: ### Chaucerian pathos  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: unresolved_suffering - Layer routes: pattern_tests, deep_sources, psychology_inputs, human_stories - Primary layer
+- daily_evaluation_queue.md: ### The all-embracing frame: Distance in the trinitarian theology of Hans Urs von Balthasar  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: unresolved_suffering - Layer routes: pattern
 - divine_pattern_concept.md: # Divine Pattern Concept  Over the past few weeks, I have been exploring an idea at the intersection of AI, theology, genetics, anthropology, and pattern recognition.
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - evidence_discernment_distinction.md: Evidence can show that a pattern appears, that it appears across lanes, that it has been interpreted by named sources, or that it survives a pressure test.
@@ -6322,7 +6356,7 @@ Mathematical Theophany
 - daily_cloud_reference_review_log.md: - Small claim allowed: historical sources may connect music theory, cosmology,   and mathematical order.
 - daily_cloud_reference_review_log.md: ### Quantum continuous measurements  - Queue route: deep_sources, pattern_tests - Current label: reviewed_limited_evidence - Reason: arXiv preprint appears technical and relevant to measurement and   stochastic quantum descriptions.
 - daily_evaluation_queue.md: Review rule: unreviewed daily candidates can shape research questions, but they should not increase confidence in a divine pattern until the original source, author expertise, source type, publication context, and counterarguments are checked.
-- daily_evaluation_queue.md: ### Chaucerian pathos  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: unresolved_suffering - Layer routes: pattern_tests, deep_sources, psychology_inputs, human_stories - Primary layer
+- daily_evaluation_queue.md: ### The all-embracing frame: Distance in the trinitarian theology of Hans Urs von Balthasar  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: unresolved_suffering - Layer routes: pattern
 - divine_pattern_concept.md: # Divine Pattern Concept  Over the past few weeks, I have been exploring an idea at the intersection of AI, theology, genetics, anthropology, and pattern recognition.
 - divine_pattern_concept.md: Research areas include theological concepts of divine order and Logos, genetic and neurological research related to spirituality, anthropological patterns in worship and religious behavior, and AI systems capable of large-scale pattern recognition across disciplines.
 - evidence_discernment_distinction.md: Evidence can show that a pattern appears, that it appears across lanes, that it has been interpreted by named sources, or that it survives a pressure test.
@@ -6400,12 +6434,10 @@ Quantum Physics and Uncertainty
 - claim_ledger.md: | | DP-008 | Keep as `analogy_only`; do not promote science or quantum material into proof.
 - cloud_reference_promotion_decision_log.md: ### Science / Quantum Candidates  - Default decision: `research_question_only`.
 - cloud_reference_review_policy.md: Pair any science, quantum, language-family, text-tradition, or    unresolved-suffering claim with a counterargument or narrow allowed    conclusion.
-- cloud_references_summary.md: ## The nature and measurement of meaning.
 - cloud_references_summary.md: The study applied TE to the polar interrogatives in the translation of the Qur’an initiated with the particle [hal] (roughly translated as is or is there).
 - daily_cloud_reference_review_log.md: ### Quantum continuous measurements  - Queue route: deep_sources, pattern_tests - Current label: reviewed_limited_evidence - Reason: arXiv preprint appears technical and relevant to measurement and   stochastic quantum descriptions.
 - daily_cloud_reference_review_log.md: - Small claim allowed: quantum measurement is technical and should be handled   through qualified sources.
-- daily_evaluation_queue.md: ### Quantum Weiss-Weinstein bounds for quantum metrology  - Review status: machine_assessed_moderate_scholarly_candidate - Evaluation use: can support cautious working claims when corroborated - Tags: quantum_science_guardrails - Layer routes: deep_sources, pattern_tests - Primar
-- daily_evaluation_queue.md: To investigate their fundamental limits and the possibility of quantum enhancements, researchers have for decades relied on the quantum Cramér-Rao lower error bounds pioneered by Helstrom.
+- daily_evaluation_queue.md: ### Einstein, sacred science, and quantum leaps a comparative analysis of western science, Native science and quantum physics paradigm  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: quantum_science_
 - evidence_discernment_distinction.md: Quantum uncertainty, mathematical beauty, narrative recurrence, or psychological pattern recognition may be compatible with a theological reading without proving it.
 - external_review_protocol.md: - Are probability, causality, quantum theory, neuroscience, and AI claims kept   narrow?
 - machine_drafted_review_companions.md: Reviewed Quantum Theory Guardrails, 2026-06-04  - Path: `deep_sources/reviewed_quantum_theory_guardrails_2026_06_04.md` - Draft status: machine_drafted_not_source_checked - Confidence effect: does_not_raise_confidence  - pastoral_safety: Machine-drafted placeholder: test whether 
@@ -6509,6 +6541,7 @@ Anthropology and Culture
 - between_victim_and_agent_a_third_way_feminist_account_of_trafficking_for_sex_wor_e384c2f0356e.md: # Between Victim and Agent: A Third-Way Feminist Account of Trafficking for Sex Work  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-22T15:32:01.547235+00:00  ## Candidate Metadata  - Provider: OpenAlex - Sour
 - beyond_doctrinal_assent_a_bowen_informed_review_and_contextual_pastoral_framewor_6fcb432dcb4a.md: # Beyond Doctrinal Assent: A Bowen-Informed Review and Contextual Pastoral Framework for Addressing Witchcraft Anxiety among Seventh-Day Adventists in Mashonaland East, Zimbabwe  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Impo
 - beyond_normative_developmental_scripts_reading_for_reproductive_becomings_in_con_252954d02a8d.md: Genres  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-18T17:29:04.528051+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: dissertation - Year: 2026 - URL: https://hdl.handle.net/1773/57765 - 
+- bias_in_the_science_and_religion_dialogue_a_critique_of_nature_of_evidence_in_re_653505390fc8.md: A Critique of “Nature of Evidence in Religion and Natural Science”  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article -
 - birthing_justice_towards_a_feminist_liberation_theo_ethical_analysis_of_economic_dcd30baf1f87.md: # Birthing justice: Towards a feminist liberation theo-ethical analysis of economic justice and maternal mortality  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-29T17:33:11.103780+00:00  ## Candidate Metadat
 - black_gold_trustworthiness_in_artistic_research_seen_from_the_sidelines_of_arts_06f8ce09bce7.md: # Black gold: trustworthiness in artistic research (seen from the sidelines of arts and health)  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-14T15:44:49.346284+00:00  ## Candidate Metadata  - Provider: Cros
 - black_to_the_future_making_the_case_for_indigenist_health_humanities_7340dcd31f75.md: # Black to the Future: Making the Case for Indigenist Health Humanities  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-23T15:55:34.835549+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: arti
@@ -6619,6 +6652,7 @@ Anthropology and Culture
 - comparative_theology_and_interreligious_dialogue_62f8629a337d.md: # Comparative Theology and Interreligious Dialogue  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-18T16:57:49.483644+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 2023
 - comparative_theology_sociological_enquiry_and_power_relations_4e843e2cba1a.md: # Comparative Theology, Sociological Enquiry, and Power Relations  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-21T14:30:36.615371+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapt
 - comparative_theology_today_3fefb104475b.md: # Comparative Theology Today  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-30T16:29:34.809277+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: other - Year: 2010 - URL: https://doi.org/10.10
+- complexity_theory_and_the_historical_study_of_religion_navigating_the_transdisci_3b44280740d9.md: # Complexity theory and the historical study of religion: navigating the transdisciplinary space between the Humanities and the Natural Sciences  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.0636
 - computational_social_science_and_sociology_3c2350d65c7e.md: # Computational Social Science and Sociology  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-14T05:04:45.149428+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article - Year: 2020 - URL: htt
 - conclusion_cce9a6cdef65.md: # CONCLUSION  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-19T03:21:01.083306+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 2015 - URL: https://doi.org/10.2307/j.ctt1
 - confucianism_93010e4ada24.md: # Confucianism  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-14T14:52:42.479830+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135/9
@@ -6701,6 +6735,7 @@ Anthropology and Culture
 - ethics_and_revolution_some_theses_on_power_authority_and_violence_afdcd0ee2235.md: # Ethics and Revolution: Some Theses on Power, Authority and Violence  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-16T18:34:17.358174+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journa
 - ethics_and_technology_some_issues_c638c6b8a3bf.md: # Ethics and Technology: Some Issues  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-25T14:40:10.485908+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: book - Year: 2018 - URL: http://tubdok.
 - ethics_in_politics_why_it_matters_more_than_ever_and_how_it_can_make_a_differenc_2b7dbeb39048.md: # Ethics in politics : why it matters more than ever and how it can make a difference  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-20T14:40:39.383091+00:00  ## Candidate Metadata  - Provider: OpenAlex - Sou
+- ethics_of_care_as_practical_theology_in_muslim_women_s_gender_jihad_communities_c0ada24d326a.md: # Ethics of Care as Practical Theology in Muslim Women's Gender Jihad Communities: a Synthesis of Four Dimensions  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata
 - ethics_power_and_academic_corruption_b360ec317447.md: # Ethics, Power, and Academic Corruption  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-15T14:18:21.277611+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: posted-content - Year: n.d.
 - ethics_power_and_academic_corruption_b360ec317447.md: - URL: https://doi.org/10.2139/ssrn.1872073 - DOI: 10.2139/ssrn.1872073 - Tags: general_research_methods - Layer routes: research_documents, deep_sources - Primary layer: research_documents - Media kind: none - Requires multimodal review: False - Automated evidence: moderate_scho
 - evidence_on_human_origins_a_rediscovered_source_in_the_upper_siwaliks_of_norther_ee761333b0d3.md: # Evidence on Human Origins A Rediscovered Source in the Upper Siwaliks of Northern Pakistan  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-25T16:43:15.783787+00:00  ## Candidate Metadata  - Provider: Crossre
@@ -6708,6 +6743,7 @@ Anthropology and Culture
 - existentialism_43dcc640a617.md: # Existentialism  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-21T19:08:11.019518+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135
 - expanding_the_scope_and_implications_of_energy_research_a_guide_to_key_themes_an_c393b671da0c.md: # Expanding the scope and implications of energy research: A guide to key themes and concepts from the Social Sciences and Humanities  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-06T16:41:44.307363+00:00  #
 - expert_consensus_methods_in_the_humanities_an_exploration_of_their_potential_0f239d2696bc.md: # Expert Consensus Methods In The Humanities - An Exploration of their Potential  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-20T18:17:56.271338+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source t
+- explorations_in_reconciliation_new_directions_in_theology_34eeb0bc8bc5.md: # Explorations in Reconciliation: New Directions in Theology  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: book - Year: 20
 - exploring_co_teaching_in_higher_education_core_elements_for_a_practical_approach_35c557b45c4a.md: # Exploring co-teaching in higher education: Core elements for a practical approach  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-05T15:15:17.732092+00:00  ## Candidate Metadata  - Provider: OpenAlex - Sourc
 - exploring_the_boundaries_between_epigenetics_and_religiosity_spirituality_a_syst_a95440e62536.md: Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-31T19:50:47.682139+00:00  ## Candidate Metadata  - Provider: PubMed - Source type: Journal Article - Year: 2026 - URL: https://pubmed.ncbi.nlm.nih.gov/42552725/ -
 - eye_tracking_evidence_for_the_snarc_effect_unveiling_attentional_stages_b15c1f74493e.md: # Eye-Tracking Evidence for the SNARC Effect: Unveiling Attentional Stages  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-07T18:35:48.365190+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: j
@@ -6753,6 +6789,7 @@ Anthropology and Culture
 - healthcare_without_profit_an_embodied_theological_vision_dbad0a522596.md: # Healthcare Without Profit: An Embodied Theological Vision  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-21T14:30:36.615371+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article - Year: 
 - hearing_voices_demonic_and_divine_2f7c94e39095.md: # Hearing Voices, Demonic and Divine  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-28T19:20:25.480051+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: book - Year: 2018 - URL: https://doi.or
 - heartbeat_ee822093a086.md: # Heartbeat  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-26T16:20:31.116421+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135/9781
+- heaven_and_earth_a_systematic_review_of_theories_on_the_relationship_between_rel_15220211e916.md: # Heaven and earth: a systematic review of theories on the relationship between religion and environmental behaviour  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metad
 - heidegger_ai_textual_research_investigations_die_berwindung_der_metaphysik_overc_a069a21d453a.md: # Heidegger AI Textual Research Investigations: Die Überwindung der Metaphysik Overcoming of Metaphysics (1938/39) (GA 67)  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-16T17:53:31.654050+00:00  ## Candidate
 - heidegger_ai_textual_research_investigations_die_berwindung_der_metaphysik_overc_a069a21d453a.md: - URL: https://philarchive.org/rec/FERHAT-23 - DOI: none - Tags: general_research_methods - Layer routes: research_documents, deep_sources - Primary layer: research_documents - Media kind: none - Requires multimodal review: False - Automated evidence: strong_scholarly_candidate (
 - heidegger_ai_textual_research_investigations_nietzsche_and_metahistories_german_b847c428b2fe.md: # Heidegger AI Textual Research Investigations: Nietzsche and Metahistories German Idealism  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-03T20:31:38.165788+00:00  ## Candidate Metadata  - Provider: OpenAlex
@@ -6848,6 +6885,7 @@ Anthropology and Culture
 - liberation_theology_after_the_end_of_history_the_refusal_to_cease_suffering_e27d40573d49.md: # Liberation Theology after the End of History: The Refusal to Cease Suffering  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-08T16:04:21.957751+00:00  ## Candidate Metadata  - Provider: Crossref - Source typ
 - liberation_theology_in_asia_be7cf01ca2b7.md: # Liberation theology in Asia  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-07T16:32:08.656269+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 2007 - URL: https://doi.o
 - liberation_theology_modernity_and_sexual_difference_6a93f69ddbf3.md: # Liberation Theology, Modernity and Sexual Difference  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-26T19:51:42.233313+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 
+- liberation_theology_the_latin_american_christian_response_to_transnational_capit_29f3b0b8e818.md: # Liberation Theology: The Latin American Christian Response to Transnational Capitalism  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata  - Provider: OpenAlex - 
 - libraries_427d1e8865ec.md: # Libraries  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-14T19:06:22.839605+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135/9781
 - lifetime_exposure_to_suicide_and_current_use_of_suicide_prevention_competencies_35385e7c5c20.md: Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-26T22:55:57.376160+00:00  ## Candidate Metadata  - Provider: Europe PMC - Source type: scholarly metadata - Year: 2026 - URL: https://doi.org/10.1007/s10943-026-0
 - literature_and_theology_new_interdisciplinary_spaces_christian_scholar_s_review_9c3c8c6e4f46.md: # Literature and Theology: New Interdisciplinary Spaces - Christian Scholar’s Review  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-30T15:52:33.918461+00:00  ## Candidate Metadata  - Provider: Tavily Search -
@@ -6900,6 +6938,7 @@ Anthropology and Culture
 - newman_s_theological_method_and_today_6b22f5464280.md: # Newman’s Theological Method and Today  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-17T17:49:38.704534+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 1977 - URL: htt
 - newman_theology_and_the_crisis_of_liberal_education_3038b907e600.md: # Newman, Theology and the Crisis of Liberal Education  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-15T18:28:24.277995+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Yea
 - no_right_to_retreat_why_the_left_needs_reconnaissance_in_force_and_an_expansion_a010cbd27917.md: # No Right to Retreat: Why the Left Needs Reconnaissance in Force and an Expansion Strategy Today  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-15T18:05:01.609706+00:00  ## Candidate Metadata  - Provider: Op
+- non_religious_pastoral_care_a_practical_guide_2a6fb74a33d8.md: # Non-religious pastoral care: a practical guide  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 201
 - non_standard_models_and_the_sociology_of_cosmology_adcf556a602f.md: # Non-standard Models and the Sociology of Cosmology  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-24T14:38:06.793781+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: preprint - Year: 2013 -
 - note_on_methodology_the_coefficient_of_variation_5459e1767a49.md: # Note on Methodology: The Coefficient of Variation  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-22T14:18:11.850767+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 
 - novak_michael_ed_liberation_theology_and_the_liberal_society_589fc7dba747.md: Liberation Theology and the Liberal Society  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-17T19:32:08.437139+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 1992 - U
@@ -6920,6 +6959,7 @@ Anthropology and Culture
 - pacifying_lebanon_violence_power_and_expertise_in_the_middle_east_edeae85fc802.md: # Pacifying Lebanon : violence, power and expertise in the Middle East  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-08T16:04:21.957751+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: disse
 - pastoral_care_and_environmental_justice_in_okavango_water_governance_97a2aeb7e989.md: # Pastoral care and environmental justice in Okavango water governance  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-13T20:49:58.009161+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: artic
 - pastoral_care_in_practical_theology_93caff7c11ed.md: # Pastoral Care in Practical Theology  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-26T22:55:57.376160+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 2018 - URL: ht
+- pastoral_supervision_an_annotated_bibliography_4cd7e4a2e61f.md: # Pastoral Supervision: An Annotated Bibliography  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 20
 - pastoral_theology_and_catastrophic_disaster_7f62f06655c8.md: # Pastoral Theology and Catastrophic Disaster  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-24T14:38:06.793781+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 2006 -
 - pastoral_theology_as_public_theology_in_relation_to_the_clinic_f5af1d26ab0b.md: # PASTORAL THEOLOGY AS PUBLIC THEOLOGY IN RELATION TO THE CLINIC  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-31T15:59:34.095223+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-art
 - pastoral_theology_in_response_to_the_problem_of_suffering_and_pain_963498a8638b.md: # Pastoral Theology in Response to the Problem of Suffering and Pain  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-13T14:57:13.375142+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal
@@ -7079,6 +7119,7 @@ Anthropology and Culture
 - the_complex_nuances_of_mesoamerican_religion_potential_monotheistic_developments_d3084d2f7895.md: # The Complex Nuances of Mesoamerican Religion: Potential Monotheistic Developments in Aztec Religion  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-31T18:12:34.373661+00:00  ## Candidate Metadata  - Provider
 - the_concept_of_education_religion_philosophy_ethics_and_science_8648125298a3.md: # The Concept of Education Religion, Philosophy, Ethics and Science  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-26T19:51:42.233313+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article 
 - the_conflict_of_the_faculties_perspectives_on_artistic_research_and_academia_cbafb6952a51.md: Perspectives on Artistic Research and Academia  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-14T04:42:23.635030+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: book - Year: 2012 - URL: http
+- the_continuum_of_control_legal_religious_medical_and_aesthetic_regulation_of_the_9d19b98fe896.md: # The Continuum of Control: Legal, Religious, Medical, and Aesthetic Regulation of the Female Body Across History  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata
 - the_contribution_of_law_to_interdisciplinary_conversations_on_law_and_religion_f15060946f98.md: # The contribution of law to interdisciplinary conversations on law and religion  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-18T17:08:48.057590+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source t
 - the_craft_of_interdisciplinary_research_and_methods_in_0ff20518ac2b.md: Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-30T15:52:33.918461+00:00  ## Candidate Metadata  - Provider: Tavily Search - Source type: open web result via Tavily - Year: n.d.
 - the_craft_of_interdisciplinary_research_and_methods_in_0ff20518ac2b.md: - URL: https://policyreview.info/articles/analysis/introduction-interdisciplinary-research-methods-cybersecurity - DOI: none - Tags: general_research_methods - Layer routes: research_documents, deep_sources, visual_art, human_stories - Primary layer: research_documents - Media ki
@@ -7256,14 +7297,14 @@ Anthropology and Culture
 - cloud_reference_review_checklist.md: Counterargument: name at least one serious rival reading or limitation,    preferably from a qualified critic, another tradition, historical-critical    reading, scientific explanation, psychology/sociology, trauma-informed    reading, or harmed-community perspective.
 - cloud_reference_review_checklist.md: Tradition and context: note religious tradition, language, era, genre, and    community context.
 - cloud_reference_review_policy.md: Pair any science, quantum, language-family, text-tradition, or    unresolved-suffering claim with a counterargument or narrow allowed    conclusion.
-- cloud_references_summary.md: - Tags: world_languages_translation - Layer routes: world_languages, all_texts - Primary layer: world_languages - Provider: OpenAlex - Quality: scholarly metadata - Media kind: none - Requires multimodal review: False - Automated evidence: strong_scholarly_candidate (11) - Auto r
 - cloud_references_summary.md: - Tags: world_languages_translation - Layer routes: world_languages, all_texts - Primary layer: world_languages - Provider: Tavily Search - Quality: open web result - Media kind: none - Requires multimodal review: False - Automated evidence: weak_scholarly_candidate (4) - Auto re
+- cloud_references_summary.md: ## The role of offensive metaphors in Chinese diplomatic discourse  - Tags: world_languages_translation - Layer routes: world_languages, all_texts - Primary layer: world_languages - Provider: OpenAlex - Quality: scholarly metadata - Media kind: none - Requires multimodal review: 
 - cross_layer_source_specific_casebook.md: - Counter-reading: shared wisdom may reflect human social learning rather than   direct Trinitarian evidence.
 - cross_layer_source_specific_casebook.md: - Required revision: label broad recurrence as shared human pattern unless   Christian sources carry the distinct claim.
 - daily_cloud_reference_review_log.md: # Daily Cloud Reference Review Log  Type: cloud-reference review Source status: human review log  This log starts reviewing routed daily cloud candidates.
 - daily_cloud_reference_review_log.md: ### There is Hope for a Tree: Lament and Hope in Conversation with Polydoxy  - Queue route: visual_art, cultural_inputs, history_inputs, all_texts - Current label: reviewed_limited_evidence - Reason: Abstract suggests contemporary theology, lament, hope, multiplicity,   apophatic
 - daily_evaluation_queue.md: Media rule: videos, podcasts, and images can be found and queued, but they cannot strengthen a claim until a caption/transcript or direct human/MLLM observation note records what is actually present in the media.
-- daily_evaluation_queue.md: ## Newest Candidate Material  ### Aspects of Dante’s theology of redemption: Eden, the Fall, and Christ in Dante with respect to Augustine  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tag
+- daily_evaluation_queue.md: ## Newest Candidate Material  ### The Importance of the Doctrine of the Trinity in Reformed Theology  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians
 - divine_pattern_concept.md: # Divine Pattern Concept  Over the past few weeks, I have been exploring an idea at the intersection of AI, theology, genetics, anthropology, and pattern recognition.
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - evidence_discernment_distinction.md: It asks what the pattern may mean before God and how a person or community should respond.
@@ -7461,7 +7502,7 @@ AI and Pattern Recognition
 - daily_cloud_reference_review_log.md: ### Quantum continuous measurements  - Queue route: deep_sources, pattern_tests - Current label: reviewed_limited_evidence - Reason: arXiv preprint appears technical and relevant to measurement and   stochastic quantum descriptions.
 - daily_cloud_reference_review_log.md: ### Mere Christian Forgiveness  - Queue route: psychology_inputs, human_stories, pattern_tests - Current label: reviewed_limited_evidence - Reason: Metadata suggests forgiveness is treated through stress-and-coping   theory, which is useful for psychology/theology boundaries.
 - daily_evaluation_queue.md: Review rule: unreviewed daily candidates can shape research questions, but they should not increase confidence in a divine pattern until the original source, author expertise, source type, publication context, and counterarguments are checked.
-- daily_evaluation_queue.md: ### A study of Matthew 8.16-17 : seeing Jesus' healing as the fulfilment of Isaiah 53.4a through narrative analysis  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: trinity - Layer routes: theologians
+- daily_evaluation_queue.md: ### The all-embracing frame: Distance in the trinitarian theology of Hans Urs von Balthasar  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: unresolved_suffering - Layer routes: pattern
 - divine_pattern_concept.md: # Divine Pattern Concept  Over the past few weeks, I have been exploring an idea at the intersection of AI, theology, genetics, anthropology, and pattern recognition.
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - evidence_discernment_distinction.md: Evidence can show that a pattern appears, that it appears across lanes, that it has been interpreted by named sources, or that it survives a pressure test.
@@ -7561,6 +7602,7 @@ Philosophy and Meaning
 - ethics_and_revolution_some_theses_on_power_authority_and_violence_afdcd0ee2235.md: # Ethics and Revolution: Some Theses on Power, Authority and Violence  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-16T18:34:17.358174+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journa
 - ethics_and_technology_some_issues_c638c6b8a3bf.md: # Ethics and Technology: Some Issues  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-25T14:40:10.485908+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: book - Year: 2018 - URL: http://tubdok.
 - ethics_in_politics_why_it_matters_more_than_ever_and_how_it_can_make_a_differenc_2b7dbeb39048.md: # Ethics in politics : why it matters more than ever and how it can make a difference  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-20T14:40:39.383091+00:00  ## Candidate Metadata  - Provider: OpenAlex - Sou
+- ethics_of_care_as_practical_theology_in_muslim_women_s_gender_jihad_communities_c0ada24d326a.md: # Ethics of Care as Practical Theology in Muslim Women's Gender Jihad Communities: a Synthesis of Four Dimensions  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata
 - ethics_power_and_academic_corruption_b360ec317447.md: # Ethics, Power, and Academic Corruption  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-15T14:18:21.277611+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: posted-content - Year: n.d.
 - faith_hope_and_the_love_of_money_ethics_economics_and_the_creation_of_crisis_5e3321323471.md: # Faith, hope and the love of money: ethics, economics and the creation of crisis  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-29T17:33:11.103780+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source 
 - feminist_theological_ethics_a56918e6e24a.md: # Feminist theological ethics  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-01T16:29:31.697219+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 2019 - URL: https://doi.o
@@ -7653,14 +7695,14 @@ Philosophy and Meaning
 - claim_ledger.md: | | DP-008 | Quantum or science references may support humility about causality and knowledge, but they do not prove prayer, consciousness, or God.
 - cloud_reference_promotion_decision_log.md: - Reason: theology search results often point to useful works, but the pattern   must not treat metadata as doctrine.
 - cloud_reference_promotion_decision_log.md: - Reason: science sources can discipline claims, but they do not prove God.
-- cloud_references_summary.md: ## The nature and measurement of meaning.
 - cloud_references_summary.md: ## The theological significance of an analysis of the meaning of love from the perspective of the philosophy of theology  - Tags: world_languages_translation - Layer routes: world_languages, all_texts - Primary layer: world_languages - Provider: OpenAlex - Quality: scholarly meta
+- cloud_references_summary.md: - Tags: world_languages_translation - Layer routes: world_languages, all_texts, visual_art - Primary layer: world_languages - Provider: Europe PMC - Quality: scholarly metadata - Media kind: none - Requires multimodal review: False - Automated evidence: strong_scholarly_candidate
 - cross_layer_source_specific_casebook.md: - Psychology lane: breath practices affect attention, emotion, and embodied   experience.
 - cross_layer_source_specific_casebook.md: ## Case 3: Wisdom Across Traditions  - All-texts lane: wisdom literature, proverbs, philosophy, and moral teaching.
 - daily_cloud_reference_review_log.md: ## Review Batch: 2026-05-22 Routed Queue  ### MUSICA MUNDANA, ARISTOTELIAN NATURAL PHILOSOPHY AND PTOLEMAIC ASTRONOMY  - Queue route: music_notes, deep_sources - Current label: reviewed_limited_evidence - Reason: Scholarly metadata points to music, natural philosophy, and astrono
 - daily_cloud_reference_review_log.md: ### Simultaneous consonance in music perception and composition  - Queue route: music_notes, deep_sources - Current label: reviewed_limited_evidence - Reason: Psychology/perception scholarship may help test claims about   consonance, perception, and music cognition.
-- daily_evaluation_queue.md: The framework allows testing of quantum algorithms through simulation and enables running them on actual quantum hardware using a back-end connecting to the IBM Quantum Experience cloud service.
-- daily_evaluation_queue.md: ### Doing Science: Methods and Philosophy  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: quantum_science_guardrails - Layer routes: deep_sources, pattern_tests - Primary layer: deep_s
+- daily_evaluation_queue.md: ### Etudes on the Philosophy of Music  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: music_math - Layer routes: music_notes, deep_sources - Primary layer: music_notes - Provider: Open
+- daily_evaluation_queue.md: ### An examination of the Tree of Life and Tree of Knowledge In Irish Christian art and iconography  - Review status: machine_assessed_strong_scholarly_candidate - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: art_beauty - Layer rout
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - divine_pattern_concept.md: It is about using AI as an analytical tool to explore connections between science, faith, and human experience.
 - evidence_discernment_distinction.md: Theological interpretation connects evidence and discernment through Christian doctrine, scripture, tradition, reason, and lived practice.
@@ -7775,73 +7817,73 @@ Candidate Rankings
 1. Image Of God Pattern
 -----------------------
 Status: high internal signal; not proof
-Layer signal total: 17,597
+Layer signal total: 17,802
 Layers present: 4/4
 Pattern: Mind -> Symbol -> Moral Agency -> Relationship -> Worship
 Interpretation: Human beings are pattern-recognizing, meaning-making, morally accountable, relational creatures. Christianity interprets this through the image of God.
 Layer support:
-- Life And Consciousness: 7,273 (high internal signal)
-- Meaning And Logos: 6,167 (high internal signal)
-- Moral Response: 2,509 (high internal signal)
-- Worship And Community: 1,648 (high internal signal)
+- Life And Consciousness: 7,364 (high internal signal)
+- Meaning And Logos: 6,240 (high internal signal)
+- Moral Response: 2,537 (high internal signal)
+- Worship And Community: 1,661 (high internal signal)
 Evidence needed: Genesis, theological anthropology, cognitive science, social cognition, moral psychology, and worship studies.
 Risk to avoid: Do not collapse the image of God into intelligence alone.
 
 2. Providence And Contingency Pattern
 -------------------------------------
 Status: well-represented hypothesis; needs review
-Layer signal total: 16,329
+Layer signal total: 16,478
 Layers present: 4/4
 Pattern: Stable Law -> Contingent Events -> Emergent Complexity -> Meaningful History
 Interpretation: Divine providence may be studied as a theological interpretation of a world that is ordered yet open, lawful yet historically unfolding.
 Layer support:
-- Physical Order: 2,696 (high internal signal)
-- Quantum Probability: 193 (early signal)
-- Life And Consciousness: 7,273 (high internal signal)
-- Meaning And Logos: 6,167 (high internal signal)
+- Physical Order: 2,699 (high internal signal)
+- Quantum Probability: 175 (early signal)
+- Life And Consciousness: 7,364 (high internal signal)
+- Meaning And Logos: 6,240 (high internal signal)
 Evidence needed: Historical theology on providence, philosophy of causality, physics, biology, complexity, and history.
 Risk to avoid: Do not confuse providence with easy prediction or visible control of every event.
 
 3. Creation-To-Consciousness Pattern
 ------------------------------------
 Status: high internal signal; not proof
-Layer signal total: 14,126
+Layer signal total: 14,261
 Layers present: 4/4
 Pattern: Physical Order -> Life -> Consciousness -> Moral Awareness -> Worship
 Interpretation: The universe contains layers that move from matter and law toward life, mind, responsibility, and worship.
 Layer support:
-- Physical Order: 2,696 (high internal signal)
-- Life And Consciousness: 7,273 (high internal signal)
-- Moral Response: 2,509 (high internal signal)
-- Worship And Community: 1,648 (high internal signal)
+- Physical Order: 2,699 (high internal signal)
+- Life And Consciousness: 7,364 (high internal signal)
+- Moral Response: 2,537 (high internal signal)
+- Worship And Community: 1,661 (high internal signal)
 Evidence needed: Physics, biology, cognitive science, theological anthropology, and anthropology of worship.
 Risk to avoid: Avoid implying a simple linear proof from physics to worship.
 
 4. Trinity-As-Behavior Pattern
 ------------------------------
 Status: high internal signal; not proof
-Layer signal total: 11,093
+Layer signal total: 11,175
 Layers present: 3/3
 Pattern: Father Creates -> Son Redeems -> Spirit Transforms
 Interpretation: Christian belief forms a behavioral map: humans receive life, encounter redemption, and are changed into a new way of living.
 Layer support:
-- Physical Order: 2,696 (high internal signal)
-- Meaning And Logos: 6,167 (high internal signal)
-- Transformation: 2,230 (high internal signal)
+- Physical Order: 2,699 (high internal signal)
+- Meaning And Logos: 6,240 (high internal signal)
+- Transformation: 2,236 (high internal signal)
 Evidence needed: Creeds, Trinitarian theology, Christology, pneumatology, worship practice, and lived Christian formation.
 Risk to avoid: Keep the Trinity theological and relational, not merely symbolic psychology.
 
 5. Cross And Reversal Pattern
 -----------------------------
 Status: high internal signal; not proof
-Layer signal total: 10,906
+Layer signal total: 11,013
 Layers present: 3/3
 Pattern: Power -> Humility | Violence -> Forgiveness | Suffering -> Redemption | Death -> Resurrection
 Interpretation: Jesus introduces a reversal pattern where transformation comes through sacrifice, mercy, and resurrection hope.
 Layer support:
-- Meaning And Logos: 6,167 (high internal signal)
-- Moral Response: 2,509 (high internal signal)
-- Transformation: 2,230 (high internal signal)
+- Meaning And Logos: 6,240 (high internal signal)
+- Moral Response: 2,537 (high internal signal)
+- Transformation: 2,236 (high internal signal)
 Evidence needed: Gospels, Pauline theology, creeds, atonement theology, martyrdom studies, and psychology of forgiveness.
 Risk to avoid: Do not romanticize suffering or ignore injustice.
 
@@ -7898,14 +7940,14 @@ Father creates and sustains order; Son/Logos reveals meaning and redeems disorde
 
 Test Overview
 -------------
-Test documents analyzed: 247
-Test words analyzed: 37,149
+Test documents analyzed: 248
+Test words analyzed: 37,295
 
 Pressure Types
 --------------
-- Science Guardrail: 495
-- Suffering Without Resolution: 424
-- Counterexample Pressure: 241
+- Science Guardrail: 497
+- Suffering Without Resolution: 425
+- Counterexample Pressure: 242
 - Injustice And Corruption: 71
 - Practical Case Study: 39
 - Disconfirming Failure Condition: 38
@@ -7915,19 +7957,19 @@ Pressure Types
 
 Source Quality Markers
 ----------------------
-- Scholarly Or Scientific Source: 533
-- Primary Or Classical Source: 224
+- Scholarly Or Scientific Source: 535
+- Primary Or Classical Source: 225
 - Practical Lived Source: 113
 - Speculative Source: 3
 
 Confidence Results
 ------------------
-- needs deeper review but still plausible: 134
+- needs deeper review but still plausible: 135
 - resilient under pressure: 113
 
 Hold Assessment
 ---------------
-- not enough friction to judge hold: 132
+- not enough friction to judge hold: 133
 - pressure present but hold question is underdeveloped: 104
 - provisionally holds; needs stronger review: 8
 - does not hold yet under this friction: 2
@@ -7937,26 +7979,26 @@ Trinitarian Test Lens
 ---------------------
 Test-set signal: moderate Trinitarian signal
 Research-corpus signal: strong Trinitarian signal
-- Father: test set 1,218 | research corpus 7,884
-- Son: test set 37 | research corpus 6,827
-- Holy Spirit: test set 50 | research corpus 1,853
+- Father: test set 1,223 | research corpus 8,007
+- Son: test set 37 | research corpus 6,839
+- Holy Spirit: test set 50 | research corpus 1,863
 
 Layer Pressure Comparison
 -------------------------
-- Physical Order: test set 58 | research corpus 2,696
-- Mathematical Structure: test set 18 | research corpus 655
-- Mathematical Theophany: test set 590 | research corpus 1,332
-- Quantum Probability: test set 25 | research corpus 193
-- Life And Consciousness: test set 724 | research corpus 7,273
-- Meaning And Logos: test set 44 | research corpus 6,167
-- Moral Response: test set 56 | research corpus 2,509
-- Worship And Community: test set 113 | research corpus 1,648
-- Transformation: test set 68 | research corpus 2,230
+- Physical Order: test set 58 | research corpus 2,699
+- Mathematical Structure: test set 18 | research corpus 656
+- Mathematical Theophany: test set 592 | research corpus 1,352
+- Quantum Probability: test set 25 | research corpus 175
+- Life And Consciousness: test set 727 | research corpus 7,364
+- Meaning And Logos: test set 44 | research corpus 6,240
+- Moral Response: test set 56 | research corpus 2,537
+- Worship And Community: test set 113 | research corpus 1,661
+- Transformation: test set 68 | research corpus 2,236
 
 Meaning Contexts Under Pressure
 --------------------------------
-- Creation And Order: 616
-- Desire And Longing: 257
+- Creation And Order: 618
+- Desire And Longing: 258
 - Alienation And Lament: 103
 - Communal Practice: 93
 - Transformation And Hope: 78
@@ -12223,6 +12265,26 @@ ted_lasso_and_lament_f74be4495521.md
 ------------------------------------
 Words: 136
 Meaning confidence: plausible meaning pattern
+Test confidence: needs deeper review but still plausible
+Hold assessment: not enough friction to judge hold
+Pressure signals:
+- Science Guardrail: 2
+- Counterexample Pressure: 1
+- Suffering Without Resolution: 1
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
+the_all_embracing_frame_distance_in_the_trinitarian_theology_of_hans_urs_von_bal_040c48d3f8bf.md
+------------------------------------------------------------------------------------------------
+Words: 146
+Meaning confidence: thin meaning signal
 Test confidence: needs deeper review but still plausible
 Hold assessment: not enough friction to judge hold
 Pressure signals:
@@ -18192,8 +18254,8 @@ Cross-era theologian evidence, disagreements, and pressure points.
 - This report uses theologians across eras to deepen pattern design. It looks for continuity, development, and disagreement instead of treating theology as one flat voice.
 - Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not interchangeable symbols; yet they are one God, not three separate gods. A pattern is stronger when it preserves both distinction and unity.
 - Overview
-- Theologian documents analyzed: 751
-- Total theologian words analyzed: 129,794
+- Theologian documents analyzed: 754
+- Total theologian words analyzed: 130,226
 
 <details>
 <summary>Open the full generated report: Theologian Pattern Design</summary>
@@ -18209,8 +18271,8 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Theologian documents analyzed: 751
-Total theologian words analyzed: 129,794
+Theologian documents analyzed: 754
+Total theologian words analyzed: 130,226
 
 Era Coverage
 ------------
@@ -18222,8 +18284,8 @@ Era Coverage
 
 Concept Coverage
 ----------------
-- Trinity: 613
-- Pneumatology: 446
+- Trinity: 615
+- Pneumatology: 448
 - Christology: 365
 - Theodicy And Suffering: 314
 - Creation: 213
@@ -18234,21 +18296,21 @@ Concept Coverage
 Trinitarian Lens
 ----------------
 Signal: strong Trinitarian signal
-- Father: 4,229
+- Father: 4,244
 - Son: 467
-- Holy Spirit: 861
+- Holy Spirit: 866
 
 Layer Comparison
 ----------------
-- Physical Order: theologians 206 | broader corpus 2,696
-- Mathematical Structure: theologians 10 | broader corpus 655
-- Mathematical Theophany: theologians 463 | broader corpus 1,332
-- Quantum Probability: theologians 2 | broader corpus 193
-- Life And Consciousness: theologians 1,948 | broader corpus 7,273
-- Meaning And Logos: theologians 172 | broader corpus 6,167
-- Moral Response: theologians 147 | broader corpus 2,509
-- Worship And Community: theologians 324 | broader corpus 1,648
-- Transformation: theologians 799 | broader corpus 2,230
+- Physical Order: theologians 206 | broader corpus 2,699
+- Mathematical Structure: theologians 10 | broader corpus 656
+- Mathematical Theophany: theologians 463 | broader corpus 1,352
+- Quantum Probability: theologians 2 | broader corpus 175
+- Life And Consciousness: theologians 1,956 | broader corpus 7,364
+- Meaning And Logos: theologians 172 | broader corpus 6,240
+- Moral Response: theologians 147 | broader corpus 2,537
+- Worship And Community: theologians 324 | broader corpus 1,661
+- Transformation: theologians 802 | broader corpus 2,236
 
 Per-Source Findings
 -------------------
@@ -20904,6 +20966,17 @@ Meaning arc:
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (0)
 
+finding_god_in_the_singing_river_christianity_spirit_nature_b5c5171ca0a7.md
+---------------------------------------------------------------------------
+Words: 144
+Strongest era signal: Patristic (0)
+Strongest concept signal: Pneumatology (1)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Transformation And Hope (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
 finding_the_first_council_of_nicaea_and_the_nicene_creed_in_art_f033ba74123f.md
 -------------------------------------------------------------------------------
 Words: 139
@@ -21759,6 +21832,17 @@ Strongest concept signal: Trinity (1)
 Meaning confidence: word-level signal only
 Meaning arc:
 - Opening: Creation And Order (0)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+
+is_the_spiritual_man_pentecostal_watchman_nee_s_perspective_on_the_charismatic_e_59eb726686b7.md
+------------------------------------------------------------------------------------------------
+Words: 149
+Strongest era signal: Patristic (0)
+Strongest concept signal: Pneumatology (1)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Transformation And Hope (1)
 - Middle: Desire And Longing (1)
 - Ending: Creation And Order (0)
 
@@ -24578,6 +24662,17 @@ Meaning arc:
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (1)
 
+the_importance_of_the_doctrine_of_the_trinity_in_reformed_theology_b9636f54d145.md
+----------------------------------------------------------------------------------
+Words: 139
+Strongest era signal: Patristic (0)
+Strongest concept signal: Trinity (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
 the_interplay_between_theology_and_development_how_theology_can_be_related_to_de_b3f53429816e.md
 ------------------------------------------------------------------------------------------------
 Words: 140
@@ -26566,8 +26661,8 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 Current Synthesis Status
 ------------------------
 Status: broad cross-layer synthesis
-Total documents across all lanes: 6,470
-Dedicated synthesis documents: 3,066
+Total documents across all lanes: 6,510
+Dedicated synthesis documents: 3,085
 Active divine-pattern layers: 9 of 9
 Active meaning contexts: 6 of 6
 Active synthesis lenses: 10 of 10
@@ -26576,39 +26671,39 @@ Coverage note: these are coverage-map signals. A language family or tradition is
 
 Interpretive Lenses
 -------------------
-- Psychological Process: 3,259
-- Counter-Reading: 3,095
-- Historical Context: 2,426
-- Language Semantics: 1,965
+- Psychological Process: 3,276
+- Counter-Reading: 3,114
+- Historical Context: 2,453
+- Language Semantics: 1,966
 - Embodied Practice: 902
-- Original-Language Witness: 831
-- Theological Resonance: 780
-- Ethical Consequence: 761
+- Original-Language Witness: 833
+- Theological Resonance: 781
+- Ethical Consequence: 762
 - Visual Symbol: 754
 - Surface Vocabulary: 465
 
 Dedicated Synthesis Domains
 ---------------------------
-- Science And Discovery: 6,798
-- Global Text Traditions: 3,814
-- Psychology And Human Behavior: 3,362
-- Art And Beauty: 2,926
-- History And Memory: 2,678
-- World Languages: 2,218
-- Politics And Justice: 1,102
-- Biblical Greek And Hebrew: 864
+- Science And Discovery: 6,837
+- Global Text Traditions: 3,831
+- Psychology And Human Behavior: 3,380
+- Art And Beauty: 2,949
+- History And Memory: 2,705
+- World Languages: 2,220
+- Politics And Justice: 1,103
+- Biblical Greek And Hebrew: 866
 - Visual Art And Iconography: 759
-- Health And Suffering: 631
-- Education And Formation: 473
+- Health And Suffering: 633
+- Education And Formation: 474
 - Family And Community: 439
-- Ecology And Creation Care: 233
-- Technology And AI: 162
+- Ecology And Creation Care: 234
+- Technology And AI: 163
 - Economics And Work: 159
 
 Language Family Coverage
 ------------------------
 - Afro-Asiatic: mapped (354)
-- Indo-European: mapped (497)
+- Indo-European: mapped (498)
 - Sino-Tibetan: mapped (62)
 - Niger-Congo: mapped (57)
 - Austronesian: mapped (34)
@@ -26618,7 +26713,7 @@ Language Family Coverage
 - Austroasiatic: mapped (7)
 - Kra-Dai: mapped (5)
 - Japonic: mapped (11)
-- Koreanic: mapped (15)
+- Koreanic: mapped (17)
 - Mongolic: mapped (2)
 - Indigenous Americas: mapped (35)
 - Australian: mapped (4)
@@ -26627,56 +26722,56 @@ Language Family Coverage
 Text Tradition Coverage
 -----------------------
 - Sacred Scripture: mapped (344)
-- Wisdom And Proverbs: mapped (196)
+- Wisdom And Proverbs: mapped (197)
 - Epic And Myth: mapped (69)
-- Philosophy And Ethics: mapped (176)
+- Philosophy And Ethics: mapped (177)
 - Law And Covenant: mapped (452)
 - Poetry And Lament: mapped (189)
 - Ritual And Liturgy: mapped (286)
-- History And Chronicle: mapped (1,471)
-- Oral Tradition And Folklore: mapped (703)
+- History And Chronicle: mapped (1,488)
+- Oral Tradition And Folklore: mapped (710)
 - Commentary And Interpretation: mapped (101)
-- Modern Literature: mapped (128)
-- Human Story And Testimony: mapped (671)
+- Modern Literature: mapped (129)
+- Human Story And Testimony: mapped (673)
 
 Layer Convergence Across All Sources
 ------------------------------------
-- Physical Order: 12,662 (high internal signal)
-- Mathematical Structure: 10,639 (high internal signal)
-- Mathematical Theophany: 4,448 (high internal signal)
-- Quantum Probability: 254 (moderate internal signal)
-- Life And Consciousness: 24,910 (high internal signal)
-- Meaning And Logos: 31,318 (high internal signal)
-- Moral Response: 19,494 (high internal signal)
-- Worship And Community: 17,231 (high internal signal)
-- Transformation: 17,771 (high internal signal)
+- Physical Order: 12,720 (high internal signal)
+- Mathematical Structure: 10,695 (high internal signal)
+- Mathematical Theophany: 4,480 (high internal signal)
+- Quantum Probability: 236 (early signal)
+- Life And Consciousness: 25,097 (high internal signal)
+- Meaning And Logos: 31,527 (high internal signal)
+- Moral Response: 19,619 (high internal signal)
+- Worship And Community: 17,306 (high internal signal)
+- Transformation: 17,856 (high internal signal)
 
 Meaning Movement Across All Sources
 -----------------------------------
-- Creation And Order: 12,098
-- Alienation And Lament: 2,719
-- Desire And Longing: 10,688
-- Moral Confrontation: 4,601
-- Communal Practice: 3,694
-- Transformation And Hope: 5,521
+- Creation And Order: 12,128
+- Alienation And Lament: 2,729
+- Desire And Longing: 10,742
+- Moral Confrontation: 4,694
+- Communal Practice: 3,699
+- Transformation And Hope: 5,545
 
 Synthesis Depth Results
 -----------------------
-- early synthesis signal: 1,530
-- contextual interpretation: 687
-- lens detected but still word-heavy: 608
+- early synthesis signal: 1,542
+- contextual interpretation: 688
+- lens detected but still word-heavy: 614
 - multi-lens understanding: 169
 - cross-layer synthesis: 72
 
 Comparative Validity Check
 --------------------------
 Comparative recurrence can support a broad human pattern of order, meaning, moral response, community, and transformation; it does not by itself validate the specifically Christian Trinitarian interpretation.
-- useful counter-reading, not validation: 679
+- useful counter-reading, not validation: 683
 - shared-human pattern signal: 84
 - explicit Trinitarian overlap; check source context: 40
 - strong shared-human pattern; Trinitarian claim still needs Christian sources: 37
 - Comparative Trinitarian signal: moderate Trinitarian signal
-- Father: 4,511
+- Father: 4,531
 - Son: 142
 - Holy Spirit: 64
 
@@ -26694,10 +26789,10 @@ Per-Lane Synthesis
 
 Visual Art
 ----------
-Files: 503
-Strongest lens: Counter-Reading (504)
-Strongest layer: Meaning And Logos (4,074)
-Strongest meaning context: Desire And Longing (571)
+Files: 508
+Strongest lens: Counter-Reading (509)
+Strongest layer: Meaning And Logos (4,110)
+Strongest meaning context: Desire And Longing (576)
 
 1_5k_views_36_reactions_museo_de_arte_de_ponce_houses_an_exceptional_collection_7564b22f7827.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -28292,6 +28387,15 @@ Global coverage: no global-language coverage yet
 Synthesis questions:
 - What responsibility, justice, mercy, or repair does this pattern call for?
 
+god_master_of_arts_on_the_relation_between_art_and_religion_e02a87bc1ffa.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 145
+Meaning confidence: thin meaning signal
+Synthesis depth: early synthesis signal
+Global coverage: no global-language coverage yet
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
 greek_tragedy_on_the_move_the_birth_of_a_panhellenic_art_form_c_500_300_bc_b4adb00d1d0e.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 151
@@ -28688,6 +28792,15 @@ Global coverage: no global-language coverage yet
 Synthesis questions:
 - What context beyond repeated words would make this interpretation stronger or weaker?
 
+islamic_art_and_architecture_the_intersection_of_theology_culture_and_aesthetics_029201c94346.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 147
+Meaning confidence: thin meaning signal
+Synthesis depth: lens detected but still word-heavy
+Global coverage: no global-language coverage yet
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
 it_shone_with_the_glory_of_the_lord_on_beauty_and_christian_telos_d010bf94b015.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 139
@@ -28730,6 +28843,15 @@ Words: 136
 Meaning confidence: thin meaning signal
 Synthesis depth: lens detected but still word-heavy
 Global coverage: no global-language coverage yet
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
+korean_han_and_the_postcolonial_afterlives_of_the_beauty_of_sorrow_95c5961eb046.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 139
+Meaning confidence: thin meaning signal
+Synthesis depth: lens detected but still word-heavy
+Global coverage: starter global coverage map
 Synthesis questions:
 - What context beyond repeated words would make this interpretation stronger or weaker?
 
@@ -28974,6 +29096,15 @@ Global coverage: starter global coverage map
 Synthesis questions:
 - What does the visual form communicate before any explanation is added?
 - What responsibility, justice, mercy, or repair does this pattern call for?
+
+moral_facts_and_scientific_fiction_19th_century_theological_reactions_to_darwini_a2a9887c915c.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 145
+Meaning confidence: word-level signal only
+Synthesis depth: lens detected but still word-heavy
+Global coverage: starter global coverage map
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
 
 mount_sinai_and_the_monastery_of_st_catherine_place_and_space_in_pilgrimage_art_a082476c148b.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -29995,6 +30126,15 @@ Synthesis depth: early synthesis signal
 Global coverage: starter global coverage map
 Synthesis questions:
 - What context beyond repeated words would make this interpretation stronger or weaker?
+
+the_art_of_hegel_s_aesthetics_hegelian_philosophy_and_the_perspectives_of_art_hi_85532c730630.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 148
+Meaning confidence: thin meaning signal
+Synthesis depth: early synthesis signal
+Global coverage: starter global coverage map
+Synthesis questions:
+- What responsibility, justice, mercy, or repair does this pattern call for?
 
 the_art_of_hope_through_the_practice_of_lament_b637cd73d51a.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -31326,10 +31466,10 @@ Synthesis questions:
 
 History
 -------
-Files: 317
-Strongest lens: Historical Context (1,757)
-Strongest layer: Moral Response (3,148)
-Strongest meaning context: Desire And Longing (356)
+Files: 322
+Strongest lens: Historical Context (1,782)
+Strongest layer: Moral Response (3,183)
+Strongest meaning context: Desire And Longing (361)
 
 05_28_23_sermon_piece_of_my_heart_rev_t_j_fitzgerald_da9f626e9591.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -31552,6 +31692,16 @@ an_empire_of_law_legalism_and_the_international_criminal_court_59be340bc6ba.md
 Words: 140
 Meaning confidence: thin meaning signal
 Synthesis depth: contextual interpretation
+Global coverage: starter global coverage map
+Synthesis questions:
+- How does the pattern change when placed in its historical conflict, memory, and consequence?
+- What responsibility, justice, mercy, or repair does this pattern call for?
+
+ancestrality_and_symbolic_reparation_african_healing_practices_confronting_histo_d26ab9158015.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 145
+Meaning confidence: word-level signal only
+Synthesis depth: early synthesis signal
 Global coverage: starter global coverage map
 Synthesis questions:
 - How does the pattern change when placed in its historical conflict, memory, and consequence?
@@ -31936,6 +32086,18 @@ Global coverage: starter global coverage map
 Synthesis questions:
 - How does the pattern change when placed in its historical conflict, memory, and consequence?
 - What responsibility, justice, mercy, or repair does this pattern call for?
+
+cultural_trauma_collective_memory_and_the_vietnam_war_0548ad4b0d8a.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 139
+Meaning confidence: word-level signal only
+Synthesis depth: early synthesis signal
+Global coverage: starter global coverage map
+Synthesis questions:
+- How does the pattern change when placed in its historical conflict, memory, and consequence?
+- What human processes are involved: perception, attachment, trauma, habit, desire, identity, or repair?
+- What responsibility, justice, mercy, or repair does this pattern call for?
+- Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
 
 de_criminalizing_the_past_spain_s_legal_response_to_history_memory_and_historica_f74cb983f43b.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -34311,6 +34473,16 @@ Synthesis questions:
 - How does the pattern change when placed in its historical conflict, memory, and consequence?
 - What responsibility, justice, mercy, or repair does this pattern call for?
 
+toward_a_theology_of_pareo_dei_exploring_a_contextual_theology_of_missio_dei_for_26e26c96ed63.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 146
+Meaning confidence: word-level signal only
+Synthesis depth: early synthesis signal
+Global coverage: starter global coverage map
+Synthesis questions:
+- How does the pattern change when placed in its historical conflict, memory, and consequence?
+- What responsibility, justice, mercy, or repair does this pattern call for?
+
 towards_a_theology_of_worship_an_application_at_the_oakwood_college_seventh_day_4df246fd9bf4.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 143
@@ -34332,6 +34504,16 @@ Synthesis questions:
 - What human processes are involved: perception, attachment, trauma, habit, desire, identity, or repair?
 - What responsibility, justice, mercy, or repair does this pattern call for?
 - Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
+
+tradition_as_collective_memory_a_theological_task_to_be_tackled_6700929c7d1f.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 138
+Meaning confidence: word-level signal only
+Synthesis depth: early synthesis signal
+Global coverage: starter global coverage map
+Synthesis questions:
+- How does the pattern change when placed in its historical conflict, memory, and consequence?
+- What responsibility, justice, mercy, or repair does this pattern call for?
 
 transitional_justice_and_constructing_victims_and_victimhood_c426e5b370c8.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -34444,6 +34626,16 @@ Synthesis questions:
 - What human processes are involved: perception, attachment, trauma, habit, desire, identity, or repair?
 - What responsibility, justice, mercy, or repair does this pattern call for?
 - Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
+
+war_landscapes_as_battlefields_of_collective_memories_reading_the_reflections_at_2ac02f6abf39.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 142
+Meaning confidence: word-level signal only
+Synthesis depth: early synthesis signal
+Global coverage: starter global coverage map
+Synthesis questions:
+- How does the pattern change when placed in its historical conflict, memory, and consequence?
+- What responsibility, justice, mercy, or repair does this pattern call for?
 
 when_the_personal_becomes_historical_dea7f8fa77fc.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -34629,10 +34821,10 @@ Synthesis questions:
 
 World Languages
 ---------------
-Files: 535
-Strongest lens: Language Semantics (1,085)
-Strongest layer: Meaning And Logos (3,865)
-Strongest meaning context: Creation And Order (1,737)
+Files: 536
+Strongest lens: Language Semantics (1,086)
+Strongest layer: Meaning And Logos (3,869)
+Strongest meaning context: Creation And Order (1,740)
 
 210_christian_tradition_ii_92318068a844.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -38840,6 +39032,15 @@ Global coverage: no global-language coverage yet
 Synthesis questions:
 - What context beyond repeated words would make this interpretation stronger or weaker?
 
+theories_of_lexical_semantics_255086798239.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 140
+Meaning confidence: thin meaning signal
+Synthesis depth: early synthesis signal
+Global coverage: no global-language coverage yet
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
 theories_of_metaphor_revised_against_a_cognitive_theory_of_metaphor_an_apology_f_66b800c87bb0.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 145
@@ -39523,10 +39724,10 @@ Synthesis questions:
 
 Biblical Greek And Hebrew
 -------------------------
-Files: 297
-Strongest lens: Original-Language Witness (707)
-Strongest layer: Meaning And Logos (2,300)
-Strongest meaning context: Creation And Order (403)
+Files: 299
+Strongest lens: Original-Language Witness (709)
+Strongest layer: Meaning And Logos (2,309)
+Strongest meaning context: Creation And Order (405)
 
 10_the_annunciation_and_the_senses_ruach_pneuma_odour_b1bcc53db3e5.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -40070,6 +40271,15 @@ Words: 137
 Meaning confidence: thin meaning signal
 Synthesis depth: lens detected but still word-heavy
 Global coverage: no global-language coverage yet
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
+coding_the_greek_new_testament_in_the_text_fabric_open_source_environme_ce2ba27ae95e.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 146
+Meaning confidence: plausible meaning pattern
+Synthesis depth: early synthesis signal
+Global coverage: starter global coverage map
 Synthesis questions:
 - What context beyond repeated words would make this interpretation stronger or weaker?
 
@@ -41142,6 +41352,15 @@ ren_descartes_specimina_philosophiae_introduction_and_critical_edition_0e9c0b1d6
 Words: 145
 Meaning confidence: thin meaning signal
 Synthesis depth: lens detected but still word-heavy
+Global coverage: no global-language coverage yet
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
+resilient_septuagint_between_borges_and_asimov_a_state_of_the_art_case_of_ubiqui_c3ce19e46705.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 147
+Meaning confidence: thin meaning signal
+Synthesis depth: early synthesis signal
 Global coverage: no global-language coverage yet
 Synthesis questions:
 - What context beyond repeated words would make this interpretation stronger or weaker?
@@ -42356,10 +42575,10 @@ Synthesis questions:
 
 All Texts
 ---------
-Files: 264
-Strongest lens: Counter-Reading (268)
-Strongest layer: Meaning And Logos (2,610)
-Strongest meaning context: Desire And Longing (324)
+Files: 266
+Strongest lens: Counter-Reading (270)
+Strongest layer: Meaning And Logos (2,625)
+Strongest meaning context: Desire And Longing (326)
 
 2_samuel_and_the_architecture_of_poetic_justice_97d9dc6a6277.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -42560,6 +42779,16 @@ Global coverage: starter global coverage map
 Synthesis questions:
 Comparative validity: useful counter-reading, not validation
 - How does the pattern change when placed in its historical conflict, memory, and consequence?
+- What responsibility, justice, mercy, or repair does this pattern call for?
+
+african_perspectives_on_religion_and_climate_change_e7abaf6859a1.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 140
+Meaning confidence: thin meaning signal
+Synthesis depth: lens detected but still word-heavy
+Global coverage: no global-language coverage yet
+Synthesis questions:
+Comparative validity: useful counter-reading, not validation
 - What responsibility, justice, mercy, or repair does this pattern call for?
 
 african_written_and_oral_systems_of_thought_as_philosophy_5e73ddcf7dd5.md
@@ -44780,6 +45009,16 @@ Synthesis questions:
 Comparative validity: useful counter-reading, not validation
 - What responsibility, justice, mercy, or repair does this pattern call for?
 
+translating_words_transferring_wisdom_traversing_worlds_c60c198650d6.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 143
+Meaning confidence: word-level signal only
+Synthesis depth: lens detected but still word-heavy
+Global coverage: starter global coverage map
+Synthesis questions:
+Comparative validity: useful counter-reading, not validation
+- What responsibility, justice, mercy, or repair does this pattern call for?
+
 vijayanagara_in_foreign_eyes_a_study_of_travel_literature_and_ethnology_in_the_r_514a535ebe08.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 146
@@ -45041,10 +45280,10 @@ Comparative validity: shared-human pattern signal
 
 Psychology And Other Texts
 --------------------------
-Files: 574
-Strongest lens: Psychological Process (2,110)
-Strongest layer: Life And Consciousness (4,198)
-Strongest meaning context: Creation And Order (657)
+Files: 576
+Strongest lens: Psychological Process (2,116)
+Strongest layer: Life And Consciousness (4,211)
+Strongest meaning context: Creation And Order (661)
 
 18_adaptation_and_identity_building_among_the_ethnic_chinese_communities_in_viet_ea9f27cc423b.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -45833,6 +46072,17 @@ Synthesis questions:
 caste_and_development_contemporary_perspectives_on_a_structure_of_discrimination_fd846daf1052.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 142
+Meaning confidence: thin meaning signal
+Synthesis depth: early synthesis signal
+Global coverage: no global-language coverage yet
+Synthesis questions:
+- What human processes are involved: perception, attachment, trauma, habit, desire, identity, or repair?
+- What responsibility, justice, mercy, or repair does this pattern call for?
+- Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
+
+challenges_from_4e_cognition_to_the_standard_cognitive_science_of_religion_model_2b2fe791e696.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 148
 Meaning confidence: thin meaning signal
 Synthesis depth: early synthesis signal
 Global coverage: no global-language coverage yet
@@ -49808,6 +50058,17 @@ Synthesis questions:
 - What responsibility, justice, mercy, or repair does this pattern call for?
 - Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
 
+settings_how_to_investigate_hidden_power_without_losing_the_truth_5a6839d8ff1e.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 149
+Meaning confidence: plausible meaning pattern
+Synthesis depth: contextual interpretation
+Global coverage: no global-language coverage yet
+Synthesis questions:
+- What human processes are involved: perception, attachment, trauma, habit, desire, identity, or repair?
+- What responsibility, justice, mercy, or repair does this pattern call for?
+- Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
+
 shame_christian_hospitality_and_the_american_writer_23d3d1209063.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 150
@@ -51374,10 +51635,10 @@ Synthesis questions:
 
 Other Religious Texts
 ---------------------
-Files: 196
-Strongest lens: Counter-Reading (200)
-Strongest layer: Meaning And Logos (1,237)
-Strongest meaning context: Desire And Longing (223)
+Files: 198
+Strongest lens: Counter-Reading (202)
+Strongest layer: Meaning And Logos (1,245)
+Strongest meaning context: Desire And Longing (225)
 
 18_equatorial_excursions_the_quest_for_revitalizing_dreams_and_visions_b97ce43d57c7.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -51793,6 +52054,16 @@ Comparative validity: useful counter-reading, not validation
 darwinism_in_morals_and_other_essays_cdaadf95e82c.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 145
+Meaning confidence: word-level signal only
+Synthesis depth: lens detected but still word-heavy
+Global coverage: starter global coverage map
+Synthesis questions:
+Comparative validity: useful counter-reading, not validation
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
+debating_otherness_with_richard_kearney_perspectives_from_south_africa_758689c9ef89.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 146
 Meaning confidence: word-level signal only
 Synthesis depth: lens detected but still word-heavy
 Global coverage: starter global coverage map
@@ -52692,6 +52963,16 @@ Global coverage: starter global coverage map
 Synthesis questions:
 Comparative validity: useful counter-reading, not validation
 - What context beyond repeated words would make this interpretation stronger or weaker?
+
+religious_emotion_828358c68e75.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 138
+Meaning confidence: word-level signal only
+Synthesis depth: early synthesis signal
+Global coverage: starter global coverage map
+Synthesis questions:
+Comparative validity: useful counter-reading, not validation
+- What responsibility, justice, mercy, or repair does this pattern call for?
 
 religious_identities_and_violence_e05ff83e8f9b.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -57237,7 +57518,7 @@ Culture, justice, technology, ecology, health, education, and community.
 - Guardrail: cultural patterns are treated as practical-theology questions, not automatic proof claims.
 - Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not interchangeable symbols; yet they are one God, not three separate gods. A pattern is stronger when it preserves both distinction and unity.
 - Overview
-- Cultural documents analyzed: 889
+- Cultural documents analyzed: 896
 
 <details>
 <summary>Open the full generated report: Cultural Patterns</summary>
@@ -57254,21 +57535,21 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Cultural documents analyzed: 889
-Total cultural words analyzed: 136,498
+Cultural documents analyzed: 896
+Total cultural words analyzed: 137,492
 
 Cultural Domains
 ----------------
-- Science And Discovery: 1,867
-- Politics And Justice: 1,166
-- History And Memory: 727
-- Technology And AI: 531
-- Psychology And Human Behavior: 366
+- Science And Discovery: 1,881
+- Politics And Justice: 1,179
+- History And Memory: 733
+- Technology And AI: 532
+- Psychology And Human Behavior: 369
 - Family And Community: 187
 - Health And Suffering: 181
-- Art And Beauty: 172
+- Art And Beauty: 175
 - Global Text Traditions: 150
-- Economics And Work: 106
+- Economics And Work: 107
 - World Languages: 98
 - Education And Formation: 78
 - Visual Art And Iconography: 74
@@ -57278,30 +57559,30 @@ Cultural Domains
 Trinitarian Lens
 ----------------
 Signal: thin but complete Trinitarian signal
-- Father: 4,488
-- Son: 56
+- Father: 4,523
+- Son: 57
 - Holy Spirit: 5
 
 Meaning Guardrails
 ------------------
-- Desire And Longing: 967
-- Moral Confrontation: 620
-- Creation And Order: 168
+- Desire And Longing: 974
+- Moral Confrontation: 626
+- Creation And Order: 169
 - Communal Practice: 133
-- Transformation And Hope: 130
+- Transformation And Hope: 131
 - Alienation And Lament: 18
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: cultural inputs 1,969 | religious/science corpus 2,696
-- Mathematical Structure: cultural inputs 2,409 | religious/science corpus 655
-- Mathematical Theophany: cultural inputs 54 | religious/science corpus 1,332
-- Quantum Probability: cultural inputs 4 | religious/science corpus 193
-- Life And Consciousness: cultural inputs 2,729 | religious/science corpus 7,273
-- Meaning And Logos: cultural inputs 3,220 | religious/science corpus 6,167
-- Moral Response: cultural inputs 3,807 | religious/science corpus 2,509
-- Worship And Community: cultural inputs 2,049 | religious/science corpus 1,648
-- Transformation: cultural inputs 1,732 | religious/science corpus 2,230
+- Physical Order: cultural inputs 1,984 | religious/science corpus 2,699
+- Mathematical Structure: cultural inputs 2,424 | religious/science corpus 656
+- Mathematical Theophany: cultural inputs 54 | religious/science corpus 1,352
+- Quantum Probability: cultural inputs 4 | religious/science corpus 175
+- Life And Consciousness: cultural inputs 2,750 | religious/science corpus 7,364
+- Meaning And Logos: cultural inputs 3,243 | religious/science corpus 6,240
+- Moral Response: cultural inputs 3,838 | religious/science corpus 2,537
+- Worship And Community: cultural inputs 2,065 | religious/science corpus 1,661
+- Transformation: cultural inputs 1,741 | religious/science corpus 2,236
 
 Per-Domain Findings
 -------------------
@@ -61192,6 +61473,31 @@ Practical domain applications:
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Apply the pattern to labor and money by asking whether systems protect dignity, reduce exploitation, and support real flourishing.
 
+positioning_sexual_justice_within_social_work_teaching_on_human_rights_counterin_0031677acf90.md
+------------------------------------------------------------------------------------------------
+Words: 146
+Strongest cultural domain: Politics And Justice (5)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Moral Confrontation (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Moral Response: 9
+- Worship And Community: 5
+- Life And Consciousness: 4
+- Meaning And Logos: 3
+- Physical Order: 2
+- Mathematical Structure: 2
+- Transformation: 1
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+- Move from insight to repair: connect truth, justice, repentance, forgiveness, and concrete action for neighbors.
+Practical domain applications:
+- Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Apply the pattern to labor and money by asking whether systems protect dignity, reduce exploitation, and support real flourishing.
+
 poverty_oppression_and_christian_faith_0644febef930.md
 ------------------------------------------------------
 Words: 186
@@ -63409,6 +63715,31 @@ Practical domain applications:
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 - Use translation carefully: compare semantic range, metaphor, grammar, and cultural context before turning a word match into a conclusion.
+
+religion_social_inequality_and_the_moral_imagination_constructing_a_justice_orie_34bd92429cd7.md
+------------------------------------------------------------------------------------------------
+Words: 142
+Strongest cultural domain: Politics And Justice (3)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Moral Confrontation (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Moral Response: 7
+- Meaning And Logos: 4
+- Worship And Community: 4
+- Physical Order: 2
+- Mathematical Structure: 2
+- Life And Consciousness: 2
+- Transformation: 1
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+- Move from insight to repair: connect truth, justice, repentance, forgiveness, and concrete action for neighbors.
+Practical domain applications:
+- Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Use art to reveal what people love, fear, remember, and hope for; then ask what kind of formation that beauty produces.
 
 religion_spirituality_and_mental_health_4d02b8ca4217.md
 -------------------------------------------------------
@@ -66772,6 +67103,32 @@ Practical domain applications:
 - Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 
+the_end_of_law_and_other_miracles_on_the_limitations_of_apocalyptic_political_th_f857a9c4b33b.md
+------------------------------------------------------------------------------------------------
+Words: 141
+Strongest cultural domain: Politics And Justice (3)
+Meaning confidence: plausible meaning pattern
+Meaning arc:
+- Opening: Creation And Order (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Moral Response: 5
+- Physical Order: 3
+- Meaning And Logos: 3
+- Worship And Community: 3
+- Mathematical Structure: 2
+- Life And Consciousness: 2
+- Transformation: 1
+Practical theology applications:
+- Practice attentiveness: notice order, beauty, limits, and responsibility in ordinary work, nature, technology, and relationships.
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+- Move from insight to repair: connect truth, justice, repentance, forgiveness, and concrete action for neighbors.
+Practical domain applications:
+- Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+
 the_influence_of_religious_beliefs_on_the_formation_of_historical_events_and_cul_38d8bfccbbff.md
 ------------------------------------------------------------------------------------------------
 Words: 150
@@ -67293,6 +67650,30 @@ Practical domain applications:
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 - Use psychology to examine perception, attachment, habit, trauma, desire, and change without reducing faith to mental process.
+
+cultural_and_anthropological_analysis_of_modern_art_of_kazakhstan_f8178f0f6b78.md
+---------------------------------------------------------------------------------
+Words: 146
+Strongest cultural domain: Art And Beauty (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Meaning And Logos: 5
+- Life And Consciousness: 3
+- Physical Order: 2
+- Mathematical Structure: 2
+- Moral Response: 2
+- Worship And Community: 2
+- Transformation: 2
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use art to reveal what people love, fear, remember, and hope for; then ask what kind of formation that beauty produces.
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 
 cultural_competence_in_health_care_and_its_implications_for_pharmacy_ec08022b8c46.md
 ------------------------------------------------------------------------------------
@@ -68910,6 +69291,32 @@ Practical domain applications:
 - Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 
+christ_and_the_common_life_political_theology_and_the_case_for_democracy_9acb64860d93.md
+----------------------------------------------------------------------------------------
+Words: 142
+Strongest cultural domain: Politics And Justice (2)
+Meaning confidence: plausible meaning pattern
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Moral Response: 4
+- Life And Consciousness: 3
+- Meaning And Logos: 3
+- Physical Order: 2
+- Mathematical Structure: 2
+- Worship And Community: 2
+- Transformation: 1
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+- Move from insight to repair: connect truth, justice, repentance, forgiveness, and concrete action for neighbors.
+- Look for signs of renewal: healing, courage, patience, sobriety, reconciliation, and hope that can be practiced today.
+Practical domain applications:
+- Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+
 community_c88432a97166.md
 -------------------------
 Words: 133
@@ -69208,6 +69615,29 @@ Practical theology applications:
 Practical domain applications:
 - Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+
+genetics_religion_and_identity_a_study_of_british_bangladeshis_2004_7_0364d5d3e457.md
+-------------------------------------------------------------------------------------
+Words: 143
+Strongest cultural domain: Science And Discovery (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Life And Consciousness: 4
+- Meaning And Logos: 3
+- Moral Response: 3
+- Transformation: 3
+- Physical Order: 2
+- Mathematical Structure: 2
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Use psychology to examine perception, attachment, habit, trauma, desire, and change without reducing faith to mental process.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 
 homosexuality_in_cross_cultural_perspective_086c3c67acf7.md
@@ -77308,6 +77738,27 @@ Practical domain applications:
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
 
+four_paradoxes_of_human_dignity_b9a5186af664.md
+-----------------------------------------------
+Words: 134
+Strongest cultural domain: Science And Discovery (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Mathematical Structure: 3
+- Life And Consciousness: 3
+- Physical Order: 2
+- Meaning And Logos: 2
+- Moral Response: 1
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
+
 goodbye_dolly_the_ethics_of_human_cloning_e1ba76645d3a.md
 ---------------------------------------------------------
 Words: 138
@@ -78788,9 +79239,9 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Music-note files analyzed: 306
-Note/chord events analyzed: 575
-Individual notes analyzed: 609
+Music-note files analyzed: 307
+Note/chord events analyzed: 576
+Individual notes analyzed: 610
 Intervals analyzed: 323
 Consonance ratio: 80.19%
 Tension ratio: 19.81%
@@ -78820,13 +79271,13 @@ Science And Math Relationships
 Trinitarian Lens
 ----------------
 Signal: partial Trinitarian signal
-- Father: 1,549
+- Father: 1,554
 - Son: 4
 - Holy Spirit: 0
 
 Meaning Guardrails
 ------------------
-- Desire And Longing: 338
+- Desire And Longing: 339
 - Creation And Order: 82
 - Communal Practice: 19
 - Transformation And Hope: 14
@@ -78834,23 +79285,23 @@ Meaning Guardrails
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: music notes 323 | religious/science corpus 2,696
-- Mathematical Structure: music notes 522 | religious/science corpus 655
-- Mathematical Theophany: music notes 0 | religious/science corpus 1,332
-- Quantum Probability: music notes 0 | religious/science corpus 193
-- Life And Consciousness: music notes 0 | religious/science corpus 7,273
-- Meaning And Logos: music notes 186 | religious/science corpus 6,167
-- Moral Response: music notes 0 | religious/science corpus 2,509
-- Worship And Community: music notes 16 | religious/science corpus 1,648
-- Transformation: music notes 64 | religious/science corpus 2,230
+- Physical Order: music notes 323 | religious/science corpus 2,699
+- Mathematical Structure: music notes 522 | religious/science corpus 656
+- Mathematical Theophany: music notes 0 | religious/science corpus 1,352
+- Quantum Probability: music notes 0 | religious/science corpus 175
+- Life And Consciousness: music notes 0 | religious/science corpus 7,364
+- Meaning And Logos: music notes 186 | religious/science corpus 6,240
+- Moral Response: music notes 0 | religious/science corpus 2,537
+- Worship And Community: music notes 16 | religious/science corpus 1,661
+- Transformation: music notes 64 | religious/science corpus 2,236
 
 Relevant Research Domains
 -------------------------
-- Philosophy Of Mathematics: corpus signal 569
-- Physics And Quantum Mechanics: corpus signal 1,460
-- Philosophy Of Science: corpus signal 2,882
-- Cognitive Science: corpus signal 1,059
-- Anthropology And Psychology Of Worship: corpus signal 855
+- Philosophy Of Mathematics: corpus signal 570
+- Physics And Quantum Mechanics: corpus signal 1,445
+- Philosophy Of Science: corpus signal 2,884
+- Cognitive Science: corpus signal 1,083
+- Anthropology And Psychology Of Worship: corpus signal 885
 
 Per-Composition Findings
 ------------------------
@@ -81994,6 +82445,27 @@ Practical theology applications:
 
 empirical_constraints_on_the_evolutionary_origins_of_music_755e983f2ef1.md
 --------------------------------------------------------------------------
+Events: 1
+Notes: 1
+Chord events: 0
+Melodic intervals: 0
+Harmonic intervals: 0
+Consonant intervals: 0
+Tension intervals: 0
+Return motifs: 0
+Meaning confidence: word-level signal only
+Most common intervals:
+- No intervals detected.
+Layer interpretation:
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+
+etudes_on_the_philosophy_of_music_95659097bf09.md
+-------------------------------------------------
 Events: 1
 Notes: 1
 Chord events: 0
@@ -85655,7 +86127,7 @@ Overview
 --------
 Lyric documents analyzed: 13
 Total lyric words analyzed: 794
-Religious research documents used for comparison: 801
+Religious research documents used for comparison: 810
 
 Strongest Lyric Motifs
 ---------------------
@@ -85705,34 +86177,34 @@ Meaning Guardrails
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: lyrics 12 | religious corpus 2,696
-- Mathematical Structure: lyrics 2 | religious corpus 655
-- Mathematical Theophany: lyrics 7 | religious corpus 1,332
-- Quantum Probability: lyrics 0 | religious corpus 193
-- Life And Consciousness: lyrics 38 | religious corpus 7,273
-- Meaning And Logos: lyrics 47 | religious corpus 6,167
-- Moral Response: lyrics 62 | religious corpus 2,509
-- Worship And Community: lyrics 62 | religious corpus 1,648
-- Transformation: lyrics 57 | religious corpus 2,230
+- Physical Order: lyrics 12 | religious corpus 2,699
+- Mathematical Structure: lyrics 2 | religious corpus 656
+- Mathematical Theophany: lyrics 7 | religious corpus 1,352
+- Quantum Probability: lyrics 0 | religious corpus 175
+- Life And Consciousness: lyrics 38 | religious corpus 7,364
+- Meaning And Logos: lyrics 47 | religious corpus 6,240
+- Moral Response: lyrics 62 | religious corpus 2,537
+- Worship And Community: lyrics 62 | religious corpus 1,661
+- Transformation: lyrics 57 | religious corpus 2,236
 
 Shared Theme Signals
 --------------------
-- God and Divine Attributes: lyrics 12 | religious corpus 25,452
-- Faith and Trust: lyrics 8 | religious corpus 3,454
-- Jesus and Christology: lyrics 1 | religious corpus 5,559
-- Holy Spirit and Pneumatology: lyrics 4 | religious corpus 998
-- Creation and Order: lyrics 11 | religious corpus 6,111
-- Moral Transformation: lyrics 11 | religious corpus 3,174
-- Theology and Logos: lyrics 8 | religious corpus 6,291
-- Spirituality and Worship: lyrics 8 | religious corpus 1,907
-- Biology and Neuroscience: lyrics 0 | religious corpus 128
-- Physics and Natural Law: lyrics 4 | religious corpus 3,104
-- Mathematics and Intelligibility: lyrics 6 | religious corpus 1,181
-- Mathematical Theophany: lyrics 7 | religious corpus 972
-- Quantum Physics and Uncertainty: lyrics 0 | religious corpus 158
-- Anthropology and Culture: lyrics 0 | religious corpus 3,044
-- AI and Pattern Recognition: lyrics 17 | religious corpus 793
-- Philosophy and Meaning: lyrics 0 | religious corpus 3,317
+- God and Divine Attributes: lyrics 12 | religious corpus 25,467
+- Faith and Trust: lyrics 8 | religious corpus 3,599
+- Jesus and Christology: lyrics 1 | religious corpus 5,563
+- Holy Spirit and Pneumatology: lyrics 4 | religious corpus 1,004
+- Creation and Order: lyrics 11 | religious corpus 6,186
+- Moral Transformation: lyrics 11 | religious corpus 3,199
+- Theology and Logos: lyrics 8 | religious corpus 6,367
+- Spirituality and Worship: lyrics 8 | religious corpus 1,915
+- Biology and Neuroscience: lyrics 0 | religious corpus 129
+- Physics and Natural Law: lyrics 4 | religious corpus 3,108
+- Mathematics and Intelligibility: lyrics 6 | religious corpus 1,191
+- Mathematical Theophany: lyrics 7 | religious corpus 990
+- Quantum Physics and Uncertainty: lyrics 0 | religious corpus 140
+- Anthropology and Culture: lyrics 0 | religious corpus 3,195
+- AI and Pattern Recognition: lyrics 17 | religious corpus 816
+- Philosophy and Meaning: lyrics 0 | religious corpus 3,319
 
 Most Aligned Lyric Files
 ------------------------
