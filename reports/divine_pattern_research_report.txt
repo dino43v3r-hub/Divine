@@ -11,8 +11,8 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Documents analyzed: 810
-Total analyzed words: 890,165
+Documents analyzed: 818
+Total analyzed words: 892,856
 The strongest signal is currently around God and Divine Attributes, Theology and Logos, Creation and Order. This suggests the research set is beginning to connect conceptual, human, and analytical dimensions.
 
 Christ-Centered Foundation
@@ -31,31 +31,31 @@ Pattern acceptance rule: patterns are secondary observations. They must be teste
 Theme Signals
 -------------
 - God and Divine Attributes: 25,467
-- Theology and Logos: 6,367
-- Creation and Order: 6,186
+- Theology and Logos: 6,392
+- Creation and Order: 6,192
 - Jesus and Christology: 5,563
-- Faith and Trust: 3,599
-- Philosophy and Meaning: 3,319
-- Moral Transformation: 3,199
-- Anthropology and Culture: 3,195
-- Physics and Natural Law: 3,108
-- Spirituality and Worship: 1,915
-- Mathematics and Intelligibility: 1,191
-- Holy Spirit and Pneumatology: 1,004
-- Mathematical Theophany: 990
-- AI and Pattern Recognition: 816
-- Quantum Physics and Uncertainty: 140
-- Biology and Neuroscience: 129
+- Faith and Trust: 3,619
+- Philosophy and Meaning: 3,325
+- Anthropology and Culture: 3,213
+- Moral Transformation: 3,209
+- Physics and Natural Law: 3,113
+- Spirituality and Worship: 1,937
+- Mathematics and Intelligibility: 1,206
+- Holy Spirit and Pneumatology: 1,005
+- Mathematical Theophany: 989
+- AI and Pattern Recognition: 833
+- Quantum Physics and Uncertainty: 150
+- Biology and Neuroscience: 132
 
 Trinitarian Pattern Lens
 ------------------------
 Signal: strong Trinitarian signal
 The analyzer treats Father, Son, and Holy Spirit as distinct persons and one God. It looks for each person separately, then checks whether the corpus keeps them relationally connected.
-- Father: 8,007
+- Father: 8,035
   Role: Source, Creator, giver of being, providential care, and holy authority.
-- Son: 6,839
+- Son: 6,831
   Role: Word/Logos, revelation, incarnation, redemption, reconciliation, and resurrection.
-- Holy Spirit: 1,863
+- Holy Spirit: 1,865
   Role: Living presence, conviction, gifts, communion, sanctification, and transformation.
 
 Trinitarian Evidence Samples
@@ -93,19 +93,19 @@ Trinitarian Co-Presence Samples
 Meaning Guardrails
 ------------------
 The analyzer now checks whether a pattern has contextual movement, not only repeated vocabulary.
-- Creation And Order: 6,035
-- Desire And Longing: 4,210
+- Creation And Order: 6,041
+- Desire And Longing: 4,222
 - Transformation And Hope: 3,816
-- Moral Confrontation: 3,318
-- Communal Practice: 2,731
-- Alienation And Lament: 2,170
+- Moral Confrontation: 3,336
+- Communal Practice: 2,748
+- Alienation And Lament: 2,165
 
 Source Review Guardrails
 ------------------------
-- Scholarly Or Scientific Source: 5,276
-- Primary Or Classical Source: 1,145
-- Practical Lived Source: 660
-- Unreviewed Cloud Reference: 58
+- Scholarly Or Scientific Source: 5,352
+- Primary Or Classical Source: 1,148
+- Practical Lived Source: 677
+- Unreviewed Cloud Reference: 62
 - Speculative Source: 46
 - Reviewed Cloud Reference: 5
 - Cloud references are candidate leads until reviewed against the original source, author qualifications, publication context, and counterarguments.
@@ -116,23 +116,23 @@ Model: Physical Order -> Mathematical Structure -> Mathematical Theophany -> Qua
 The corpus contains evidence across every layer of the proposed model. This supports treating layered convergence as a serious research hypothesis, not as proof of divine reality.
 
 Layer Scores:
-- Physical Order: 2,699 (high internal signal)
+- Physical Order: 2,705 (high internal signal)
   Test: Is reality described as ordered, law-like, created, or providential?
-- Mathematical Structure: 656 (moderate internal signal)
+- Mathematical Structure: 663 (moderate internal signal)
   Test: Does the corpus connect reality with mathematical or logical intelligibility?
-- Mathematical Theophany: 1,352 (high internal signal)
+- Mathematical Theophany: 1,350 (high internal signal)
   Test: Can mathematical order, pattern, symmetry, logic, infinity, or beauty be read cautiously as secondary signs within creation after Christ, Scripture, doctrine, and rival explanations remain in view?
-- Quantum Probability: 175 (early signal)
+- Quantum Probability: 186 (early signal)
   Test: Does the corpus include disciplined uncertainty rather than simple determinism?
-- Life And Consciousness: 7,364 (high internal signal)
+- Life And Consciousness: 7,387 (high internal signal)
   Test: Does the corpus connect ordered reality with life, mind, or personhood?
-- Meaning And Logos: 6,240 (high internal signal)
+- Meaning And Logos: 6,247 (high internal signal)
   Test: Does the corpus connect intelligibility with meaning, Logos, wisdom, or truth?
-- Moral Response: 2,537 (high internal signal)
+- Moral Response: 2,551 (high internal signal)
   Test: Does the corpus connect meaning with moral accountability or response?
-- Worship And Community: 1,661 (high internal signal)
+- Worship And Community: 1,683 (high internal signal)
   Test: Does the corpus connect belief with embodied practice and community?
-- Transformation: 2,236 (high internal signal)
+- Transformation: 2,241 (high internal signal)
   Test: Does the corpus connect divine presence with personal or communal change?
 
 Layer Evidence Samples
@@ -194,18 +194,18 @@ Transformation
 
 Hypothesis Test Domains
 -----------------------
-- Historical Theology: 7,022 (strongly represented)
-- Scripture And Early Christian Logos: 3,447 (strongly represented)
-- Philosophy Of Science: 2,884 (strongly represented)
+- Historical Theology: 7,026 (strongly represented)
+- Scripture And Early Christian Logos: 3,443 (strongly represented)
+- Philosophy Of Science: 2,883 (strongly represented)
 - World Languages And Translation: 2,042 (strongly represented)
-- History And Cultural Memory: 1,564 (strongly represented)
-- Physics And Quantum Mechanics: 1,445 (strongly represented)
-- Visual Art And Symbol: 1,095 (strongly represented)
-- Cognitive Science: 1,083 (strongly represented)
-- Mathematical Theophany: 993 (strongly represented)
-- Anthropology And Psychology Of Worship: 885 (strongly represented)
-- Biblical Greek And Hebrew: 668 (strongly represented)
-- Philosophy Of Mathematics: 570 (strongly represented)
+- History And Cultural Memory: 1,521 (strongly represented)
+- Physics And Quantum Mechanics: 1,452 (strongly represented)
+- Cognitive Science: 1,078 (strongly represented)
+- Visual Art And Symbol: 1,063 (strongly represented)
+- Mathematical Theophany: 991 (strongly represented)
+- Anthropology And Psychology Of Worship: 902 (strongly represented)
+- Biblical Greek And Hebrew: 586 (strongly represented)
+- Philosophy Of Mathematics: 575 (strongly represented)
 
 Repeated Terms
 --------------
@@ -215,20 +215,20 @@ Repeated Terms
 - lord: 8,280
 - him: 7,086
 - said: 5,700
-- review: 5,207
+- review: 5,285
 - there: 4,703
 - man: 4,487
-- source: 4,234
+- source: 4,274
 - things: 4,033
 - will: 3,847
-- metadata: 3,612
+- metadata: 3,651
 - obj: 3,239
 - were: 3,189
 - one: 2,885
 - out: 2,776
+- none: 2,709
 - you: 2,699
-- candidate: 2,605
-- israel: 2,578
+- candidate: 2,646
 
 Cross-Disciplinary Pattern Candidates
 -------------------------------------
@@ -354,8 +354,8 @@ God and Divine Attributes
 - cross_layer_source_specific_casebook.md: ## Case 4: Gifts Of The Holy Ghost Across Cultures  - Theologian lane: gifts must be ordered by love, fruit, doctrine, and communal   discernment.
 - daily_cloud_reference_review_log.md: - Counterargument: technical quantum work does not support vague claims about   prayer, consciousness, or God.
 - daily_cloud_reference_review_log.md: ### Melanchthon and Patristic Thought  - Queue route: theologians, christian sources - Current label: candidate_lead_only - Reason: Metadata suggests relevance to Reformation reception of patristic   Christ, grace, Trinity, and creation themes, but no summary was available.
-- daily_evaluation_queue.md: ### God, Master of Arts: On the Relation between Art and Religion  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: visual_media_patterns - Layer routes: visual_art, human_stories, cultu
-- daily_evaluation_queue.md: - URL: https://memrabiblia.org/en/etymology  Hebrew הַלְלוּיָהּ (hallelujah) Praise the Lord### Messiah Hebrew מָשִׁיחַ (mashiach) / Μεσσίας (Messias) Anointed one### Christ Greek Χριστός (Christos) Anointed one### Logos Greek λόγος (logos) Word; reason; discourse### Agape Greek 
+- daily_evaluation_queue.md: ## Newest Candidate Material  ### Holy, Holy, Holy.
+- daily_evaluation_queue.md: ### The Personhood of the Holy Spirit and Why It Matters  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians, research_documents - Primary layer: theolo
 - divine_pattern_concept.md: The broader vision is not about creating a digital god.
 - evidence_discernment_distinction.md: It asks what the pattern may mean before God and how a person or community should respond.
 - evidence_discernment_distinction.md: It may say, for example, that Christians interpret order, Logos, moral response, and transformation through Father, Son, and Holy Spirit.
@@ -715,6 +715,8 @@ Faith and Trust
 - chance_divine_action_and_the_natural_order_of_things_310bffe1b9c3.md: - Keep confidence effect as none until this note is manually reviewed.
 - chapter_3_challenges_faced_by_christian_leaders_regarding_complex_manifestations_d361f5c2ed80.md: # Chapter 3: Challenges faced by Christian leaders regarding complex manifestations of corruption in post-apartheid South Africa  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-16T23:15:12.940179+00:00  ## Can
 - chapter_3_challenges_faced_by_christian_leaders_regarding_complex_manifestations_d361f5c2ed80.md: - Keep confidence effect as none until this note is manually reviewed.
+- children_of_the_bible_american_protestantism_a_formula_of_agreement_and_the_twen_cde89b451289.md: # Children of the Bible: American Protestantism, "A Formula of Agreement," and the Twentieth-Century Ecumenical Movement  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  ## Candidate M
+- children_of_the_bible_american_protestantism_a_formula_of_agreement_and_the_twen_cde89b451289.md: - Keep confidence effect as none until this note is manually reviewed.
 - christian_advocacy_ministry_in_african_christianity_the_nature_prospects_and_cha_a188eefad08a.md: # Christian Advocacy Ministry in African Christianity: The Nature, Prospects and Challenges in Ghana  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-24T15:28:55.231297+00:00  ## Candidate Metadata  - Provider:
 - christian_advocacy_ministry_in_african_christianity_the_nature_prospects_and_cha_a188eefad08a.md: - Keep confidence effect as none until this note is manually reviewed.
 - christian_formation_at_work_scripture_science_spiritual_experience_and_ethical_v_5a22fd6f3b0f.md: # Christian Formation at Work: Scripture, Science, Spiritual Experience, and Ethical Vocation in African Contexts  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-14T19:06:22.839605+00:00  ## Candidate Metadata
@@ -789,6 +791,10 @@ Faith and Trust
 - critical_research_inquiry_and_communication_85d61c12b9aa.md: - Keep confidence effect as none until this note is manually reviewed.
 - critical_theory_and_johannine_mission_a_test_case_the_johannine_community_as_div_48d200fb72db.md: # Critical theory and Johannine mission a test case: the Johannine community as divine communicative action  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-19T19:41:46.664325+00:00  ## Candidate Metadata  - Pr
 - critical_theory_and_johannine_mission_a_test_case_the_johannine_community_as_div_48d200fb72db.md: - Keep confidence effect as none until this note is manually reviewed.
+- critical_thinking_ability_in_islamic_education_trends_pedagogical_approaches_and_f55d1a3153a6.md: # Critical Thinking Ability in Islamic Education: Trends, Pedagogical Approaches, and Research Gaps—A Systematic Literature Review  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  ## C
+- critical_thinking_ability_in_islamic_education_trends_pedagogical_approaches_and_f55d1a3153a6.md: - Keep confidence effect as none until this note is manually reviewed.
+- critique_of_european_christianity_and_modernity_in_the_writings_of_sanaullah_mak_ccdf7821707c.md: # Critique of European Christianity and Modernity in the Writings of Sanaullah Makti Tangal, a 19th Century Islamic Scholar from Kerala  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00 
+- critique_of_european_christianity_and_modernity_in_the_writings_of_sanaullah_mak_ccdf7821707c.md: - Keep confidence effect as none until this note is manually reviewed.
 - cryonics_f688f50d03b8.md: # Cryonics  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-26T16:20:31.116421+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135/97814
 - cryonics_f688f50d03b8.md: - Keep confidence effect as none until this note is manually reviewed.
 - cryospheric_science_research_framework_and_disciplinary_system_c1770ba089d8.md: # Cryospheric Science: research framework and disciplinary system  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-12T14:58:06.885862+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article - 
@@ -1005,6 +1011,8 @@ Faith and Trust
 - god_meets_us_in_our_suffering_hope_and_encouragement_for_those_journeying_throug_2e5667a72c64.md: - Keep confidence effect as none until this note is manually reviewed.
 - god_s_suffering_in_the_hindu_christian_gaze_07e12cf7bd24.md: # God’s Suffering in the Hindu-Christian Gaze  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-19T16:37:10.191248+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 2021 - UR
 - god_s_suffering_in_the_hindu_christian_gaze_07e12cf7bd24.md: - Keep confidence effect as none until this note is manually reviewed.
+- good_enough_mentoring_a_model_of_black_pastoral_counseling_for_the_black_male_pa_87f623ad796e.md: # Good-enough mentoring: a model of black pastoral counseling for the black male pastoral counselor working with African American men  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  #
+- good_enough_mentoring_a_model_of_black_pastoral_counseling_for_the_black_male_pa_87f623ad796e.md: - Keep confidence effect as none until this note is manually reviewed.
 - governing_cemeteries_ca4f2c11fe2a.md: # Governing Cemeteries  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-07T18:35:48.365190+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: book - Year: 2021 - URL: https://doi.org/10.13109/978
 - governing_cemeteries_ca4f2c11fe2a.md: - Keep confidence effect as none until this note is manually reviewed.
 - great_pressure_means_great_power_lettie_burd_cowman_s_devotional_writings_as_a_p_709ccf797e82.md: # Great Pressure Means Great Power ―Lettie Burd Cowman’s Devotional Writings as a Pastoral Theology of Suffering  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-12T14:51:59.175247+00:00  ## Candidate Metadata 
@@ -1115,6 +1123,8 @@ Faith and Trust
 - international_journal_of_theology_philosophy_and_science_52b74eefa268.md: - Keep confidence effect as none until this note is manually reviewed.
 - interpretation_and_enactment_the_yerushalmi_story_of_elisha_ben_abuyah_and_the_b_74e3512fc888.md: # Interpretation and Enactment: The Yerushalmi Story of Elisha ben Abuyah and the Book of Ruth  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-26T14:39:37.407910+00:00  ## Candidate Metadata  - Provider: OpenA
 - interpretation_and_enactment_the_yerushalmi_story_of_elisha_ben_abuyah_and_the_b_74e3512fc888.md: - Keep confidence effect as none until this note is manually reviewed.
+- interpreting_interfaith_marriage_in_indonesia_a_comparative_analysis_of_nurcholi_48054e424c93.md: # Interpreting Interfaith Marriage in Indonesia: A Comparative Analysis of Nurcholish Madjid and Muhammad Amin Suma  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  ## Candidate Metada
+- interpreting_interfaith_marriage_in_indonesia_a_comparative_analysis_of_nurcholi_48054e424c93.md: - Keep confidence effect as none until this note is manually reviewed.
 - intersectional_feminist_research_methodologies_applications_in_the_social_scienc_330c0064a0cc.md: # Intersectional Feminist Research Methodologies: Applications in the Social Sciences and Humanities  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-15T19:41:57.827452+00:00  ## Candidate Metadata  - Provider:
 - intersectional_feminist_research_methodologies_applications_in_the_social_scienc_330c0064a0cc.md: - Keep confidence effect as none until this note is manually reviewed.
 - introduction_1a5716b94e03.md: # Introduction  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-20T15:34:37.715696+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 2007 - URL: https://doi.org/10.1093/acpr
@@ -1325,6 +1335,8 @@ Faith and Trust
 - pacifying_lebanon_violence_power_and_expertise_in_the_middle_east_edeae85fc802.md: - Keep confidence effect as none until this note is manually reviewed.
 - pastoral_care_and_environmental_justice_in_okavango_water_governance_97a2aeb7e989.md: # Pastoral care and environmental justice in Okavango water governance  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-13T20:49:58.009161+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: artic
 - pastoral_care_and_environmental_justice_in_okavango_water_governance_97a2aeb7e989.md: - Keep confidence effect as none until this note is manually reviewed.
+- pastoral_care_and_hospice_support_for_the_elderly_in_ghana_a_contextual_theologi_47209c77b9ad.md: # Pastoral Care and Hospice Support for the Elderly in Ghana: A Contextual Theological Reflection  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  ## Candidate Metadata  - Provider: Op
+- pastoral_care_and_hospice_support_for_the_elderly_in_ghana_a_contextual_theologi_47209c77b9ad.md: - Keep confidence effect as none until this note is manually reviewed.
 - pastoral_care_in_practical_theology_93caff7c11ed.md: # Pastoral Care in Practical Theology  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-26T22:55:57.376160+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 2018 - URL: ht
 - pastoral_care_in_practical_theology_93caff7c11ed.md: - Keep confidence effect as none until this note is manually reviewed.
 - pastoral_supervision_an_annotated_bibliography_4cd7e4a2e61f.md: # Pastoral Supervision: An Annotated Bibliography  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 20
@@ -1473,6 +1485,8 @@ Faith and Trust
 - restoring_the_ethics_of_the_common_good_in_the_south_african_pluralistic_society_c61c8022123f.md: - Keep confidence effect as none until this note is manually reviewed.
 - rethinking_north_south_discourses_reparations_and_historical_injustice_b605857e44aa.md: # Rethinking North–South Discourses: Reparations and Historical Injustice  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-27T22:38:13.400456+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: bo
 - rethinking_north_south_discourses_reparations_and_historical_injustice_b605857e44aa.md: - Keep confidence effect as none until this note is manually reviewed.
+- review_1275e28eec48.md: # Review  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article - Year: 2017 - URL: https://doi.org/10.5325/edgallpoerev.18
+- review_1275e28eec48.md: - Keep confidence effect as none until this note is manually reviewed.
 - review_miranda_fricker_epistemic_injustice_power_and_the_ethics_of_knowing_3452137bc812.md: # Review: Miranda Fricker: Epistemic Injustice: Power and the Ethics of Knowing  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-19T03:21:01.083306+00:00  ## Candidate Metadata  - Provider: Crossref - Source ty
 - review_miranda_fricker_epistemic_injustice_power_and_the_ethics_of_knowing_3452137bc812.md: - Keep confidence effect as none until this note is manually reviewed.
 - review_of_co_kun_a_ed_galatian_victories_and_other_studies_into_the_agency_and_i_51e02956ebd1.md: (ed.): Galatian Victories and Other Studies into the Agency and Identity of the Galatians in the Hellenistic and Early Roman Period  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-11T18:41:23.384971+00:00  ## 
@@ -1859,6 +1873,8 @@ Faith and Trust
 - voices_of_devotion_a_comparative_analysis_of_and_m_r_b_ea232d8f140a.md: - Keep confidence effect as none until this note is manually reviewed.
 - voodoo_7c950074fcc6.md: # Voodoo  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-02T18:54:02.305709+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135/9781412
 - voodoo_7c950074fcc6.md: - Keep confidence effect as none until this note is manually reviewed.
+- war_and_literature_416b22cb2974.md: # War and Literature  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: book - Year: 2020 - URL: https://doi.org/10.3390/books9
+- war_and_literature_416b22cb2974.md: - Keep confidence effect as none until this note is manually reviewed.
 - watches_f4ff7f3cd2d0.md: # Watches  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-25T18:17:14.383722+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135/978141
 - watches_f4ff7f3cd2d0.md: - Keep confidence effect as none until this note is manually reviewed.
 - what_can_critical_humanities_contribute_to_psychedelic_research_a_naturalist_app_888f241ef629.md: A Naturalist Approach to Interdisciplinary Integration  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-17T22:09:42.484667+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article - Year: 2025 
@@ -1938,7 +1954,7 @@ Faith and Trust
 - daily_cloud_reference_review_log.md: ### There is Hope for a Tree: Lament and Hope in Conversation with Polydoxy  - Queue route: visual_art, cultural_inputs, history_inputs, all_texts - Current label: reviewed_limited_evidence - Reason: Abstract suggests contemporary theology, lament, hope, multiplicity,   apophatic
 - daily_cloud_reference_review_log.md: - Small claim allowed: some contemporary theological sources connect lament,   hope, and ecological pressure.
 - daily_evaluation_queue.md: Review rule: unreviewed daily candidates can shape research questions, but they should not increase confidence in a divine pattern until the original source, author expertise, source type, publication context, and counterarguments are checked.
-- daily_evaluation_queue.md: ## Newest Candidate Material  ### The Importance of the Doctrine of the Trinity in Reformed Theology  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians
+- daily_evaluation_queue.md: A plea for the holiness of theology  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians, research_documents - Primary layer: theologians - Provider: Ope
 - divine_pattern_concept.md: It is about using AI as an analytical tool to explore connections between science, faith, and human experience.
 - evidence_discernment_distinction.md: A disciplined theological assistant must separate what has been observed from how faith discerns and practices what has been observed.
 - evidence_discernment_distinction.md: It must become discernible in human life as truthful attention, moral response, community practice, spiritual formation, service, repair, lament, hope, or worship.
@@ -2048,8 +2064,8 @@ Jesus and Christology
 - cross_layer_source_specific_casebook.md: - Biblical-language lane: cross, suffering, witness, Spirit, and resurrection   vocabulary must be read in context.
 - daily_cloud_reference_review_log.md: ### Melanchthon and Patristic Thought  - Queue route: theologians, christian sources - Current label: candidate_lead_only - Reason: Metadata suggests relevance to Reformation reception of patristic   Christ, grace, Trinity, and creation themes, but no summary was available.
 - daily_cloud_reference_review_log.md: - Small claim allowed: possible source for cross-era theologian continuity.
-- daily_evaluation_queue.md: ### Christ and the Common Life: Political Theology and the Case for Democracy  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: politics_justice - Layer routes: cultural_inputs, history_
-- daily_evaluation_queue.md: Matthew 1:23 draws on this Greek wording to frame Jesus’ birth.
+- daily_evaluation_queue.md: People have seen the images of Jesus and Mary inside a halved orange; or the face of Jesus on a piece of toast.
+- daily_evaluation_queue.md: From a New Testament perspective, Jesus promised that no power of this world can snatch believers out of the  Automated evidence reasons: - broad open-web search result - summary or abstract metadata available - many routed corroborating candidates  Auto approval blockers: - auto
 - evidence_discernment_distinction.md: It may say, for example, that Christians interpret order, Logos, moral response, and transformation through Father, Son, and Holy Spirit.
 - external_review_protocol.md: ### Theologian Or Historical Theologian  Primary questions:  - Does the claim preserve orthodox boundaries around Trinity, incarnation,   creation, sin, grace, resurrection, and new creation?
 - friction_layer.md: - Christian resolution: Christianity emphasizes grace, redemption through Christ, and transformation by the Holy Spirit.
@@ -2110,8 +2126,8 @@ Holy Spirit and Pneumatology
 - cross_layer_source_specific_casebook.md: ## Case 2: Translation Of Spirit / Breath / Wind  - World-language lane: terms for breath, wind, life, spirit, and divine agency   differ across languages.
 - daily_cloud_reference_review_log.md: ### Dwelling Amid Ruins: Hope, Lament, and Necropolitics  - Queue route: visual_art, cultural_inputs - Current label: candidate_lead_only - Reason: Metadata suggests lament, hope, ruins, and necropolitics, but no   summary was available.
 - daily_cloud_reference_review_log.md: - Smallest claim allowed: Nicene confession explicitly names Father, Son, and   Holy Spirit and is a strong doctrinal anchor for Trinitarian boundary-setting.
-- daily_evaluation_queue.md: - URL: https://memrabiblia.org/en/etymology  Hebrew הַלְלוּיָהּ (hallelujah) Praise the Lord### Messiah Hebrew מָשִׁיחַ (mashiach) / Μεσσίας (Messias) Anointed one### Christ Greek Χριστός (Christos) Anointed one### Logos Greek λόγος (logos) Word; reason; discourse### Agape Greek 
-- daily_evaluation_queue.md: ### The ethic of traditional communities and the spirit of healing justice : a grounded comparative analysis of three communities  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: cultural_practice_pat
+- daily_evaluation_queue.md: ### The Personhood of the Holy Spirit and Why It Matters  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians, research_documents - Primary layer: theolo
+- daily_evaluation_queue.md: Its status may derive from beliefs about revelation, divine inspiration, ancestral wisdom, or its role in preserving religious tradition.
 - evidence_discernment_distinction.md: It may say, for example, that Christians interpret order, Logos, moral response, and transformation through Father, Son, and Holy Spirit.
 - friction_layer.md: - Christian resolution: Christianity emphasizes grace, redemption through Christ, and transformation by the Holy Spirit.
 - friction_layer.md: - Christian resolution: Christianity emphasizes spiritual formation, grace, repentance, sanctification, and love that is not limited to the socially excellent.
@@ -2225,8 +2241,8 @@ Creation and Order
 - cross_layer_source_specific_casebook.md: - Language lane: wisdom terms carry different social and theological fields.
 - daily_cloud_reference_review_log.md: - Small claim allowed: historical sources may connect music theory, cosmology,   and mathematical order.
 - daily_cloud_reference_review_log.md: - Counterargument: perception research does not prove divine order.
-- daily_evaluation_queue.md: ## Newest Candidate Material  ### The Importance of the Doctrine of the Trinity in Reformed Theology  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians
-- daily_evaluation_queue.md: ### The all-embracing frame: Distance in the trinitarian theology of Hans Urs von Balthasar  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: unresolved_suffering - Layer routes: pattern
+- daily_evaluation_queue.md: A plea for the holiness of theology  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians, research_documents - Primary layer: theologians - Provider: Ope
+- daily_evaluation_queue.md: ### The Personhood of the Holy Spirit and Why It Matters  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians, research_documents - Primary layer: theolo
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - divine_pattern_concept.md: Research areas include theological concepts of divine order and Logos, genetic and neurological research related to spirituality, anthropological patterns in worship and religious behavior, and AI systems capable of large-scale pattern recognition across disciplines.
 - evidence_discernment_distinction.md: It may say, for example, that Christians interpret order, Logos, moral response, and transformation through Father, Son, and Holy Spirit.
@@ -2466,7 +2482,7 @@ Theology and Logos
 - daily_cloud_reference_review_log.md: - Small claim allowed: historical sources may connect music theory, cosmology,   and mathematical order.
 - daily_cloud_reference_review_log.md: - Counterargument: perception research does not prove divine order.
 - daily_evaluation_queue.md: Review rule: unreviewed daily candidates can shape research questions, but they should not increase confidence in a divine pattern until the original source, author expertise, source type, publication context, and counterarguments are checked.
-- daily_evaluation_queue.md: ## Newest Candidate Material  ### The Importance of the Doctrine of the Trinity in Reformed Theology  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians
+- daily_evaluation_queue.md: A plea for the holiness of theology  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians, research_documents - Primary layer: theologians - Provider: Ope
 - divine_pattern_concept.md: # Divine Pattern Concept  Over the past few weeks, I have been exploring an idea at the intersection of AI, theology, genetics, anthropology, and pattern recognition.
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - evidence_discernment_distinction.md: # Evidence And Discernment Distinction  Type: theological method rule Source status: active discipline rule  The Divine project should investigate recurring structures, archetypes, and narrative motifs without turning every recurrence into proof.
@@ -2686,8 +2702,8 @@ Spirituality and Worship
 - cloud_references_summary.md: ## The translation of sacred texts  - Tags: world_languages_translation - Layer routes: world_languages, all_texts - Primary layer: world_languages - Provider: Crossref - Quality: scholarly metadata - Media kind: none - Requires multimodal review: False - Automated evidence: mode
 - daily_cloud_reference_review_log.md: - Counterargument: technical quantum work does not support vague claims about   prayer, consciousness, or God.
 - daily_cloud_reference_review_log.md: - Counterargument: science metadata does not support claims about divine action,   prayer, consciousness, or proof of God.
-- daily_evaluation_queue.md: ### Einstein, sacred science, and quantum leaps a comparative analysis of western science, Native science and quantum physics paradigm  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: quantum_science_
-- daily_evaluation_queue.md: ### Religion, Social Inequality, and the Moral Imagination: Constructing a Justice-Oriented Civic Vision  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: politics_justice - Layer routes
+- daily_evaluation_queue.md: ### Worship People Sunday Church Worship.
+- daily_evaluation_queue.md: ### ‘So great a cloud of witnesses’: Shaping Sacred Space in the Victorian Anglo-World  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: visual_media_patterns - Layer routes: visual_art,
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - divine_pattern_concept.md: It is about using AI as an analytical tool to explore connections between science, faith, and human experience.
 - evidence_discernment_distinction.md: A disciplined theological assistant must separate what has been observed from how faith discerns and practices what has been observed.
@@ -2782,7 +2798,8 @@ Biology and Neuroscience
 - cross_layer_source_specific_casebook.md: - Pattern signal: life, presence, and transformation are often embodied.
 - daily_cloud_reference_review_log.md: - Counterargument: technical quantum work does not support vague claims about   prayer, consciousness, or God.
 - daily_cloud_reference_review_log.md: - Counterargument: science metadata does not support claims about divine action,   prayer, consciousness, or proof of God.
-- daily_evaluation_queue.md: ### Genetics, religion and identity: a study of British Bangladeshis (2004-7)  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: cultural_practice_patterns - Layer routes: cultural_inputs
+- daily_evaluation_queue.md: To support our audio model, we first evaluate EnCodec and DAC as neural audio codecs for NES music.
+- daily_evaluation_queue.md: ### The Environment in Hindu Consciousness: Revisiting the Sacred Texts  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: world_languages_translation - Layer routes: world_languages, all
 - divine_pattern_concept.md: # Divine Pattern Concept  Over the past few weeks, I have been exploring an idea at the intersection of AI, theology, genetics, anthropology, and pattern recognition.
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - evidence_discernment_distinction.md: Practice a small embodied response.
@@ -2863,7 +2880,7 @@ Physics and Natural Law
 - daily_cloud_reference_review_log.md: ### Quantum / Measurement / Physics Routed Candidates  - Queue route: deep_sources, pattern_tests - Current label: reviewed_limited_evidence - Reason: Technical metadata can help identify qualified science sources, but   arXiv/preprint or abstract-level material cannot support br
 - daily_cloud_reference_review_log.md: - Small claim allowed: quantum measurement, uncertainty, and physical law are   technical subjects requiring qualified sources and narrow wording.
 - daily_evaluation_queue.md: # Daily Evaluation Queue  This file is generated by internet_source_collector.py every time the daily cloud research workflow runs.
-- daily_evaluation_queue.md: ### Einstein, sacred science, and quantum leaps a comparative analysis of western science, Native science and quantum physics paradigm  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: quantum_science_
+- daily_evaluation_queue.md: ### Sub-2-microseconds round trip between an FPGA and a decoding host for quantum error correction  - Review status: machine_assessed_moderate_scholarly_candidate - Evaluation use: can support cautious working claims when corroborated - Tags: quantum_science_guardrails - Layer ro
 - external_review_protocol.md: - Are probability, causality, quantum theory, neuroscience, and AI claims kept   narrow?
 - friction_layer.md: ### Darwin and Natural Selection  - Domain: Science <-> Theology - Evidence score: -1 - Evidence effect: serious_challenge_to_simple_design_arguments - Confidence: provisional - Review status: needs_science_source_review - Observation: Complex life can arise through natural proce
 - gold_standard_corpus_plan.md: Include philosophy of science, probability/statistics, mathematics, physics, AI pattern recognition, neuroscience, or biology only where source scope is clear.
@@ -2999,7 +3016,7 @@ Mathematics and Intelligibility
 - daily_cloud_reference_review_log.md: - Small claim allowed: historical sources may connect music theory, cosmology,   and mathematical order.
 - daily_cloud_reference_review_log.md: ### Quantum continuous measurements  - Queue route: deep_sources, pattern_tests - Current label: reviewed_limited_evidence - Reason: arXiv preprint appears technical and relevant to measurement and   stochastic quantum descriptions.
 - daily_evaluation_queue.md: Review rule: unreviewed daily candidates can shape research questions, but they should not increase confidence in a divine pattern until the original source, author expertise, source type, publication context, and counterarguments are checked.
-- daily_evaluation_queue.md: ### The all-embracing frame: Distance in the trinitarian theology of Hans Urs von Balthasar  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: unresolved_suffering - Layer routes: pattern
+- daily_evaluation_queue.md: ### The problem of evil in early modern English literature  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: unresolved_suffering - Layer routes: pattern_tests, deep_sources, psychology_inputs, human_s
 - divine_pattern_concept.md: # Divine Pattern Concept  Over the past few weeks, I have been exploring an idea at the intersection of AI, theology, genetics, anthropology, and pattern recognition.
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - evidence_discernment_distinction.md: Evidence can show that a pattern appears, that it appears across lanes, that it has been interpreted by named sources, or that it survives a pressure test.
@@ -3163,7 +3180,7 @@ Mathematical Theophany
 - daily_cloud_reference_review_log.md: - Small claim allowed: historical sources may connect music theory, cosmology,   and mathematical order.
 - daily_cloud_reference_review_log.md: ### Quantum continuous measurements  - Queue route: deep_sources, pattern_tests - Current label: reviewed_limited_evidence - Reason: arXiv preprint appears technical and relevant to measurement and   stochastic quantum descriptions.
 - daily_evaluation_queue.md: Review rule: unreviewed daily candidates can shape research questions, but they should not increase confidence in a divine pattern until the original source, author expertise, source type, publication context, and counterarguments are checked.
-- daily_evaluation_queue.md: ### The all-embracing frame: Distance in the trinitarian theology of Hans Urs von Balthasar  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: unresolved_suffering - Layer routes: pattern
+- daily_evaluation_queue.md: ### The problem of evil in early modern English literature  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: unresolved_suffering - Layer routes: pattern_tests, deep_sources, psychology_inputs, human_s
 - divine_pattern_concept.md: # Divine Pattern Concept  Over the past few weeks, I have been exploring an idea at the intersection of AI, theology, genetics, anthropology, and pattern recognition.
 - divine_pattern_concept.md: Research areas include theological concepts of divine order and Logos, genetic and neurological research related to spirituality, anthropological patterns in worship and religious behavior, and AI systems capable of large-scale pattern recognition across disciplines.
 - evidence_discernment_distinction.md: Evidence can show that a pattern appears, that it appears across lanes, that it has been interpreted by named sources, or that it survives a pressure test.
@@ -3244,7 +3261,8 @@ Quantum Physics and Uncertainty
 - cloud_references_summary.md: The study applied TE to the polar interrogatives in the translation of the Qur’an initiated with the particle [hal] (roughly translated as is or is there).
 - daily_cloud_reference_review_log.md: ### Quantum continuous measurements  - Queue route: deep_sources, pattern_tests - Current label: reviewed_limited_evidence - Reason: arXiv preprint appears technical and relevant to measurement and   stochastic quantum descriptions.
 - daily_cloud_reference_review_log.md: - Small claim allowed: quantum measurement is technical and should be handled   through qualified sources.
-- daily_evaluation_queue.md: ### Einstein, sacred science, and quantum leaps a comparative analysis of western science, Native science and quantum physics paradigm  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: quantum_science_
+- daily_evaluation_queue.md: ### Sub-2-microseconds round trip between an FPGA and a decoding host for quantum error correction  - Review status: machine_assessed_moderate_scholarly_candidate - Evaluation use: can support cautious working claims when corroborated - Tags: quantum_science_guardrails - Layer ro
+- daily_evaluation_queue.md: NVIDIA's NVQLink demonstrated that a quantum controller could exchange a short message with a GPU over Ethernet in a few microseconds.
 - evidence_discernment_distinction.md: Quantum uncertainty, mathematical beauty, narrative recurrence, or psychological pattern recognition may be compatible with a theological reading without proving it.
 - external_review_protocol.md: - Are probability, causality, quantum theory, neuroscience, and AI claims kept   narrow?
 - machine_drafted_review_companions.md: Reviewed Quantum Theory Guardrails, 2026-06-04  - Path: `deep_sources/reviewed_quantum_theory_guardrails_2026_06_04.md` - Draft status: machine_drafted_not_source_checked - Confidence effect: does_not_raise_confidence  - pastoral_safety: Machine-drafted placeholder: test whether 
@@ -3437,6 +3455,7 @@ Anthropology and Culture
 - celebrating_the_reconciliation_potentialities_of_pentecostal_worship_for_reconci_9eeecc587dee.md: # Celebrating the reconciliation : potentialities of Pentecostal worship for reconciliation and peace in the context of the Great Lakes Region  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-29T17:33:11.103780
 - chance_divine_action_and_the_natural_order_of_things_310bffe1b9c3.md: # Chance, Divine Action, and the Natural Order of Things  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-21T15:55:26.225875+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year
 - chapter_3_challenges_faced_by_christian_leaders_regarding_complex_manifestations_d361f5c2ed80.md: # Chapter 3: Challenges faced by Christian leaders regarding complex manifestations of corruption in post-apartheid South Africa  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-16T23:15:12.940179+00:00  ## Can
+- children_of_the_bible_american_protestantism_a_formula_of_agreement_and_the_twen_cde89b451289.md: # Children of the Bible: American Protestantism, "A Formula of Agreement," and the Twentieth-Century Ecumenical Movement  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  ## Candidate M
 - christian_advocacy_ministry_in_african_christianity_the_nature_prospects_and_cha_a188eefad08a.md: # Christian Advocacy Ministry in African Christianity: The Nature, Prospects and Challenges in Ghana  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-24T15:28:55.231297+00:00  ## Candidate Metadata  - Provider:
 - christian_formation_at_work_scripture_science_spiritual_experience_and_ethical_v_5a22fd6f3b0f.md: # Christian Formation at Work: Scripture, Science, Spiritual Experience, and Ethical Vocation in African Contexts  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-14T19:06:22.839605+00:00  ## Candidate Metadata
 - christian_identity_and_the_fight_against_corruption_reflection_on_the_need_of_a_8a47bd28f0f3.md: # Christian identity and the Fight against Corruption: Reflection on the need of a Diaconal Approach in the eradication of corruption in Cameroon  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-20T21:48:41.978
@@ -3476,6 +3495,8 @@ Anthropology and Culture
 - creation_and_the_theology_of_relationship_as_a_fundamental_theme_in_the_old_test_fb4c9c509bd5.md: # Creation And The Theology Of Relationship As A Fundamental Theme In The Old Testament  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-30T19:07:44.497870+00:00  ## Candidate Metadata  - Provider: OpenAlex - S
 - critical_research_inquiry_and_communication_85d61c12b9aa.md: # Critical Research, Inquiry, and Communication  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-17T22:09:42.484667+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: book - Year: 2026 - URL: htt
 - critical_theory_and_johannine_mission_a_test_case_the_johannine_community_as_div_48d200fb72db.md: # Critical theory and Johannine mission a test case: the Johannine community as divine communicative action  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-19T19:41:46.664325+00:00  ## Candidate Metadata  - Pr
+- critical_thinking_ability_in_islamic_education_trends_pedagogical_approaches_and_f55d1a3153a6.md: # Critical Thinking Ability in Islamic Education: Trends, Pedagogical Approaches, and Research Gaps—A Systematic Literature Review  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  ## C
+- critique_of_european_christianity_and_modernity_in_the_writings_of_sanaullah_mak_ccdf7821707c.md: # Critique of European Christianity and Modernity in the Writings of Sanaullah Makti Tangal, a 19th Century Islamic Scholar from Kerala  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00 
 - cryonics_f688f50d03b8.md: # Cryonics  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-26T16:20:31.116421+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135/97814
 - cryospheric_science_research_framework_and_disciplinary_system_c1770ba089d8.md: # Cryospheric Science: research framework and disciplinary system  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-12T14:58:06.885862+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article - 
 - cultural_additivity_behavioural_insights_from_the_interaction_of_confucianism_bu_aff8f8e55f13.md: # Cultural additivity: behavioural insights from the interaction of Confucianism, Buddhism and Taoism in folktales  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-14T05:04:45.149428+00:00  ## Candidate Metadat
@@ -3590,6 +3611,7 @@ Anthropology and Culture
 - globalization_7c4b45764eac.md: # Globalization  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-27T18:10:36.002726+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135/
 - god_meets_us_in_our_suffering_hope_and_encouragement_for_those_journeying_throug_2e5667a72c64.md: # God Meets us in Our Suffering: Hope and Encouragement for Those Journeying Through Cancer  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-21T15:55:26.225875+00:00  ## Candidate Metadata  - Provider: Crossref
 - god_s_suffering_in_the_hindu_christian_gaze_07e12cf7bd24.md: # God’s Suffering in the Hindu-Christian Gaze  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-19T16:37:10.191248+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 2021 - UR
+- good_enough_mentoring_a_model_of_black_pastoral_counseling_for_the_black_male_pa_87f623ad796e.md: # Good-enough mentoring: a model of black pastoral counseling for the black male pastoral counselor working with African American men  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  #
 - governing_cemeteries_ca4f2c11fe2a.md: # Governing Cemeteries  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-07T18:35:48.365190+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: book - Year: 2021 - URL: https://doi.org/10.13109/978
 - great_pressure_means_great_power_lettie_burd_cowman_s_devotional_writings_as_a_p_709ccf797e82.md: # Great Pressure Means Great Power ―Lettie Burd Cowman’s Devotional Writings as a Pastoral Theology of Suffering  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-12T14:51:59.175247+00:00  ## Candidate Metadata 
 - han_and_the_pentecostal_experience_a_study_of_the_growth_of_the_yoido_full_gospe_f32ff697c151.md: # Han and the Pentecostal experience : a study of the growth of the Yoido Full Gospel church in Korea  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-29T17:33:11.103780+00:00  ## Candidate Metadata  - Provider
@@ -3655,6 +3677,7 @@ Anthropology and Culture
 - international_journal_of_theology_philosophy_and_science_52b74eefa268.md: # International Journal of Theology, Philosophy and Science  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-07T18:35:48.365190+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal - Year: 
 - international_journal_of_theology_philosophy_and_science_52b74eefa268.md: - URL: https://doi.org/10.26520/ijtps - DOI: 10.26520/ijtps - Tags: general_research_methods - Layer routes: research_documents, deep_sources - Primary layer: research_documents - Media kind: none - Requires multimodal review: False - Automated evidence: moderate_scholarly_candid
 - interpretation_and_enactment_the_yerushalmi_story_of_elisha_ben_abuyah_and_the_b_74e3512fc888.md: # Interpretation and Enactment: The Yerushalmi Story of Elisha ben Abuyah and the Book of Ruth  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-26T14:39:37.407910+00:00  ## Candidate Metadata  - Provider: OpenA
+- interpreting_interfaith_marriage_in_indonesia_a_comparative_analysis_of_nurcholi_48054e424c93.md: # Interpreting Interfaith Marriage in Indonesia: A Comparative Analysis of Nurcholish Madjid and Muhammad Amin Suma  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  ## Candidate Metada
 - intersectional_feminist_research_methodologies_applications_in_the_social_scienc_330c0064a0cc.md: # Intersectional Feminist Research Methodologies: Applications in the Social Sciences and Humanities  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-15T19:41:57.827452+00:00  ## Candidate Metadata  - Provider:
 - introduction_1a5716b94e03.md: # Introduction  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-20T15:34:37.715696+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 2007 - URL: https://doi.org/10.1093/acpr
 - introduction_on_theological_hermeneutics_and_theological_method_c5b75fd47a3c.md: # Introduction: On Theological Hermeneutics and Theological Method  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-17T19:07:22.346166+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chap
@@ -3765,6 +3788,7 @@ Anthropology and Culture
 - pacific_missionary_george_brown_1835_1917_wesleyan_methodist_church_3c1846511fb6.md: # Pacific Missionary George Brown 1835–1917: Wesleyan Methodist Church  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-17T14:31:43.454209+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: book 
 - pacifying_lebanon_violence_power_and_expertise_in_the_middle_east_edeae85fc802.md: # Pacifying Lebanon : violence, power and expertise in the Middle East  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-08T16:04:21.957751+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: disse
 - pastoral_care_and_environmental_justice_in_okavango_water_governance_97a2aeb7e989.md: # Pastoral care and environmental justice in Okavango water governance  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-13T20:49:58.009161+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: artic
+- pastoral_care_and_hospice_support_for_the_elderly_in_ghana_a_contextual_theologi_47209c77b9ad.md: # Pastoral Care and Hospice Support for the Elderly in Ghana: A Contextual Theological Reflection  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  ## Candidate Metadata  - Provider: Op
 - pastoral_care_in_practical_theology_93caff7c11ed.md: # Pastoral Care in Practical Theology  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-26T22:55:57.376160+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 2018 - URL: ht
 - pastoral_supervision_an_annotated_bibliography_4cd7e4a2e61f.md: # Pastoral Supervision: An Annotated Bibliography  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-29T21:42:58.063627+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 20
 - pastoral_theology_and_catastrophic_disaster_7f62f06655c8.md: # Pastoral Theology and Catastrophic Disaster  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-24T14:38:06.793781+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 2006 -
@@ -3844,6 +3868,7 @@ Anthropology and Culture
 - research_studies_in_the_fields_of_social_sciences_and_humanities_faculty_contrib_5a089dea4002.md: # Research Studies in the Fields of Social Sciences and Humanities (Faculty Contributions)  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-10T20:51:13.334639+00:00  ## Candidate Metadata  - Provider: OpenAlex 
 - restoring_the_ethics_of_the_common_good_in_the_south_african_pluralistic_society_c61c8022123f.md: # Restoring the ethics of the common good in the South African pluralistic society  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-27T23:26:27.874204+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source
 - rethinking_north_south_discourses_reparations_and_historical_injustice_b605857e44aa.md: # Rethinking North–South Discourses: Reparations and Historical Injustice  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-27T22:38:13.400456+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: bo
+- review_1275e28eec48.md: # Review  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article - Year: 2017 - URL: https://doi.org/10.5325/edgallpoerev.18
 - review_miranda_fricker_epistemic_injustice_power_and_the_ethics_of_knowing_3452137bc812.md: # Review: Miranda Fricker: Epistemic Injustice: Power and the Ethics of Knowing  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-19T03:21:01.083306+00:00  ## Candidate Metadata  - Provider: Crossref - Source ty
 - review_of_co_kun_a_ed_galatian_victories_and_other_studies_into_the_agency_and_i_51e02956ebd1.md: (ed.): Galatian Victories and Other Studies into the Agency and Identity of the Galatians in the Hellenistic and Early Roman Period  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-11T18:41:23.384971+00:00  ## 
 - revisiting_hadith_through_philology_ignaz_goldziher_s_skeptical_arguments_and_th_6d97f88ff68a.md: # Revisiting Hadith Through Philology: Ignaz Goldziher's Skeptical Arguments and the Reactualization of Hadith Criticism Methodology  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-08-04T16:13:33.425324+00:00  ##
@@ -4052,6 +4077,7 @@ Anthropology and Culture
 - virtuous_citizens_and_sentimental_society_ethics_and_politics_in_neoliberal_sout_d6303689e567.md: # Virtuous citizens and sentimental society: ethics and politics in neoliberal South Korea  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-11T17:31:04.215970+00:00  ## Candidate Metadata  - Provider: OpenAlex 
 - voices_of_devotion_a_comparative_analysis_of_and_m_r_b_ea232d8f140a.md: # Voices of Devotion: A Comparative Analysis of Āṇṭāḷ and Mīrābāī  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-13T20:49:58.009161+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: dissertati
 - voodoo_7c950074fcc6.md: # Voodoo  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-02T18:54:02.305709+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135/9781412
+- war_and_literature_416b22cb2974.md: # War and Literature  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: book - Year: 2020 - URL: https://doi.org/10.3390/books9
 - watches_f4ff7f3cd2d0.md: # Watches  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-25T18:17:14.383722+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: reference-entry - Year: 2009 - URL: https://doi.org/10.4135/978141
 - what_can_critical_humanities_contribute_to_psychedelic_research_a_naturalist_app_888f241ef629.md: A Naturalist Approach to Interdisciplinary Integration  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-17T22:09:42.484667+00:00  ## Candidate Metadata  - Provider: OpenAlex - Source type: article - Year: 2025 
 - what_has_pastoral_care_in_common_with_teaching_mathematics_my_pilgrimage_in_prac_1dd2e8af6c32.md: My pilgrimage in practical theology  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-28T21:37:27.523364+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: journal-article - Year: 2019 - URL: http
@@ -4111,7 +4137,7 @@ Anthropology and Culture
 - daily_cloud_reference_review_log.md: # Daily Cloud Reference Review Log  Type: cloud-reference review Source status: human review log  This log starts reviewing routed daily cloud candidates.
 - daily_cloud_reference_review_log.md: ### There is Hope for a Tree: Lament and Hope in Conversation with Polydoxy  - Queue route: visual_art, cultural_inputs, history_inputs, all_texts - Current label: reviewed_limited_evidence - Reason: Abstract suggests contemporary theology, lament, hope, multiplicity,   apophatic
 - daily_evaluation_queue.md: Media rule: videos, podcasts, and images can be found and queued, but they cannot strengthen a claim until a caption/transcript or direct human/MLLM observation note records what is actually present in the media.
-- daily_evaluation_queue.md: ## Newest Candidate Material  ### The Importance of the Doctrine of the Trinity in Reformed Theology  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians
+- daily_evaluation_queue.md: A plea for the holiness of theology  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: trinity - Layer routes: theologians, research_documents - Primary layer: theologians - Provider: Ope
 - divine_pattern_concept.md: # Divine Pattern Concept  Over the past few weeks, I have been exploring an idea at the intersection of AI, theology, genetics, anthropology, and pattern recognition.
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - evidence_discernment_distinction.md: It asks what the pattern may mean before God and how a person or community should respond.
@@ -4199,6 +4225,7 @@ AI and Pattern Recognition
 - from_co_creation_to_technical_bias_detection_methods_an_interdisciplinary_showca_dba6712d2bac.md: Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-09-04T17:21:21.522242+00:00  ## Candidate Metadata  - Provider: Europe PMC - Source type: scholarly metadata - Year: 2026 - URL: https://doi.org/10.3389/frai.2026.17
 - god_meets_us_in_our_suffering_hope_and_encouragement_for_those_journeying_throug_2e5667a72c64.md: # God Meets us in Our Suffering: Hope and Encouragement for Those Journeying Through Cancer  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-21T15:55:26.225875+00:00  ## Candidate Metadata  - Provider: Crossref
 - god_s_suffering_in_the_hindu_christian_gaze_07e12cf7bd24.md: # God’s Suffering in the Hindu-Christian Gaze  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-19T16:37:10.191248+00:00  ## Candidate Metadata  - Provider: Crossref - Source type: book-chapter - Year: 2021 - UR
+- good_enough_mentoring_a_model_of_black_pastoral_counseling_for_the_black_male_pa_87f623ad796e.md: # Good-enough mentoring: a model of black pastoral counseling for the black male pastoral counselor working with African American men  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  #
 - great_pressure_means_great_power_lettie_burd_cowman_s_devotional_writings_as_a_p_709ccf797e82.md: # Great Pressure Means Great Power ―Lettie Burd Cowman’s Devotional Writings as a Pastoral Theology of Suffering  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-07-12T14:51:59.175247+00:00  ## Candidate Metadata 
 - heidegger_ai_textual_research_investigations_die_berwindung_der_metaphysik_overc_a069a21d453a.md: # Heidegger AI Textual Research Investigations: Die Überwindung der Metaphysik Overcoming of Metaphysics (1938/39) (GA 67)  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-10-16T17:53:31.654050+00:00  ## Candidate
 - heidegger_ai_textual_research_investigations_nietzsche_and_metahistories_german_b847c428b2fe.md: # Heidegger AI Textual Research Investigations: Nietzsche and Metahistories German Idealism  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-11-03T20:31:38.165788+00:00  ## Candidate Metadata  - Provider: OpenAlex
@@ -4210,6 +4237,7 @@ AI and Pattern Recognition
 - integrating_the_sciences_and_the_humanities_in_the_study_of_religion_340e0a8c4adc.md: Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.
 - interdisciplinary_research_attracts_greater_attention_from_policy_documents_evid_b232432a398a.md: In this study, we utilize publications data on the COVID-19 topic to explore such a relationship.
 - interdisciplinary_research_attracts_greater_attention_from_policy_documents_evid_b232432a398a.md: Through the analysis and interpretation of empirical datasets, this research finds that there is a positive correlation between the interdisciplinarity of scientific publicatio  ## Required Review Before Claim Strengthening  - Check the original source beyond title, abstract, sni
+- interpreting_interfaith_marriage_in_indonesia_a_comparative_analysis_of_nurcholi_48054e424c93.md: # Interpreting Interfaith Marriage in Indonesia: A Comparative Analysis of Nurcholish Madjid and Muhammad Amin Suma  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-12-01T04:30:01.390695+00:00  ## Candidate Metada
 - justly_shall_you_pursue_justice_theological_approaches_to_evaluative_injustice_a8b4a956c9b4.md: # “Justly Shall You Pursue Justice”: Theological Approaches to Evaluative Injustice  Source status: auto-imported cloud candidate; not human-reviewed evidence Reviewed note count: 1 Imported at: 2026-06-29T17:00:41.134653+00:00  ## Candidate Metadata  - Provider: Crossref - Sourc
 - karl_heim_and_john_polkinghorne_7f4f0ef6bdce.md: Heim's model is that of a transcendent God Who is revealed not only in the world, but also in the person of Jesus Christ.
 - karl_heim_and_john_polkinghorne_7f4f0ef6bdce.md: Yet Polkinghorne's model  ## Required Review Before Claim Strengthening  - Check the original source beyond title, abstract, snippet, or search metadata.
@@ -4309,7 +4337,7 @@ AI and Pattern Recognition
 - daily_cloud_reference_review_log.md: ### Quantum continuous measurements  - Queue route: deep_sources, pattern_tests - Current label: reviewed_limited_evidence - Reason: arXiv preprint appears technical and relevant to measurement and   stochastic quantum descriptions.
 - daily_cloud_reference_review_log.md: ### Mere Christian Forgiveness  - Queue route: psychology_inputs, human_stories, pattern_tests - Current label: reviewed_limited_evidence - Reason: Metadata suggests forgiveness is treated through stress-and-coping   theory, which is useful for psychology/theology boundaries.
 - daily_evaluation_queue.md: Review rule: unreviewed daily candidates can shape research questions, but they should not increase confidence in a divine pattern until the original source, author expertise, source type, publication context, and counterarguments are checked.
-- daily_evaluation_queue.md: ### The all-embracing frame: Distance in the trinitarian theology of Hans Urs von Balthasar  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: unresolved_suffering - Layer routes: pattern
+- daily_evaluation_queue.md: ### The problem of evil in early modern English literature  - Review status: auto_approved_for_review_queue - Evaluation use: can support cautious working claims when corroborated - Tags: unresolved_suffering - Layer routes: pattern_tests, deep_sources, psychology_inputs, human_s
 - divine_pattern_concept.md: # Divine Pattern Concept  Over the past few weeks, I have been exploring an idea at the intersection of AI, theology, genetics, anthropology, and pattern recognition.
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - evidence_discernment_distinction.md: Evidence can show that a pattern appears, that it appears across lanes, that it has been interpreted by named sources, or that it survives a pressure test.
@@ -4508,8 +4536,8 @@ Philosophy and Meaning
 - cross_layer_source_specific_casebook.md: ## Case 3: Wisdom Across Traditions  - All-texts lane: wisdom literature, proverbs, philosophy, and moral teaching.
 - daily_cloud_reference_review_log.md: ## Review Batch: 2026-05-22 Routed Queue  ### MUSICA MUNDANA, ARISTOTELIAN NATURAL PHILOSOPHY AND PTOLEMAIC ASTRONOMY  - Queue route: music_notes, deep_sources - Current label: reviewed_limited_evidence - Reason: Scholarly metadata points to music, natural philosophy, and astrono
 - daily_cloud_reference_review_log.md: ### Simultaneous consonance in music perception and composition  - Queue route: music_notes, deep_sources - Current label: reviewed_limited_evidence - Reason: Psychology/perception scholarship may help test claims about   consonance, perception, and music cognition.
-- daily_evaluation_queue.md: ### Etudes on the Philosophy of Music  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: music_math - Layer routes: music_notes, deep_sources - Primary layer: music_notes - Provider: Open
-- daily_evaluation_queue.md: ### An examination of the Tree of Life and Tree of Knowledge In Irish Christian art and iconography  - Review status: machine_assessed_strong_scholarly_candidate - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: art_beauty - Layer rout
+- daily_evaluation_queue.md: ### Are There Traces of Greek Philosophy in the Septuagint?
+- daily_evaluation_queue.md: ### Mental Disorder, Meaning-making, and Religious Cognition  - Review status: auto_approved_for_review_queue - Evaluation use: may increase confidence after claim-scope and counterargument checks - Tags: pattern_perception_divine_response - Layer routes: psychology_inputs, patte
 - divine_pattern_concept.md: If creation reflects order, structure, and intelligibility, could advanced AI someday help us identify deeper patterns connecting human spirituality, biology, worship, and meaning?
 - divine_pattern_concept.md: It is about using AI as an analytical tool to explore connections between science, faith, and human experience.
 - evidence_discernment_distinction.md: Theological interpretation connects evidence and discernment through Christian doctrine, scripture, tradition, reason, and lived practice.
