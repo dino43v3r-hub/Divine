@@ -9,22 +9,22 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Cultural documents analyzed: 902
-Total cultural words analyzed: 138,362
+Cultural documents analyzed: 908
+Total cultural words analyzed: 139,222
 
 Cultural Domains
 ----------------
-- Science And Discovery: 1,893
-- Politics And Justice: 1,188
-- History And Memory: 738
+- Science And Discovery: 1,905
+- Politics And Justice: 1,195
+- History And Memory: 744
 - Technology And AI: 534
-- Psychology And Human Behavior: 371
-- Family And Community: 187
+- Psychology And Human Behavior: 377
+- Family And Community: 189
 - Health And Suffering: 181
 - Art And Beauty: 176
 - Global Text Traditions: 153
 - Economics And Work: 108
-- World Languages: 99
+- World Languages: 101
 - Education And Formation: 78
 - Visual Art And Iconography: 74
 - Ecology And Creation Care: 45
@@ -33,30 +33,30 @@ Cultural Domains
 Trinitarian Lens
 ----------------
 Signal: thin but complete Trinitarian signal
-- Father: 4,553
+- Father: 4,583
 - Son: 57
 - Holy Spirit: 5
 
 Meaning Guardrails
 ------------------
-- Desire And Longing: 980
-- Moral Confrontation: 632
+- Desire And Longing: 986
+- Moral Confrontation: 635
 - Creation And Order: 169
-- Communal Practice: 135
+- Communal Practice: 136
 - Transformation And Hope: 132
 - Alienation And Lament: 18
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: cultural inputs 1,996 | religious/science corpus 2,705
-- Mathematical Structure: cultural inputs 2,440 | religious/science corpus 663
-- Mathematical Theophany: cultural inputs 54 | religious/science corpus 1,350
-- Quantum Probability: cultural inputs 4 | religious/science corpus 186
-- Life And Consciousness: cultural inputs 2,766 | religious/science corpus 7,387
-- Meaning And Logos: cultural inputs 3,265 | religious/science corpus 6,247
-- Moral Response: cultural inputs 3,866 | religious/science corpus 2,551
-- Worship And Community: cultural inputs 2,080 | religious/science corpus 1,683
-- Transformation: cultural inputs 1,751 | religious/science corpus 2,241
+- Physical Order: cultural inputs 2,008 | religious/science corpus 2,698
+- Mathematical Structure: cultural inputs 2,452 | religious/science corpus 655
+- Mathematical Theophany: cultural inputs 54 | religious/science corpus 1,333
+- Quantum Probability: cultural inputs 4 | religious/science corpus 177
+- Life And Consciousness: cultural inputs 2,784 | religious/science corpus 7,383
+- Meaning And Logos: cultural inputs 3,285 | religious/science corpus 6,210
+- Moral Response: cultural inputs 3,888 | religious/science corpus 2,528
+- Worship And Community: cultural inputs 2,092 | religious/science corpus 1,674
+- Transformation: cultural inputs 1,765 | religious/science corpus 2,241
 
 Per-Domain Findings
 -------------------
@@ -4413,6 +4413,31 @@ Practical domain applications:
 - Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+
+jewish_identity_sacred_space_and_justice_interdisciplinary_approaches_on_the_isr_e59ce7f612b5.md
+------------------------------------------------------------------------------------------------
+Words: 147
+Strongest cultural domain: Politics And Justice (3)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Moral Confrontation (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Moral Response: 8
+- Life And Consciousness: 4
+- Meaning And Logos: 3
+- Worship And Community: 3
+- Transformation: 3
+- Physical Order: 2
+- Mathematical Structure: 2
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+- Move from insight to repair: connect truth, justice, repentance, forgiveness, and concrete action for neighbors.
+Practical domain applications:
+- Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Use psychology to examine perception, attachment, habit, trauma, desire, and change without reducing faith to mental process.
 
 legal_ethical_and_moral_dilemma_of_human_cloning_the_conflict_between_technologi_12f167063834.md
 ------------------------------------------------------------------------------------------------
@@ -9452,6 +9477,31 @@ Practical domain applications:
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 
+running_repairs_corruption_community_and_duty_in_family_matters_9447d8bb8f75.md
+-------------------------------------------------------------------------------
+Words: 143
+Strongest cultural domain: Science And Discovery (2)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Transformation: 4
+- Life And Consciousness: 3
+- Meaning And Logos: 3
+- Worship And Community: 3
+- Physical Order: 2
+- Mathematical Structure: 2
+- Moral Response: 2
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+- Turn belief into embodied habit: worship, service, shared meals, reconciliation, and repeated practices that form character.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Look for practices that rebuild belonging: listening, forgiveness, shared responsibility, care, and truthful love.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+
 sanctuary_and_sovereignty_the_constitutional_and_christian_mandate_for_order_in_3c730e99dd54.md
 -----------------------------------------------------------------------------------------------
 Words: 142
@@ -10487,6 +10537,31 @@ Practical domain applications:
 - Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Respond to suffering with truthful lament, practical care, patience, and hope without minimizing pain.
+
+ezekiel_and_the_politics_of_yahweh_a_study_in_the_kingship_of_god_eab8d3f6c675.md
+---------------------------------------------------------------------------------
+Words: 138
+Strongest cultural domain: Politics And Justice (3)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Moral Response: 5
+- Meaning And Logos: 3
+- Worship And Community: 3
+- Physical Order: 2
+- Mathematical Structure: 2
+- Life And Consciousness: 2
+- Transformation: 1
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+- Move from insight to repair: connect truth, justice, repentance, forgiveness, and concrete action for neighbors.
+Practical domain applications:
+- Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 
 factors_affecting_clinician_readiness_to_adopt_smart_home_technology_for_remote_e6c150ba38fc.md
 -----------------------------------------------------------------------------------------------
@@ -14164,6 +14239,30 @@ Practical domain applications:
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 
+inevitable_interactions_fostering_peace_in_the_context_of_culture_and_religion_1bee8eb3824a.md
+----------------------------------------------------------------------------------------------
+Words: 143
+Strongest cultural domain: Science And Discovery (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Meaning And Logos: 4
+- Life And Consciousness: 3
+- Physical Order: 2
+- Mathematical Structure: 2
+- Moral Response: 2
+- Transformation: 2
+- Worship And Community: 1
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+- Use translation carefully: compare semantic range, metaphor, grammar, and cultural context before turning a word match into a conclusion.
+
 inevitable_interactions_fostering_peace_in_the_context_of_culture_and_religion_48706e06fd49.md
 ----------------------------------------------------------------------------------------------
 Words: 143
@@ -14557,6 +14656,30 @@ Practical theology applications:
 Practical domain applications:
 - Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+
+power_and_religion_in_baroque_rome_barberini_cultural_policies_ed8f925f4c1d.md
+------------------------------------------------------------------------------
+Words: 145
+Strongest cultural domain: Science And Discovery (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Life And Consciousness: 3
+- Meaning And Logos: 3
+- Moral Response: 3
+- Physical Order: 2
+- Mathematical Structure: 2
+- Transformation: 2
+- Worship And Community: 1
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 
 professional_boundaries_and_ethical_obligations_in_saudi_arabia_an_integrated_sh_6946faf2aa2a.md
@@ -15042,6 +15165,30 @@ Practical domain applications:
 - Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+
+the_complexity_of_beliefs_an_interdisciplinary_exploration_of_religion_and_cultu_10d83f380935.md
+------------------------------------------------------------------------------------------------
+Words: 144
+Strongest cultural domain: Science And Discovery (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Meaning And Logos: 4
+- Life And Consciousness: 3
+- Physical Order: 2
+- Mathematical Structure: 2
+- Moral Response: 2
+- Transformation: 2
+- Worship And Community: 1
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+- Use translation carefully: compare semantic range, metaphor, grammar, and cultural context before turning a word match into a conclusion.
 
 the_concept_of_equality_in_spinoza_s_theological_political_treatise_c66482fc03e8.md
 -----------------------------------------------------------------------------------
