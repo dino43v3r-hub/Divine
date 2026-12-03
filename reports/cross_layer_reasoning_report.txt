@@ -11,8 +11,8 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 Current Synthesis Status
 ------------------------
 Status: broad cross-layer synthesis
-Total documents across all lanes: 6,590
-Dedicated synthesis documents: 3,120
+Total documents across all lanes: 6,630
+Dedicated synthesis documents: 3,140
 Active divine-pattern layers: 9 of 9
 Active meaning contexts: 6 of 6
 Active synthesis lenses: 10 of 10
@@ -21,31 +21,31 @@ Coverage note: these are coverage-map signals. A language family or tradition is
 
 Interpretive Lenses
 -------------------
-- Psychological Process: 3,302
-- Counter-Reading: 3,149
-- Historical Context: 2,482
-- Language Semantics: 1,977
-- Embodied Practice: 906
+- Psychological Process: 3,320
+- Counter-Reading: 3,169
+- Historical Context: 2,499
+- Language Semantics: 1,985
+- Embodied Practice: 907
 - Original-Language Witness: 837
-- Theological Resonance: 782
+- Theological Resonance: 786
 - Ethical Consequence: 762
-- Visual Symbol: 755
+- Visual Symbol: 757
 - Surface Vocabulary: 466
 
 Dedicated Synthesis Domains
 ---------------------------
-- Science And Discovery: 6,909
-- Global Text Traditions: 3,879
-- Psychology And Human Behavior: 3,406
-- Art And Beauty: 2,968
-- History And Memory: 2,734
-- World Languages: 2,233
+- Science And Discovery: 6,951
+- Global Text Traditions: 3,898
+- Psychology And Human Behavior: 3,426
+- Art And Beauty: 2,990
+- History And Memory: 2,751
+- World Languages: 2,243
 - Politics And Justice: 1,104
 - Biblical Greek And Hebrew: 870
-- Visual Art And Iconography: 760
-- Health And Suffering: 634
-- Education And Formation: 475
-- Family And Community: 440
+- Visual Art And Iconography: 762
+- Health And Suffering: 635
+- Education And Formation: 477
+- Family And Community: 441
 - Ecology And Creation Care: 237
 - Technology And AI: 164
 - Economics And Work: 159
@@ -71,57 +71,57 @@ Language Family Coverage
 
 Text Tradition Coverage
 -----------------------
-- Sacred Scripture: mapped (346)
+- Sacred Scripture: mapped (347)
 - Wisdom And Proverbs: mapped (198)
 - Epic And Myth: mapped (69)
-- Philosophy And Ethics: mapped (178)
+- Philosophy And Ethics: mapped (179)
 - Law And Covenant: mapped (452)
-- Poetry And Lament: mapped (190)
+- Poetry And Lament: mapped (192)
 - Ritual And Liturgy: mapped (288)
-- History And Chronicle: mapped (1,508)
-- Oral Tradition And Folklore: mapped (717)
-- Commentary And Interpretation: mapped (102)
-- Modern Literature: mapped (129)
-- Human Story And Testimony: mapped (676)
+- History And Chronicle: mapped (1,520)
+- Oral Tradition And Folklore: mapped (721)
+- Commentary And Interpretation: mapped (103)
+- Modern Literature: mapped (131)
+- Human Story And Testimony: mapped (680)
 
 Layer Convergence Across All Sources
 ------------------------------------
-- Physical Order: 12,818 (high internal signal)
-- Mathematical Structure: 10,795 (high internal signal)
-- Mathematical Theophany: 4,480 (high internal signal)
-- Quantum Probability: 238 (early signal)
-- Life And Consciousness: 25,284 (high internal signal)
-- Meaning And Logos: 31,728 (high internal signal)
-- Moral Response: 19,770 (high internal signal)
-- Worship And Community: 17,443 (high internal signal)
-- Transformation: 18,001 (high internal signal)
+- Physical Order: 12,875 (high internal signal)
+- Mathematical Structure: 10,854 (high internal signal)
+- Mathematical Theophany: 4,519 (high internal signal)
+- Quantum Probability: 249 (early signal)
+- Life And Consciousness: 25,408 (high internal signal)
+- Meaning And Logos: 31,869 (high internal signal)
+- Moral Response: 19,845 (high internal signal)
+- Worship And Community: 17,502 (high internal signal)
+- Transformation: 18,062 (high internal signal)
 
 Meaning Movement Across All Sources
 -----------------------------------
-- Creation And Order: 12,133
-- Alienation And Lament: 2,727
-- Desire And Longing: 10,820
-- Moral Confrontation: 4,669
-- Communal Practice: 3,711
-- Transformation And Hope: 5,553
+- Creation And Order: 12,204
+- Alienation And Lament: 2,726
+- Desire And Longing: 10,862
+- Moral Confrontation: 4,678
+- Communal Practice: 3,717
+- Transformation And Hope: 5,548
 
 Synthesis Depth Results
 -----------------------
-- early synthesis signal: 1,562
-- contextual interpretation: 692
-- lens detected but still word-heavy: 625
+- early synthesis signal: 1,573
+- contextual interpretation: 697
+- lens detected but still word-heavy: 629
 - multi-lens understanding: 169
 - cross-layer synthesis: 72
 
 Comparative Validity Check
 --------------------------
 Comparative recurrence can support a broad human pattern of order, meaning, moral response, community, and transformation; it does not by itself validate the specifically Christian Trinitarian interpretation.
-- useful counter-reading, not validation: 692
+- useful counter-reading, not validation: 696
 - shared-human pattern signal: 84
 - explicit Trinitarian overlap; check source context: 40
 - strong shared-human pattern; Trinitarian claim still needs Christian sources: 37
 - Comparative Trinitarian signal: moderate Trinitarian signal
-- Father: 4,576
+- Father: 4,596
 - Son: 142
 - Holy Spirit: 64
 
@@ -139,10 +139,10 @@ Per-Lane Synthesis
 
 Visual Art
 ----------
-Files: 514
-Strongest lens: Counter-Reading (515)
-Strongest layer: Meaning And Logos (4,142)
-Strongest meaning context: Desire And Longing (582)
+Files: 519
+Strongest lens: Counter-Reading (520)
+Strongest layer: Meaning And Logos (4,184)
+Strongest meaning context: Desire And Longing (587)
 
 1_5k_views_36_reactions_museo_de_arte_de_ponce_houses_an_exceptional_collection_7564b22f7827.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -271,6 +271,15 @@ Words: 143
 Meaning confidence: word-level signal only
 Synthesis depth: early synthesis signal
 Global coverage: no global-language coverage yet
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
+a_philosophy_to_live_by_goethe_s_art_of_living_in_the_spirit_of_the_ancients_ddc978ceecf7.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 142
+Meaning confidence: thin meaning signal
+Synthesis depth: early synthesis signal
+Global coverage: starter global coverage map
 Synthesis questions:
 - What context beyond repeated words would make this interpretation stronger or weaker?
 
@@ -722,6 +731,15 @@ Synthesis questions:
 beauty_illustrated_chiefly_by_an_analysis_and_classification_of_beauty_in_woman_5a40f36ddf26.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 137
+Meaning confidence: word-level signal only
+Synthesis depth: lens detected but still word-heavy
+Global coverage: no global-language coverage yet
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
+beauty_in_proofs_k_ant_on_aesthetics_in_mathematics_348e625307af.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 140
 Meaning confidence: word-level signal only
 Synthesis depth: lens detected but still word-heavy
 Global coverage: no global-language coverage yet
@@ -2522,6 +2540,15 @@ Global coverage: no global-language coverage yet
 Synthesis questions:
 - What context beyond repeated words would make this interpretation stronger or weaker?
 
+nature_is_the_symbol_of_spirit_the_spiritual_cartographies_of_robert_frost_s_poe_8e9ea9c8543f.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 142
+Meaning confidence: thin meaning signal
+Synthesis depth: contextual interpretation
+Global coverage: starter global coverage map
+Synthesis questions:
+- What responsibility, justice, mercy, or repair does this pattern call for?
+
 new_light_on_the_relationship_between_the_montecitorio_obelisk_and_ara_pacis_of_a30ee145e9a8.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 144
@@ -2761,6 +2788,15 @@ Synthesis questions:
 - What does the visual form communicate before any explanation is added?
 - How does the pattern change when placed in its historical conflict, memory, and consequence?
 - What responsibility, justice, mercy, or repair does this pattern call for?
+
+pi_as_cosmic_fingerprint_a_multidisciplinary_review_of_a_mathematical_constant_i_2b24968c2c1e.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 148
+Meaning confidence: word-level signal only
+Synthesis depth: lens detected but still word-heavy
+Global coverage: starter global coverage map
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
 
 picturing_urban_subterranea_embodied_aesthetics_of_london_s_sewers_045cbaa30964.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -4575,6 +4611,15 @@ Global coverage: starter global coverage map
 Synthesis questions:
 - What context beyond repeated words would make this interpretation stronger or weaker?
 
+verbal_art_in_the_ecological_discourse_of_two_amazigh_berber_documentaries_77bf74a7387c.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 146
+Meaning confidence: thin meaning signal
+Synthesis depth: lens detected but still word-heavy
+Global coverage: no global-language coverage yet
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
 vestitus_auctoritate_visual_representations_of_power_in_late_roman_sicily_4953dc1ad579.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 141
@@ -4870,10 +4915,10 @@ Synthesis questions:
 
 History
 -------
-Files: 326
-Strongest lens: Historical Context (1,805)
-Strongest layer: Moral Response (3,214)
-Strongest meaning context: Desire And Longing (365)
+Files: 329
+Strongest lens: Historical Context (1,819)
+Strongest layer: Moral Response (3,235)
+Strongest meaning context: Desire And Longing (368)
 
 05_28_23_sermon_piece_of_my_heart_rev_t_j_fitzgerald_da9f626e9591.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -5328,6 +5373,16 @@ Synthesis questions:
 - What human processes are involved: perception, attachment, trauma, habit, desire, identity, or repair?
 - What responsibility, justice, mercy, or repair does this pattern call for?
 - Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
+
+collective_memories_and_diasporic_experiences_in_hala_alyan_s_poetry_3fcf7b2a6b6e.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 147
+Meaning confidence: word-level signal only
+Synthesis depth: early synthesis signal
+Global coverage: starter global coverage map
+Synthesis questions:
+- How does the pattern change when placed in its historical conflict, memory, and consequence?
+- What responsibility, justice, mercy, or repair does this pattern call for?
 
 collective_memory_and_competition_over_identity_in_a_conflict_zone_the_case_of_d_75b44b0ff474.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -7643,6 +7698,16 @@ Synthesis questions:
 - How does the pattern change when placed in its historical conflict, memory, and consequence?
 - What responsibility, justice, mercy, or repair does this pattern call for?
 
+the_phenomenon_of_collective_memory_in_management_and_historical_practice_fb466c494c9a.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 140
+Meaning confidence: word-level signal only
+Synthesis depth: early synthesis signal
+Global coverage: starter global coverage map
+Synthesis questions:
+- How does the pattern change when placed in its historical conflict, memory, and consequence?
+- What responsibility, justice, mercy, or repair does this pattern call for?
+
 the_philosophy_of_love_tears_philosophical_poems_by_sorin_cerin_c12b98222818.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 202
@@ -8135,6 +8200,18 @@ Synthesis questions:
 - How does the pattern change when placed in its historical conflict, memory, and consequence?
 - What responsibility, justice, mercy, or repair does this pattern call for?
 
+wounds_that_worship_cannot_hide_addressing_trauma_in_christian_communities_1766dd6f7a60.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 150
+Meaning confidence: thin meaning signal
+Synthesis depth: contextual interpretation
+Global coverage: starter global coverage map
+Synthesis questions:
+- How does the pattern change when placed in its historical conflict, memory, and consequence?
+- What human processes are involved: perception, attachment, trauma, habit, desire, identity, or repair?
+- What responsibility, justice, mercy, or repair does this pattern call for?
+- Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
+
 writing_the_new_world_the_politics_of_natural_history_in_the_early_spanish_empir_3c2210f392bb.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 141
@@ -8267,10 +8344,10 @@ Synthesis questions:
 
 World Languages
 ---------------
-Files: 541
-Strongest lens: Language Semantics (1,091)
-Strongest layer: Meaning And Logos (3,896)
-Strongest meaning context: Creation And Order (1,755)
+Files: 545
+Strongest lens: Language Semantics (1,096)
+Strongest layer: Meaning And Logos (3,918)
+Strongest meaning context: Creation And Order (1,768)
 
 210_christian_tradition_ii_92318068a844.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -9406,6 +9483,15 @@ Global coverage: no global-language coverage yet
 Synthesis questions:
 - What context beyond repeated words would make this interpretation stronger or weaker?
 
+dalit_theology_and_indian_christian_history_in_dialogue_constructive_and_practic_87dfa75cbcc8.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 150
+Meaning confidence: thin meaning signal
+Synthesis depth: contextual interpretation
+Global coverage: starter global coverage map
+Synthesis questions:
+- What responsibility, justice, mercy, or repair does this pattern call for?
+
 dalit_tribal_and_indigenous_literature_in_translation_9a17f224318d.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 144
@@ -9851,6 +9937,15 @@ Global coverage: no global-language coverage yet
 Synthesis questions:
 - What responsibility, justice, mercy, or repair does this pattern call for?
 - Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
+
+georg_stiernhielm_linguistic_works_volume_1_phonology_morphology_semiotics_sound_ade5d8ef3269.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 150
+Meaning confidence: thin meaning signal
+Synthesis depth: early synthesis signal
+Global coverage: no global-language coverage yet
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
 
 grammar_of_death_in_the_psalms_with_reference_to_motion_as_conceptual_metaphor_3a85db6cfc03.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -10383,6 +10478,15 @@ Synthesis questions:
 jewish_and_christian_theology_0ef7ba629983.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 140
+Meaning confidence: thin meaning signal
+Synthesis depth: early synthesis signal
+Global coverage: no global-language coverage yet
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
+john_wesley_irenaeus_and_christian_mission_rethinking_western_christian_theology_a972ebcf36cd.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 148
 Meaning confidence: thin meaning signal
 Synthesis depth: early synthesis signal
 Global coverage: no global-language coverage yet
@@ -12646,6 +12750,15 @@ training_chaplains_and_spiritual_caregivers_the_emergence_and_growth_of_chaplain
 Words: 147
 Meaning confidence: thin meaning signal
 Synthesis depth: early synthesis signal
+Global coverage: no global-language coverage yet
+Synthesis questions:
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
+transcendent_god_rational_world_a_maturidi_theology_66aa00fe608b.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 143
+Meaning confidence: thin meaning signal
+Synthesis depth: contextual interpretation
 Global coverage: no global-language coverage yet
 Synthesis questions:
 - What context beyond repeated words would make this interpretation stronger or weaker?
@@ -18867,10 +18980,10 @@ Comparative validity: shared-human pattern signal
 
 Psychology And Other Texts
 --------------------------
-Files: 582
-Strongest lens: Psychological Process (2,135)
-Strongest layer: Life And Consciousness (4,249)
-Strongest meaning context: Creation And Order (667)
+Files: 586
+Strongest lens: Psychological Process (2,147)
+Strongest layer: Life And Consciousness (4,275)
+Strongest meaning context: Creation And Order (672)
 
 18_adaptation_and_identity_building_among_the_ethnic_chinese_communities_in_viet_ea9f27cc423b.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -22038,6 +22151,17 @@ Synthesis questions:
 - What responsibility, justice, mercy, or repair does this pattern call for?
 - Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
 
+moral_education_in_the_family_and_the_phenomenon_of_infidelity_b8589455d0e1.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 140
+Meaning confidence: word-level signal only
+Synthesis depth: early synthesis signal
+Global coverage: no global-language coverage yet
+Synthesis questions:
+- What human processes are involved: perception, attachment, trauma, habit, desire, identity, or repair?
+- What responsibility, justice, mercy, or repair does this pattern call for?
+- Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
+
 moral_psychology_a_contemporary_introduction_bb7d8b171733.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 169
@@ -22099,6 +22223,17 @@ Words: 140
 Meaning confidence: plausible meaning pattern
 Synthesis depth: multi-lens understanding
 Global coverage: no global-language coverage yet
+Synthesis questions:
+- What human processes are involved: perception, attachment, trauma, habit, desire, identity, or repair?
+- What responsibility, justice, mercy, or repair does this pattern call for?
+- Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
+
+naturalism_theism_and_the_neurological_basis_of_religious_experience_f9594b8e82ed.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 151
+Meaning confidence: thin meaning signal
+Synthesis depth: early synthesis signal
+Global coverage: starter global coverage map
 Synthesis questions:
 - What human processes are involved: perception, attachment, trauma, habit, desire, identity, or repair?
 - What responsibility, justice, mercy, or repair does this pattern call for?
@@ -23249,6 +23384,17 @@ Synthesis questions:
 - What responsibility, justice, mercy, or repair does this pattern call for?
 - Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
 
+representation_enaction_religion_different_models_of_cognition_and_their_implica_d531cd2c84f8.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 143
+Meaning confidence: word-level signal only
+Synthesis depth: early synthesis signal
+Global coverage: no global-language coverage yet
+Synthesis questions:
+- What human processes are involved: perception, attachment, trauma, habit, desire, identity, or repair?
+- What responsibility, justice, mercy, or repair does this pattern call for?
+- Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
+
 resilience_as_meaning_making_adolescents_experiences_of_cyberbullying_in_post_co_9a0496b07f77.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 214
@@ -24212,6 +24358,17 @@ Words: 141
 Meaning confidence: word-level signal only
 Synthesis depth: early synthesis signal
 Global coverage: no global-language coverage yet
+Synthesis questions:
+- What human processes are involved: perception, attachment, trauma, habit, desire, identity, or repair?
+- What responsibility, justice, mercy, or repair does this pattern call for?
+- Does psychology illuminate the pattern without reducing spiritual meaning to mechanism?
+
+the_god_faculty_dilemma_challenges_for_reformed_epistemology_in_the_light_of_cog_c78902004284.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 149
+Meaning confidence: thin meaning signal
+Synthesis depth: contextual interpretation
+Global coverage: starter global coverage map
 Synthesis questions:
 - What human processes are involved: perception, attachment, trauma, habit, desire, identity, or repair?
 - What responsibility, justice, mercy, or repair does this pattern call for?
@@ -25288,10 +25445,10 @@ Synthesis questions:
 
 Other Religious Texts
 ---------------------
-Files: 201
-Strongest lens: Counter-Reading (205)
-Strongest layer: Meaning And Logos (1,260)
-Strongest meaning context: Desire And Longing (228)
+Files: 202
+Strongest lens: Counter-Reading (206)
+Strongest layer: Meaning And Logos (1,264)
+Strongest meaning context: Desire And Longing (229)
 
 18_equatorial_excursions_the_quest_for_revitalizing_dreams_and_visions_b97ce43d57c7.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -26527,6 +26684,16 @@ Synthesis questions:
 Comparative validity: useful counter-reading, not validation
 - What responsibility, justice, mercy, or repair does this pattern call for?
 
+religion_and_social_marginalization_in_zimbabwe_f83bc1019226.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 143
+Meaning confidence: word-level signal only
+Synthesis depth: lens detected but still word-heavy
+Global coverage: starter global coverage map
+Synthesis questions:
+Comparative validity: useful counter-reading, not validation
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
 religion_and_war_a_synthesis_61c37d4d73f8.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 140
@@ -27330,10 +27497,10 @@ Comparative validity: shared-human pattern signal
 
 Modern Literature
 -----------------
-Files: 237
-Strongest lens: Language Semantics (258)
-Strongest layer: Meaning And Logos (1,464)
-Strongest meaning context: Desire And Longing (261)
+Files: 240
+Strongest lens: Language Semantics (261)
+Strongest layer: Meaning And Logos (1,480)
+Strongest meaning context: Desire And Longing (264)
 
 6_grace_conversion_and_freedom_a702ccc605cb.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -28875,6 +29042,16 @@ Synthesis questions:
 Comparative validity: useful counter-reading, not validation
 - What context beyond repeated words would make this interpretation stronger or weaker?
 
+stories_theology_lives_by_a_narrative_and_phronetic_theology_of_liberation_ee40a114cb7e.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 148
+Meaning confidence: word-level signal only
+Synthesis depth: early synthesis signal
+Global coverage: no global-language coverage yet
+Synthesis questions:
+Comparative validity: useful counter-reading, not validation
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
 suffering_and_salvation_in_ciudad_juarez_by_nancy_pineda_madrid_4cc1c78118d5.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 140
@@ -29055,6 +29232,16 @@ Synthesis questions:
 Comparative validity: useful counter-reading, not validation
 - What context beyond repeated words would make this interpretation stronger or weaker?
 
+the_dragon_run_a_travel_memoir_of_bhutan_with_critical_commentary_examining_repr_fef130252164.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 150
+Meaning confidence: word-level signal only
+Synthesis depth: early synthesis signal
+Global coverage: starter global coverage map
+Synthesis questions:
+Comparative validity: useful counter-reading, not validation
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
 the_edenic_bower_neo_paganism_0acc30cbcfe4.md
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 Words: 134
@@ -29151,6 +29338,16 @@ Words: 137
 Meaning confidence: word-level signal only
 Synthesis depth: early synthesis signal
 Global coverage: no global-language coverage yet
+Synthesis questions:
+Comparative validity: useful counter-reading, not validation
+- What context beyond repeated words would make this interpretation stronger or weaker?
+
+the_immigrant_a_biographical_memoir_33115bc10ab1.md
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Words: 143
+Meaning confidence: word-level signal only
+Synthesis depth: early synthesis signal
+Global coverage: starter global coverage map
 Synthesis questions:
 Comparative validity: useful counter-reading, not validation
 - What context beyond repeated words would make this interpretation stronger or weaker?
