@@ -8,8 +8,8 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Theologian documents analyzed: 767
-Total theologian words analyzed: 132,154
+Theologian documents analyzed: 771
+Total theologian words analyzed: 132,721
 
 Era Coverage
 ------------
@@ -21,10 +21,10 @@ Era Coverage
 
 Concept Coverage
 ----------------
-- Trinity: 626
-- Pneumatology: 455
-- Christology: 366
-- Theodicy And Suffering: 315
+- Trinity: 629
+- Pneumatology: 456
+- Christology: 367
+- Theodicy And Suffering: 316
 - Creation: 218
 - Church And Practice: 181
 - Grace And Transformation: 142
@@ -33,21 +33,21 @@ Concept Coverage
 Trinitarian Lens
 ----------------
 Signal: strong Trinitarian signal
-- Father: 4,315
-- Son: 469
-- Holy Spirit: 885
+- Father: 4,335
+- Son: 470
+- Holy Spirit: 887
 
 Layer Comparison
 ----------------
-- Physical Order: theologians 210 | broader corpus 2,701
-- Mathematical Structure: theologians 10 | broader corpus 658
-- Mathematical Theophany: theologians 463 | broader corpus 1,346
-- Quantum Probability: theologians 2 | broader corpus 179
-- Life And Consciousness: theologians 1,993 | broader corpus 7,422
-- Meaning And Logos: theologians 178 | broader corpus 6,232
-- Moral Response: theologians 147 | broader corpus 2,538
-- Worship And Community: theologians 325 | broader corpus 1,675
-- Transformation: theologians 817 | broader corpus 2,259
+- Physical Order: theologians 210 | broader corpus 2,709
+- Mathematical Structure: theologians 10 | broader corpus 657
+- Mathematical Theophany: theologians 463 | broader corpus 1,335
+- Quantum Probability: theologians 2 | broader corpus 189
+- Life And Consciousness: theologians 2,002 | broader corpus 7,452
+- Meaning And Logos: theologians 178 | broader corpus 6,214
+- Moral Response: theologians 147 | broader corpus 2,520
+- Worship And Community: theologians 326 | broader corpus 1,676
+- Transformation: theologians 818 | broader corpus 2,250
 
 Per-Source Findings
 -------------------
@@ -508,6 +508,17 @@ a_study_of_matthew_8_16_17_seeing_jesus_healing_as_the_fulfilment_of_isaiah_53_4
 Words: 139
 Strongest era signal: Patristic (0)
 Strongest concept signal: Trinity (1)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
+a_study_on_the_influence_of_social_trinity_on_the_practical_meanings_in_contempo_f5438af508fc.md
+------------------------------------------------------------------------------------------------
+Words: 139
+Strongest era signal: Patristic (0)
+Strongest concept signal: Trinity (2)
 Meaning confidence: word-level signal only
 Meaning arc:
 - Opening: Desire And Longing (1)
@@ -3099,6 +3110,17 @@ Meaning arc:
 - Middle: Desire And Longing (1)
 - Ending: Creation And Order (1)
 
+god_s_judgments_interpreting_history_and_the_christian_faith_by_stephen_j_keillo_cf6c4a2cf107.md
+------------------------------------------------------------------------------------------------
+Words: 143
+Strongest era signal: Patristic (0)
+Strongest concept signal: Christology (1)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Creation And Order (0)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+
 god_s_shining_forth_a_trinitarian_theology_of_divine_light_9f5031ec8ff1.md
 --------------------------------------------------------------------------
 Words: 136
@@ -4832,6 +4854,17 @@ Words: 140
 Strongest era signal: Patristic (0)
 Strongest concept signal: Trinity (2)
 Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
+postmodern_trinitarian_philosophy_a_multiperspectival_approach_a10308664373.md
+------------------------------------------------------------------------------
+Words: 135
+Strongest era signal: Patristic (0)
+Strongest concept signal: Trinity (1)
+Meaning confidence: word-level signal only
 Meaning arc:
 - Opening: Desire And Longing (1)
 - Middle: Creation And Order (0)
@@ -7045,6 +7078,17 @@ Strongest concept signal: Pneumatology (2)
 Meaning confidence: plausible meaning pattern
 Meaning arc:
 - Opening: Transformation And Hope (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
+the_serpentine_strategy_secret_societies_global_governance_and_biblical_prophecy_b1ac275d349f.md
+------------------------------------------------------------------------------------------------
+Words: 150
+Strongest era signal: Patristic (0)
+Strongest concept signal: Pneumatology (1)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Desire And Longing (1)
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (0)
 
