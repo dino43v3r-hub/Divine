@@ -8,8 +8,8 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Theologian documents analyzed: 771
-Total theologian words analyzed: 132,721
+Theologian documents analyzed: 778
+Total theologian words analyzed: 133,718
 
 Era Coverage
 ------------
@@ -21,33 +21,33 @@ Era Coverage
 
 Concept Coverage
 ----------------
-- Trinity: 629
-- Pneumatology: 456
-- Christology: 367
-- Theodicy And Suffering: 316
+- Trinity: 636
+- Pneumatology: 460
+- Christology: 368
+- Theodicy And Suffering: 317
 - Creation: 218
-- Church And Practice: 181
-- Grace And Transformation: 142
+- Church And Practice: 182
+- Grace And Transformation: 143
 - Justice And Public Life: 128
 
 Trinitarian Lens
 ----------------
 Signal: strong Trinitarian signal
-- Father: 4,335
-- Son: 470
-- Holy Spirit: 887
+- Father: 4,371
+- Son: 472
+- Holy Spirit: 895
 
 Layer Comparison
 ----------------
-- Physical Order: theologians 210 | broader corpus 2,709
-- Mathematical Structure: theologians 10 | broader corpus 657
-- Mathematical Theophany: theologians 463 | broader corpus 1,335
-- Quantum Probability: theologians 2 | broader corpus 189
-- Life And Consciousness: theologians 2,002 | broader corpus 7,452
-- Meaning And Logos: theologians 178 | broader corpus 6,214
-- Moral Response: theologians 147 | broader corpus 2,520
-- Worship And Community: theologians 326 | broader corpus 1,676
-- Transformation: theologians 818 | broader corpus 2,250
+- Physical Order: theologians 210 | broader corpus 2,714
+- Mathematical Structure: theologians 10 | broader corpus 660
+- Mathematical Theophany: theologians 463 | broader corpus 1,341
+- Quantum Probability: theologians 2 | broader corpus 192
+- Life And Consciousness: theologians 2,018 | broader corpus 7,457
+- Meaning And Logos: theologians 180 | broader corpus 6,222
+- Moral Response: theologians 147 | broader corpus 2,528
+- Worship And Community: theologians 328 | broader corpus 1,672
+- Transformation: theologians 825 | broader corpus 2,276
 
 Per-Source Findings
 -------------------
@@ -62,6 +62,17 @@ Meaning arc:
 - Opening: Creation And Order (1)
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (1)
+
+1000_praises_to_the_triune_god_father_son_and_holy_spirit_dfbaf49320c0.md
+-------------------------------------------------------------------------
+Words: 139
+Strongest era signal: Patristic (0)
+Strongest concept signal: Trinity (4)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
 
 10_epilogue_73853820fa57.md
 ---------------------------
@@ -4210,6 +4221,17 @@ Meaning arc:
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (0)
 
+minimal_faith_and_irenic_ideals_in_seventeenth_century_scholarly_circles_f57bc52bf868.md
+----------------------------------------------------------------------------------------
+Words: 137
+Strongest era signal: Patristic (0)
+Strongest concept signal: Trinity (1)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
 ministering_to_youth_and_young_adults_through_a_sports_initiative_in_the_normand_dc7e60dceac6.md
 ------------------------------------------------------------------------------------------------
 Words: 197
@@ -4451,6 +4473,17 @@ Meaning arc:
 - Opening: Creation And Order (1)
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (1)
+
+on_trusting_god_the_nicene_creed_s_opening_sentence_7527c51b3067.md
+-------------------------------------------------------------------
+Words: 138
+Strongest era signal: Patristic (0)
+Strongest concept signal: Trinity (1)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
 
 one_and_i_dimensions_of_ritual_unity_and_individuality_in_the_liturgical_practic_9a0168b0bc10.md
 ------------------------------------------------------------------------------------------------
@@ -5453,6 +5486,17 @@ Meaning arc:
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (0)
 
+seeing_the_invisible_a_theology_of_spirit_heart_and_participatory_knowledge_0c90772b8e84.md
+-------------------------------------------------------------------------------------------
+Words: 149
+Strongest era signal: Patristic (0)
+Strongest concept signal: Pneumatology (1)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Desire And Longing (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
 seers_who_unmask_illusion_e9bbb0288e67.md
 -----------------------------------------
 Words: 143
@@ -5759,6 +5803,17 @@ Meaning confidence: plausible meaning pattern
 Meaning arc:
 - Opening: Transformation And Hope (2)
 - Middle: Creation And Order (1)
+- Ending: Creation And Order (0)
+
+spiritual_gifts_in_romans_11_29_32_critiquing_revocation_of_ordination_at_the_ev_440973905b97.md
+------------------------------------------------------------------------------------------------
+Words: 152
+Strongest era signal: Patristic (0)
+Strongest concept signal: Pneumatology (2)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
 - Ending: Creation And Order (0)
 
 spiritual_power_ethnic_chinese_managers_and_the_rise_of_charismatic_christianity_f7f8b21a68bc.md
@@ -7829,6 +7884,17 @@ Meaning arc:
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (0)
 
+trinitarian_salvation_and_divine_adoption_7a2b7b6facc7.md
+---------------------------------------------------------
+Words: 136
+Strongest era signal: Patristic (0)
+Strongest concept signal: Trinity (1)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
 trinitarian_theology_and_the_fourth_gospel_3d560a57bb0d.md
 ----------------------------------------------------------
 Words: 134
@@ -8285,6 +8351,17 @@ with_sighs_too_deep_for_words_edward_schillebeeckx_and_the_holy_spirit_21a2f7401
 Words: 139
 Strongest era signal: Patristic (0)
 Strongest concept signal: Trinity (2)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
+wolfhart_pannenberg_reason_hope_and_transcendence_d6bcadf65ed9.md
+-----------------------------------------------------------------
+Words: 146
+Strongest era signal: Patristic (0)
+Strongest concept signal: Christology (1)
 Meaning confidence: thin meaning signal
 Meaning arc:
 - Opening: Desire And Longing (1)
