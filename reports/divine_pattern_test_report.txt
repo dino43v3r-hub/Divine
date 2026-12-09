@@ -52,21 +52,21 @@ Trinitarian Test Lens
 ---------------------
 Test-set signal: moderate Trinitarian signal
 Research-corpus signal: strong Trinitarian signal
-- Father: test set 1,308 | research corpus 8,261
-- Son: test set 38 | research corpus 6,833
-- Holy Spirit: test set 50 | research corpus 1,863
+- Father: test set 1,308 | research corpus 8,196
+- Son: test set 38 | research corpus 6,839
+- Holy Spirit: test set 50 | research corpus 1,857
 
 Layer Pressure Comparison
 -------------------------
-- Physical Order: test set 58 | research corpus 2,705
-- Mathematical Structure: test set 19 | research corpus 668
-- Mathematical Theophany: test set 627 | research corpus 1,350
-- Quantum Probability: test set 25 | research corpus 187
-- Life And Consciousness: test set 778 | research corpus 7,480
-- Meaning And Logos: test set 46 | research corpus 6,224
-- Moral Response: test set 56 | research corpus 2,542
-- Worship And Community: test set 119 | research corpus 1,675
-- Transformation: test set 68 | research corpus 2,236
+- Physical Order: test set 58 | research corpus 2,700
+- Mathematical Structure: test set 19 | research corpus 659
+- Mathematical Theophany: test set 627 | research corpus 1,318
+- Quantum Probability: test set 25 | research corpus 179
+- Life And Consciousness: test set 778 | research corpus 7,393
+- Meaning And Logos: test set 46 | research corpus 6,135
+- Moral Response: test set 56 | research corpus 2,505
+- Worship And Community: test set 119 | research corpus 1,651
+- Transformation: test set 68 | research corpus 2,234
 
 Meaning Contexts Under Pressure
 --------------------------------

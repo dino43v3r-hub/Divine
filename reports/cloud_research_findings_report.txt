@@ -1,9 +1,9 @@
 Cloud Research Findings Report
 ==============================
 
-Updated: 2026-12-08T03:25:55.125099+00:00
-Total references: 16,451
-New references this run: 85
+Updated: 2026-12-09T00:34:38.449718+00:00
+Total references: 16,470
+New references this run: 19
 
 Guardrails
 ----------
@@ -17,7 +17,7 @@ Online Collection Status
 ------------------------
 - Online scholarly/indexed metadata returned from provider APIs this run.
 - Self-directed query modifiers used this run: primary source, counterargument.
-- Discovery pagination: rotating across 12 page(s) with run index 2,651, so repeated runs do not keep rereading page one.
+- Discovery pagination: rotating across 12 page(s) with run index 2,661, so repeated runs do not keep rereading page one.
 - Auto-import to local lane notes is enabled for up to 40 new candidate(s) per run. These notes are candidate notes, not human-reviewed evidence.
 - Free/keyless metadata providers available: Crossref, OpenAlex, Europe PMC, PubMed, Internet Archive, and arXiv for science/music queries.
 - OpenCitations DOI enrichment checked 25 stored DOI source(s) this run.
@@ -26,33 +26,34 @@ Online Collection Status
 - Open-web candidates returned this run: 15.
 - Provider results returned this run:
   - Crossref: 465
-  - Europe PMC: 7
-  - Internet Archive: 58
-  - OpenAlex: 429
-  - PubMed: 15
+  - Europe PMC: 14
+  - Internet Archive: 49
+  - OpenAlex: 10
+  - PubMed: 10
   - Tavily Search: 15
   - arXiv: 50
 - Brand-new references added by provider:
-  - Crossref: 11
-  - OpenAlex: 63
-  - PubMed: 2
-  - Tavily Search: 9
+  - Crossref: 5
+  - Internet Archive: 2
+  - OpenAlex: 1
+  - Tavily Search: 10
+  - arXiv: 1
 - Total stored references by provider:
-  - Crossref: 5,281
+  - Crossref: 5,286
   - Europe PMC: 565
-  - Internet Archive: 716
-  - OpenAlex: 8,252
+  - Internet Archive: 718
+  - OpenAlex: 8,253
   - PubMed: 176
-  - Tavily Search: 1,198
-  - arXiv: 263
+  - Tavily Search: 1,208
+  - arXiv: 264
 
 Reference Tags
 --------------
-- art_beauty: 935
+- art_beauty: 939
 - biblical_language_source_depth: 385
 - biblical_languages: 444
 - cultural_practice_patterns: 768
-- general_research_methods: 1,980
+- general_research_methods: 1,982
 - global_text_traditions: 692
 - history_memory: 846
 - holy_spirit_gifts_global: 544
@@ -60,65 +61,65 @@ Reference Tags
 - modern_literature_meaning: 739
 - music_math: 809
 - pattern_perception_divine_response: 656
-- podcast_testimony_patterns: 522
-- politics_justice: 803
+- podcast_testimony_patterns: 523
+- politics_justice: 804
 - psychology_patterns: 717
-- quantum_science_guardrails: 1,023
-- technology_ethics: 698
-- theologians_cross_era: 367
-- trinity: 812
+- quantum_science_guardrails: 1,024
+- technology_ethics: 699
+- theologians_cross_era: 368
+- trinity: 813
 - unresolved_suffering: 686
 - video_teaching_patterns: 747
-- visual_media_patterns: 795
+- visual_media_patterns: 801
 - world_language_source_sampling: 685
-- world_languages_translation: 629
+- world_languages_translation: 630
 
 Layer Routes
 ------------
-- all_texts: 4,146
+- all_texts: 4,152
 - biblical_languages: 928
-- cultural_inputs: 4,537
-- deep_sources: 5,271
-- history_inputs: 3,130
-- human_stories: 6,018
+- cultural_inputs: 4,549
+- deep_sources: 5,275
+- history_inputs: 3,134
+- human_stories: 6,027
 - modern_literature: 1,629
 - music_notes: 809
-- other_religious_texts: 2,753
-- pattern_tests: 4,693
-- psychology_inputs: 4,208
-- research_documents: 2,751
-- research_documents/christian_sources: 1,115
-- theologians: 4,498
-- visual_art: 3,633
-- world_languages: 2,288
+- other_religious_texts: 2,754
+- pattern_tests: 4,701
+- psychology_inputs: 4,211
+- research_documents: 2,754
+- research_documents/christian_sources: 1,116
+- theologians: 4,502
+- visual_art: 3,646
+- world_languages: 2,289
 
 Layer Balance Watch
 -------------------
 - These layers are below 25% of the current largest layer count; prioritize direct source notes and targeted searches here:
   - music_notes: 809
   - biblical_languages: 928
-  - research_documents/christian_sources: 1,115
+  - research_documents/christian_sources: 1,116
 
 Quality Counts
 --------------
-- open web result: 1,198
-- reference metadata: 706
-- scholarly metadata: 14,274
-- scholarly preprint: 263
+- open web result: 1,208
+- reference metadata: 708
+- scholarly metadata: 14,280
+- scholarly preprint: 264
 - speculative-risk: 10
 
 Media Candidate Counts
 ----------------------
-- image: 545
-- podcast: 930
-- video: 996
+- image: 550
+- podcast: 931
+- video: 999
 
 Automated Evidence Counts
 -------------------------
-- do_not_strengthen_claim: 173
-- moderate_scholarly_candidate: 4,649
-- strong_scholarly_candidate: 10,580
-- weak_scholarly_candidate: 1,049
+- do_not_strengthen_claim: 181
+- moderate_scholarly_candidate: 4,656
+- strong_scholarly_candidate: 10,582
+- weak_scholarly_candidate: 1,051
 
 Auto Review Approval Counts
 ---------------------------
@@ -126,273 +127,188 @@ Auto Review Approval Counts
 - Minimum score: 7
 - Open-web auto approval enabled: False
 - Warning-bearing source auto approval enabled: False
-- approved_for_review_queue: 12,788
-- not_auto_approved: 3,663
+- approved_for_review_queue: 12,795
+- not_auto_approved: 3,675
 
 New This Run By Tag
 -------------------
 - art_beauty: 4
-- biblical_languages: 2
-- cultural_practice_patterns: 3
-- general_research_methods: 11
-- global_text_traditions: 3
-- history_memory: 2
-- holy_spirit_gifts_global: 3
-- interreligious_dream_testimony: 3
-- modern_literature_meaning: 4
-- music_math: 7
-- pattern_perception_divine_response: 1
-- podcast_testimony_patterns: 2
-- politics_justice: 6
-- psychology_patterns: 2
-- quantum_science_guardrails: 9
-- technology_ethics: 2
-- trinity: 4
-- unresolved_suffering: 1
-- video_teaching_patterns: 2
-- visual_media_patterns: 3
-- world_language_source_sampling: 3
-- world_languages_translation: 8
+- general_research_methods: 2
+- podcast_testimony_patterns: 1
+- politics_justice: 1
+- quantum_science_guardrails: 1
+- technology_ethics: 1
+- theologians_cross_era: 1
+- trinity: 1
+- visual_media_patterns: 6
+- world_languages_translation: 1
 
 New This Run By Layer Route
 ---------------------------
-- all_texts: 22
-- biblical_languages: 2
-- cultural_inputs: 20
-- deep_sources: 29
-- history_inputs: 15
-- human_stories: 24
-- modern_literature: 7
-- music_notes: 7
-- other_religious_texts: 15
-- pattern_tests: 20
-- psychology_inputs: 12
-- research_documents: 15
-- research_documents/christian_sources: 2
-- theologians: 17
-- visual_art: 16
-- world_languages: 15
+- all_texts: 6
+- cultural_inputs: 12
+- deep_sources: 4
+- history_inputs: 4
+- human_stories: 9
+- other_religious_texts: 1
+- pattern_tests: 8
+- psychology_inputs: 3
+- research_documents: 3
+- research_documents/christian_sources: 1
+- theologians: 4
+- visual_art: 13
+- world_languages: 1
 
 New Media Candidates
 --------------------
-- image: 3
-- podcast: 2
-- video: 2
+- image: 5
+- podcast: 1
+- video: 3
 
 Newest Additions This Run
 ------------------------
-- One Spirit, Many Designations:A Descriptive Biblical Analysis of the ‘Spirit of God’ and the ‘Holy Spirit’ (2026)
+- The Holy Spirit in the Scriptures (2012)
   Tags: trinity
-  Layer routes: theologians, research_documents
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.65916/ajotre/vol2/is1.article2
-- On Re-Wilding Religion: The Trinity, Faith as Skill, and a Second-Person Theology (2026)
-  Tags: trinity
-  Layer routes: theologians, research_documents
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (12)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.67291/aanr3258
-- In the Beginning Is the Icon: A Liberative Theology of Images, Visual Arts, and Culture by bergmann, sigurd (2012)
-  Tags: trinity
-  Layer routes: theologians, research_documents, visual_art
-  Source: OpenAlex | scholarly metadata
-  Media candidate: image | review required before confidence change
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://doi.org/10.1111/j.1540-6245.2012.01515_6.x
-- Understanding Infant Baptism : Covenant Theology and Its Implications for Presbyterian Churches in Nepal (2025)
-  Tags: trinity
-  Layer routes: theologians, research_documents
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: moderate_scholarly_candidate (8)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://nva.sikt.no/registration/01992d1880be-465ccbc4-3fc9-4b63-90fc-22d75adc9429
-- Jesus' Healing Ministry as Trauma-Informed Pastoral Care: A Narrative-Critical Study (2025)
-  Tags: unresolved_suffering
-  Layer routes: pattern_tests, deep_sources, psychology_inputs, human_stories
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.5281/zenodo.17776061
-- Principia Adamas 💎 (2026)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.5281/zenodo.19826786
-- The Necessity of Mass: Formation, Inertia, and the Cost of Coherence (2026)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.5281/zenodo.20832448
-- System radicalization?! (2026)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.5281/zenodo.23377949
-- The Structural Fingerprint Method — SFM 2.1_An Evidence-Bounded Operational Framework for Structural Fingerprint Extraction, Admissibility, Recursive Continuity and Boundary-Limited Inference_ (n.d.)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: moderate_scholarly_candidate (8)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://philpapers.org/rec/PATTSF-8
-- Furqan for Artificial Substrates: The Criterion as a Theorem — Freedom Needs Law: Twenty-Four Commandments for AI Substrates · Three Axes Forced and No Fourth, Law's Necessity Proved, Membership by Demolition, Machine-Checked in Lean 4 (2026)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests, visual_art
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://philarchive.org/rec/ISLAFF
-- Control of medical digital twins with artificial neural networks. (2025)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests, visual_art
-  Source: PubMed | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (13)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://pubmed.ncbi.nlm.nih.gov/40078154/
-- How uncertainty can save measurement from circularity and holism. (2021)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests
-  Source: PubMed | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (13)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://pubmed.ncbi.nlm.nih.gov/33966770/
-- Symplectic techniques in geometric quantum mechanics and nonlinear quantum mechanics (2013)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: moderate_scholarly_candidate (8)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: http://psasir.upm.edu.my/id/eprint/41453/1/IPM%202013%206R.pdf
-- The relationship between Bohmian mechanics and the path-integral formulation of quantum mechanics (n.d.)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: moderate_scholarly_candidate (8)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://philpapers.org/rec/HENTRB-4
-- ISO Music: Harmony from First Principles (2026)
-  Tags: music_math
-  Layer routes: music_notes, deep_sources
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (10)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.5281/zenodo.23327643
-- #musicandmath #mathematics #musictheory #scienceofmusic #harmony #stem #artandscience #indianclassicalmusic #carnaticmusic | Arup Nanda (n.d.)
-  Tags: music_math
-  Layer routes: music_notes, deep_sources, visual_art, history_inputs
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://www.linkedin.com/posts/arupnanda_musicandmath-mathematics-musictheory-activity-7398722135676059648-13Bq
-- Consonance and dissonance — Grokipedia (n.d.)
-  Tags: music_math
-  Layer routes: music_notes, deep_sources, visual_art
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://grokipedia.com/page/Consonance_and_dissonance
-- Relational Music - Proof for Music as Higher Order of Math & Physics (2026)
-  Tags: music_math
-  Layer routes: music_notes, deep_sources
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.5281/zenodo.18764526
-- Deconstruction of Music: An Inter-Layer Theory of Score, Sound, and Attribution (2026)
-  Tags: music_math
-  Layer routes: music_notes, deep_sources
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.5281/zenodo.23355158
-- Human Group Synchrony in Light of the Comparative Method: What We Know and Would Like to Know. A Peer Commentary Treatment (2026)
-  Tags: music_math
-  Layer routes: music_notes, deep_sources
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (12)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.1007/978-3-032-24250-1_14
-- Modeling Musical Scores Languages (2023)
-  Tags: music_math
-  Layer routes: music_notes, deep_sources, world_languages
+  Layer routes: theologians, research_documents, all_texts
   Source: OpenAlex | scholarly metadata
   Automated evidence: moderate_scholarly_candidate (9)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://hal.science/tel-04433299
-- Learning to Speak Faith Publicly: Theology and Culture in the Secular University (n.d.)
-  Tags: politics_justice
-  Layer routes: cultural_inputs, history_inputs
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
+  URL: https://press.palni.org/ojs/index.php/vision/article/view/237
+- A model of quantum spacetime (2022)
+  Tags: quantum_science_guardrails
+  Layer routes: deep_sources, pattern_tests
+  Source: arXiv | scholarly preprint
+  Automated evidence: moderate_scholarly_candidate (7)
   Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://www.mdpi.com/2077-1444/17/8/945
-- Public theology — Grokipedia (n.d.)
+  URL: http://arxiv.org/abs/2207.01005v3
+- 1915 09 09 Weekly Jeffersonian By Tom Watson Volume 12 Number 36 Pages 12 Thomson Georgia (1915)
   Tags: politics_justice
-  Layer routes: cultural_inputs, history_inputs, all_texts
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://grokipedia.com/page/public_theology
-- https://tbhedges.com/wp-content/uploads/2025/05/GODS-PREFERENTIAL-OPTION-FOR-THE-POOR-Final-Ethics-Paper-Bryson-Hedges.pdf (n.d.)
-  Tags: politics_justice
-  Layer routes: cultural_inputs, history_inputs
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://tbhedges.com/wp-content/uploads/2025/05/GODS-PREFERENTIAL-OPTION-FOR-THE-POOR-Final-Ethics-Paper-Bryson-Hedges.pdf
-- The Role of Religion in Social Justice movements (n.d.)
-  Tags: politics_justice
-  Layer routes: cultural_inputs, history_inputs
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://www.uwcseapoliticalreview.org/post/the-role-of-religion-in-social-justice-movements
-- Medium (n.d.)
-  Tags: politics_justice
-  Layer routes: cultural_inputs, history_inputs
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://gatwirival.medium.com/the-role-of-faith-in-promoting-social-justice-309d67f3f6bb
-- Leadership in Islam: A Spiritual and Theological Doctrine (2025)
-  Tags: politics_justice
-  Layer routes: cultural_inputs, history_inputs, all_texts, other_religious_texts
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (13)
+  Layer routes: cultural_inputs, history_inputs, visual_art
+  Source: Internet Archive | reference metadata
+  Automated evidence: moderate_scholarly_candidate (8)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.37812/fikroh.v17i1.1737
-- Theological aesthetics — Grokipedia (n.d.)
+  URL: https://archive.org/details/1915-09-09-weekly-jeffersonian-by-tom-watson-volume-12-number-36-pages-12-thomson-georgia
+- Theological Aesthetics: God in Imagination, Beauty, and Art - PDF Free Download (n.d.)
   Tags: art_beauty
   Layer routes: visual_art, cultural_inputs
   Source: Tavily Search | open web result
   Automated evidence: weak_scholarly_candidate (4)
   Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://grokipedia.com/page/Theological_aesthetics
-- Meaning of Beauty in Christianity (n.d.)
+  URL: https://epdf.tips/theological-aesthetics-god-in-imagination-beauty-and-art.html
+- The Neoplatonic Substructure of Russian Orthodox Iconography and Theology – тема научной статьи по истории и археологии читайте бесплатно текст научно-исследовательской работы в электронной библиотеке КиберЛенинка (n.d.)
   Tags: art_beauty
-  Layer routes: visual_art, cultural_inputs
+  Layer routes: visual_art, cultural_inputs, history_inputs
   Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://wisdomlib.org/christianity/concept/beauty
-- Symbol i obraz w ikonografii ukraińskiej religii obywatelskiej Symbol and Image in the Iconography of Ukrainian Civil Religion (2026)
-  Tags: art_beauty
-  Layer routes: visual_art, cultural_inputs
-  Source: Crossref | scholarly metadata
   Media candidate: image | review required before confidence change
-  Automated evidence: strong_scholarly_candidate (11)
+  Automated evidence: do_not_strengthen_claim (3)
   Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://doi.org/10.35757/stp.2026.54.3.03
+  URL: https://cyberleninka.ru/article/n/the-neoplatonic-substructure-of-russian-orthodox-iconography-and-theology
+- From Shame to Sanctity: The Evolution of the Cross in Christian Iconography | Fr. Kenny Ang (n.d.)
+  Tags: art_beauty
+  Layer routes: visual_art, cultural_inputs, all_texts
+  Source: Tavily Search | open web result
+  Media candidate: image | review required before confidence change
+  Automated evidence: do_not_strengthen_claim (3)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://www.fatherkenny.com/en/blog/cross-in-christian-iconography
+- The Wound That Built Christian Art (n.d.)
+  Tags: art_beauty
+  Layer routes: visual_art, cultural_inputs, all_texts
+  Source: Tavily Search | open web result
+  Automated evidence: weak_scholarly_candidate (4)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://roguearthistorian.substack.com/p/the-wound-that-built-christian-art
+- Religious Art Symbols: A Guide to Reading Visual Theology (n.d.)
+  Tags: visual_media_patterns
+  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests
+  Source: Tavily Search | open web result
+  Media candidate: image | review required before confidence change
+  Automated evidence: do_not_strengthen_claim (3)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://www.classic-arts.com/what-do-recurring-symbols-in-religious-art-actually-communicate-to-educated-viewers
+- Accessing and Transmitting Scripture Through Icons: Case Studies of Sacred Beauty | Museum of the Bible (n.d.)
+  Tags: visual_media_patterns
+  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests, history_inputs, all_texts
+  Source: Tavily Search | open web result
+  Media candidate: image | review required before confidence change
+  Automated evidence: do_not_strengthen_claim (3)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://www.museumofthebible.org/events/icons-sacred-beauty?cid=social_linkedin_events_accessing-scripture-through-icons
+- Art and the Incarnation — Dei Gratia Sacred Art (n.d.)
+  Tags: visual_media_patterns
+  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests, theologians, all_texts
+  Source: Tavily Search | open web result
+  Media candidate: image | review required before confidence change
+  Automated evidence: do_not_strengthen_claim (3)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://www.deigratiasacredart.com/blog/art-and-the-incarnation
+- A Decade of Visual Testimony: Documenting Trauma Through the Lens - Milad Safabakhsh (n.d.)
+  Tags: visual_media_patterns
+  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests, psychology_inputs
+  Source: Tavily Search | open web result
+  Media candidate: video | review required before confidence change
+  Automated evidence: do_not_strengthen_claim (3)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://milad.art/a-decade-of-visual-testimony-documenting-trauma-through-the-lens
+- RETHINKING PHOTOGRAPHY (n.d.)
+  Tags: visual_media_patterns
+  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests
+  Source: Tavily Search | open web result
+  Media candidate: video | review required before confidence change
+  Automated evidence: do_not_strengthen_claim (3)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://routledgetextbooks.com/textbooks/9781408203842/6.php
+- Documentary Photography: Visual Storytelling | Sean Black (n.d.)
+  Tags: visual_media_patterns
+  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests, history_inputs
+  Source: Tavily Search | open web result
+  Media candidate: video | review required before confidence change
+  Automated evidence: do_not_strengthen_claim (3)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://seanblackphoto.com/blog/documentary-photography-visual-storytelling
+- COUNTERFEIT FIRE (2026)
+  Tags: podcast_testimony_patterns
+  Layer routes: human_stories, psychology_inputs, theologians, pattern_tests
+  Source: Crossref | scholarly metadata
+  Media candidate: podcast | review required before confidence change
+  Automated evidence: moderate_scholarly_candidate (9)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://doi.org/10.65655/ocp.m33
+- Lost in Neural Translation (2026)
+  Tags: world_languages_translation
+  Layer routes: world_languages, all_texts, psychology_inputs
+  Source: Crossref | scholarly metadata
+  Automated evidence: strong_scholarly_candidate (11)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://doi.org/10.4018/979-8-2600-1730-2.ch006
+- The Ethical Structure of the Pastoral Epistles (n.d.)
+  Tags: general_research_methods
+  Layer routes: research_documents, deep_sources, human_stories
+  Source: Crossref | scholarly metadata
+  Automated evidence: moderate_scholarly_candidate (8)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://doi.org/10.5040/9781474266352.part-003
+- Theological Ethics and Corruption: Examining Indonesia’s Religious Communities' Response to Corruption in Politics and Business (2025)
+  Tags: general_research_methods
+  Layer routes: research_documents, deep_sources, other_religious_texts
+  Source: Crossref | scholarly metadata
+  Automated evidence: strong_scholarly_candidate (11)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://doi.org/10.65815/2gyz9q46
+- Conscience in the Age of Algorithms: Ethical Dilemmas in Generative AI Use Across Faith-Based Higher Education Institutions (2026)
+  Tags: technology_ethics
+  Layer routes: cultural_inputs, visual_art, human_stories, deep_sources
+  Source: Internet Archive | reference metadata
+  Automated evidence: moderate_scholarly_candidate (8)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://archive.org/details/jelm-3-2-2413
+- Christology and the Trinity: Some Dogmatic Implications of Barth’s Rejection of Ebionite and Docetic Christology (n.d.)
+  Tags: theologians_cross_era
+  Layer routes: theologians, research_documents/christian_sources, visual_art
+  Source: Crossref | scholarly metadata
+  Automated evidence: moderate_scholarly_candidate (8)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://doi.org/10.5040/9780567660428.ch-002
 
 Recent Candidate Sources
 ------------------------
@@ -624,4 +540,5 @@ Recent Candidate Sources
 
 Collector Errors
 ----------------
-- search_europe_pmc failed for trinity: The read operation timed out
+- search_openalex failed for trinity: HTTP Error 429: Too Many Requests
+- search_europe_pmc failed for unresolved_suffering: The read operation timed out

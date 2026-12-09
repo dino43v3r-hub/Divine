@@ -9,23 +9,23 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Cultural documents analyzed: 931
-Total cultural words analyzed: 142,517
+Cultural documents analyzed: 933
+Total cultural words analyzed: 142,947
 
 Cultural Domains
 ----------------
-- Science And Discovery: 1,951
-- Politics And Justice: 1,220
-- History And Memory: 760
-- Technology And AI: 545
+- Science And Discovery: 1,957
+- Politics And Justice: 1,222
+- History And Memory: 767
+- Technology And AI: 548
 - Psychology And Human Behavior: 386
-- Family And Community: 190
+- Family And Community: 191
 - Health And Suffering: 182
-- Art And Beauty: 179
-- Global Text Traditions: 159
+- Art And Beauty: 181
+- Global Text Traditions: 161
 - Economics And Work: 109
 - World Languages: 105
-- Education And Formation: 79
+- Education And Formation: 82
 - Visual Art And Iconography: 74
 - Ecology And Creation Care: 48
 - Biblical Greek And Hebrew: 2
@@ -33,14 +33,14 @@ Cultural Domains
 Trinitarian Lens
 ----------------
 Signal: thin but complete Trinitarian signal
-- Father: 4,698
-- Son: 58
+- Father: 4,708
+- Son: 59
 - Holy Spirit: 5
 
 Meaning Guardrails
 ------------------
-- Desire And Longing: 1,009
-- Moral Confrontation: 647
+- Desire And Longing: 1,011
+- Moral Confrontation: 648
 - Creation And Order: 171
 - Communal Practice: 138
 - Transformation And Hope: 136
@@ -48,15 +48,15 @@ Meaning Guardrails
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: cultural inputs 2,058 | religious/science corpus 2,705
-- Mathematical Structure: cultural inputs 2,509 | religious/science corpus 668
-- Mathematical Theophany: cultural inputs 54 | religious/science corpus 1,350
-- Quantum Probability: cultural inputs 4 | religious/science corpus 187
-- Life And Consciousness: cultural inputs 2,847 | religious/science corpus 7,480
-- Meaning And Logos: cultural inputs 3,362 | religious/science corpus 6,224
-- Moral Response: cultural inputs 3,973 | religious/science corpus 2,542
-- Worship And Community: cultural inputs 2,135 | religious/science corpus 1,675
-- Transformation: cultural inputs 1,800 | religious/science corpus 2,236
+- Physical Order: cultural inputs 2,064 | religious/science corpus 2,700
+- Mathematical Structure: cultural inputs 2,520 | religious/science corpus 659
+- Mathematical Theophany: cultural inputs 54 | religious/science corpus 1,318
+- Quantum Probability: cultural inputs 4 | religious/science corpus 179
+- Life And Consciousness: cultural inputs 2,852 | religious/science corpus 7,393
+- Meaning And Logos: cultural inputs 3,382 | religious/science corpus 6,135
+- Moral Response: cultural inputs 3,988 | religious/science corpus 2,505
+- Worship And Community: cultural inputs 2,144 | religious/science corpus 1,651
+- Transformation: cultural inputs 1,813 | religious/science corpus 2,234
 
 Per-Domain Findings
 -------------------
@@ -1131,6 +1131,31 @@ Practical domain applications:
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Use psychology to examine perception, attachment, habit, trauma, desire, and change without reducing faith to mental process.
 
+1915_09_09_weekly_jeffersonian_by_tom_watson_volume_12_number_36_pages_12_thomso_36abbf3d942e.md
+------------------------------------------------------------------------------------------------
+Words: 213
+Strongest cultural domain: Science And Discovery (4)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Moral Confrontation (1)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Meaning And Logos: 10
+- Moral Response: 8
+- Mathematical Structure: 6
+- Transformation: 6
+- Worship And Community: 5
+- Physical Order: 4
+- Life And Consciousness: 2
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+- Move from insight to repair: connect truth, justice, repentance, forgiveness, and concrete action for neighbors.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+- Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
+
 37_bishop_gu_r_n_church_of_iceland_a_nation_led_by_women_and_a_bishop_who_says_q_23a0061f60a9.md
 ------------------------------------------------------------------------------------------------
 Words: 252
@@ -1364,6 +1389,30 @@ Practical domain applications:
 - Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+
+conscience_in_the_age_of_algorithms_ethical_dilemmas_in_generative_ai_use_across_c46ea02f2178.md
+------------------------------------------------------------------------------------------------
+Words: 217
+Strongest cultural domain: Technology And AI (3)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Creation And Order (0)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Meaning And Logos: 10
+- Moral Response: 7
+- Transformation: 7
+- Mathematical Structure: 5
+- Worship And Community: 4
+- Life And Consciousness: 3
+- Physical Order: 2
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
+- Treat learning as formation, not just information: knowledge should shape wisdom, character, and service.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 
 mercy_and_politics_outside_the_western_christian_tradition_part_i_c9c5c36f82cb.md
 ---------------------------------------------------------------------------------

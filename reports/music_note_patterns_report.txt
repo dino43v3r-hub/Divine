@@ -56,23 +56,23 @@ Meaning Guardrails
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: music notes 323 | religious/science corpus 2,705
-- Mathematical Structure: music notes 522 | religious/science corpus 668
-- Mathematical Theophany: music notes 0 | religious/science corpus 1,350
-- Quantum Probability: music notes 0 | religious/science corpus 187
-- Life And Consciousness: music notes 0 | religious/science corpus 7,480
-- Meaning And Logos: music notes 186 | religious/science corpus 6,224
-- Moral Response: music notes 0 | religious/science corpus 2,542
-- Worship And Community: music notes 16 | religious/science corpus 1,675
-- Transformation: music notes 64 | religious/science corpus 2,236
+- Physical Order: music notes 323 | religious/science corpus 2,700
+- Mathematical Structure: music notes 522 | religious/science corpus 659
+- Mathematical Theophany: music notes 0 | religious/science corpus 1,318
+- Quantum Probability: music notes 0 | religious/science corpus 179
+- Life And Consciousness: music notes 0 | religious/science corpus 7,393
+- Meaning And Logos: music notes 186 | religious/science corpus 6,135
+- Moral Response: music notes 0 | religious/science corpus 2,505
+- Worship And Community: music notes 16 | religious/science corpus 1,651
+- Transformation: music notes 64 | religious/science corpus 2,234
 
 Relevant Research Domains
 -------------------------
-- Philosophy Of Mathematics: corpus signal 581
-- Physics And Quantum Mechanics: corpus signal 1,460
-- Philosophy Of Science: corpus signal 2,886
-- Cognitive Science: corpus signal 1,066
-- Anthropology And Psychology Of Worship: corpus signal 887
+- Philosophy Of Mathematics: corpus signal 573
+- Physics And Quantum Mechanics: corpus signal 1,448
+- Philosophy Of Science: corpus signal 2,882
+- Cognitive Science: corpus signal 1,049
+- Anthropology And Psychology Of Worship: corpus signal 846
 
 Per-Composition Findings
 ------------------------

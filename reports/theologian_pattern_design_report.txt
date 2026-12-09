@@ -8,23 +8,23 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Theologian documents analyzed: 783
-Total theologian words analyzed: 134,454
+Theologian documents analyzed: 785
+Total theologian words analyzed: 134,737
 
 Era Coverage
 ------------
 - Patristic: 119
 - Medieval: 77
 - Reformation: 80
-- Modern: 114
+- Modern: 115
 - Contemporary: 38
 
 Concept Coverage
 ----------------
-- Trinity: 640
-- Pneumatology: 464
-- Christology: 368
-- Theodicy And Suffering: 317
+- Trinity: 643
+- Pneumatology: 465
+- Christology: 369
+- Theodicy And Suffering: 318
 - Creation: 218
 - Church And Practice: 182
 - Grace And Transformation: 143
@@ -33,21 +33,21 @@ Concept Coverage
 Trinitarian Lens
 ----------------
 Signal: strong Trinitarian signal
-- Father: 4,396
-- Son: 472
-- Holy Spirit: 905
+- Father: 4,406
+- Son: 473
+- Holy Spirit: 907
 
 Layer Comparison
 ----------------
-- Physical Order: theologians 210 | broader corpus 2,705
-- Mathematical Structure: theologians 10 | broader corpus 668
-- Mathematical Theophany: theologians 463 | broader corpus 1,350
-- Quantum Probability: theologians 2 | broader corpus 187
-- Life And Consciousness: theologians 2,032 | broader corpus 7,480
-- Meaning And Logos: theologians 180 | broader corpus 6,224
-- Moral Response: theologians 147 | broader corpus 2,542
-- Worship And Community: theologians 329 | broader corpus 1,675
-- Transformation: theologians 832 | broader corpus 2,236
+- Physical Order: theologians 210 | broader corpus 2,700
+- Mathematical Structure: theologians 10 | broader corpus 659
+- Mathematical Theophany: theologians 463 | broader corpus 1,318
+- Quantum Probability: theologians 2 | broader corpus 179
+- Life And Consciousness: theologians 2,036 | broader corpus 7,393
+- Meaning And Logos: theologians 180 | broader corpus 6,135
+- Moral Response: theologians 147 | broader corpus 2,505
+- Worship And Community: theologians 329 | broader corpus 1,651
+- Transformation: theologians 834 | broader corpus 2,234
 
 Per-Source Findings
 -------------------
@@ -1700,6 +1700,17 @@ Meaning confidence: plausible meaning pattern
 Meaning arc:
 - Opening: Creation And Order (1)
 - Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
+christology_and_the_trinity_some_dogmatic_implications_of_barth_s_rejection_of_e_87dcd19bebb1.md
+------------------------------------------------------------------------------------------------
+Words: 144
+Strongest era signal: Modern (1)
+Strongest concept signal: Trinity (1)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Creation And Order (0)
+- Middle: Desire And Longing (1)
 - Ending: Creation And Order (0)
 
 christopher_stead_1913_2008_his_work_on_patristics_541fd8d66ed9.md
@@ -6594,6 +6605,17 @@ Strongest concept signal: Trinity (2)
 Meaning confidence: thin meaning signal
 Meaning arc:
 - Opening: Transformation And Hope (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
+the_holy_spirit_in_the_scriptures_ae6da4206322.md
+-------------------------------------------------
+Words: 139
+Strongest era signal: Patristic (0)
+Strongest concept signal: Trinity (2)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Desire And Longing (1)
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (0)
 

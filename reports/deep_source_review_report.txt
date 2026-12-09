@@ -18,18 +18,18 @@ Required source types:
 - Scripture/Theology: present (68)
 - Pastoral/Clinical: present (22)
 - Lived Case: present (12)
-- Counterargument: present (441)
+- Counterargument: present (442)
 
 Quantum And Science Claims
 --------------------------
 Status: source-supported
-Area signal: 1,138
+Area signal: 1,144
 Guardrail: Do not use quantum physics as vague proof of God. Keep science claims tied to evidence, scope, and qualified sources.
 Required source types:
 - Physicist/Primary Science: present (88)
-- Peer-Reviewed/Academic: present (1,059)
-- Philosophy Of Science: present (179)
-- Counterargument: present (441)
+- Peer-Reviewed/Academic: present (1,060)
+- Philosophy Of Science: present (181)
+- Counterargument: present (442)
 
 Mathematics Statistics And Logic
 --------------------------------
@@ -39,33 +39,33 @@ Guardrail: Do not treat repeated patterns, analogies, or mathematical beauty as 
 Required source types:
 - Mathematics/Logic: present (65)
 - Statistics/Inference: present (37)
-- Peer-Reviewed/Academic: present (1,059)
-- Counterargument: present (441)
+- Peer-Reviewed/Academic: present (1,060)
+- Counterargument: present (442)
 
 Mathematical Theophany And Beauty
 ---------------------------------
 Status: source-supported
-Area signal: 501
+Area signal: 502
 Guardrail: Treat mathematical order and beauty as possible signs, not proof. Strengthen the analysis by naming naturalistic, Platonist, constructivist, cognitive, cultural, and aesthetic alternatives.
 Required source types:
 - Scripture/Theology: present (68)
 - Mathematics/Logic: present (65)
 - Aesthetics/Beauty: present (24)
-- Alternative Interpretation: present (14)
-- Counterargument: present (441)
+- Alternative Interpretation: present (15)
+- Counterargument: present (442)
 
 All Source-Type Signals
 -----------------------
-- Peer-Reviewed/Academic: 1,059
-- Counterargument: 441
-- Philosophy Of Science: 179
+- Peer-Reviewed/Academic: 1,060
+- Counterargument: 442
+- Philosophy Of Science: 181
 - Physicist/Primary Science: 88
 - Scripture/Theology: 68
 - Mathematics/Logic: 65
 - Statistics/Inference: 37
 - Aesthetics/Beauty: 24
 - Pastoral/Clinical: 22
-- Alternative Interpretation: 14
+- Alternative Interpretation: 15
 - Lived Case: 12
 
 Math / Statistics / Logic Congruence Filters
@@ -78,17 +78,17 @@ Math / Statistics / Logic Congruence Filters
   Rule: New evidence should update confidence modestly and should not jump from compatibility to proof.
 - Formal Proof Boundary Filter: active (47)
   Rule: Mathematical proof applies inside formal systems; it cannot be transferred directly into theology without philosophical argument.
-- Theophany Interpretation Filter: active (49)
+- Theophany Interpretation Filter: active (50)
   Rule: Mathematical order, symmetry, logic, infinity, and beauty may be explored as secondary creaturely signs only under Christ and Scripture, and only after contrasting non-theistic, Platonist, constructivist, cognitive, and cultural explanations are named.
-- Physics Scale Filter: active (826)
+- Physics Scale Filter: active (831)
   Rule: Do not move from quantum, cosmic, or thermodynamic claims to daily spiritual claims without a justified bridge.
 - Causality Filter: active (29)
   Rule: Distinguish causation, correlation, compatibility, analogy, and theological interpretation.
 
 Quality And Risk Markers
 ------------------------
-- Scholarly Or Scientific Source: 933
-- Primary Or Classical Source: 410
+- Scholarly Or Scientific Source: 936
+- Primary Or Classical Source: 411
 - Practical Lived Source: 16
 - Speculative Source: 11
 - Reviewed Cloud Reference: 3
@@ -260,6 +260,21 @@ Source types:
 - Counterargument: 1
 - Physicist/Primary Science: 1
 Active congruence filters:
+- Physics Scale Filter
+
+a_model_of_quantum_spacetime_2d6f6d102f45.md
+--------------------------------------------
+Words: 182
+Area scores:
+- Quantum And Science Claims: partially sourced (6)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Philosophy Of Science: 2
+- Counterargument: 1
+- Alternative Interpretation: 1
+- Peer-Reviewed/Academic: 1
+Active congruence filters:
+- Theophany Interpretation Filter
 - Physics Scale Filter
 
 a_new_variant_of_the_electromagnetic_field_theory_of_consciousness_approaches_to_f38f8194fbe9.md
