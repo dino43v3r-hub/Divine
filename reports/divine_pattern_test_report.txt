@@ -13,14 +13,14 @@ Father creates and sustains order; Son/Logos reveals meaning and redeems disorde
 
 Test Overview
 -------------
-Test documents analyzed: 265
-Test words analyzed: 39,810
+Test documents analyzed: 267
+Test words analyzed: 40,096
 
 Pressure Types
 --------------
-- Science Guardrail: 531
-- Suffering Without Resolution: 446
-- Counterexample Pressure: 259
+- Science Guardrail: 535
+- Suffering Without Resolution: 448
+- Counterexample Pressure: 261
 - Injustice And Corruption: 71
 - Practical Case Study: 39
 - Disconfirming Failure Condition: 38
@@ -30,19 +30,19 @@ Pressure Types
 
 Source Quality Markers
 ----------------------
-- Scholarly Or Scientific Source: 571
-- Primary Or Classical Source: 242
+- Scholarly Or Scientific Source: 575
+- Primary Or Classical Source: 244
 - Practical Lived Source: 115
 - Speculative Source: 3
 
 Confidence Results
 ------------------
-- needs deeper review but still plausible: 149
+- needs deeper review but still plausible: 151
 - resilient under pressure: 116
 
 Hold Assessment
 ---------------
-- not enough friction to judge hold: 147
+- not enough friction to judge hold: 149
 - pressure present but hold question is underdeveloped: 107
 - provisionally holds; needs stronger review: 8
 - does not hold yet under this friction: 2
@@ -52,29 +52,29 @@ Trinitarian Test Lens
 ---------------------
 Test-set signal: moderate Trinitarian signal
 Research-corpus signal: strong Trinitarian signal
-- Father: test set 1,308 | research corpus 8,196
-- Son: test set 38 | research corpus 6,839
-- Holy Spirit: test set 50 | research corpus 1,857
+- Father: test set 1,318 | research corpus 8,309
+- Son: test set 38 | research corpus 6,830
+- Holy Spirit: test set 50 | research corpus 1,859
 
 Layer Pressure Comparison
 -------------------------
-- Physical Order: test set 58 | research corpus 2,700
-- Mathematical Structure: test set 19 | research corpus 659
-- Mathematical Theophany: test set 627 | research corpus 1,318
-- Quantum Probability: test set 25 | research corpus 179
-- Life And Consciousness: test set 778 | research corpus 7,393
-- Meaning And Logos: test set 46 | research corpus 6,135
-- Moral Response: test set 56 | research corpus 2,505
-- Worship And Community: test set 119 | research corpus 1,651
-- Transformation: test set 68 | research corpus 2,234
+- Physical Order: test set 58 | research corpus 2,703
+- Mathematical Structure: test set 19 | research corpus 657
+- Mathematical Theophany: test set 631 | research corpus 1,357
+- Quantum Probability: test set 25 | research corpus 188
+- Life And Consciousness: test set 784 | research corpus 7,486
+- Meaning And Logos: test set 46 | research corpus 6,197
+- Moral Response: test set 56 | research corpus 2,548
+- Worship And Community: test set 119 | research corpus 1,675
+- Transformation: test set 68 | research corpus 2,245
 
 Meaning Contexts Under Pressure
 --------------------------------
-- Creation And Order: 653
-- Desire And Longing: 275
+- Creation And Order: 657
+- Desire And Longing: 277
 - Alienation And Lament: 105
 - Communal Practice: 97
-- Transformation And Hope: 82
+- Transformation And Hope: 83
 - Moral Confrontation: 52
 
 Per-Test Findings
@@ -4714,6 +4714,26 @@ Recommendations:
 - Name explicit failure conditions so the pattern can be revised or rejected.
 - Add rival natural, psychological, social, or comparative explanations.
 
+the_influence_of_parthenius_on_the_new_poets_erotika_pathemata_and_the_inward_tu_28c5754724c5.md
+------------------------------------------------------------------------------------------------
+Words: 150
+Meaning confidence: plausible meaning pattern
+Test confidence: needs deeper review but still plausible
+Hold assessment: not enough friction to judge hold
+Pressure signals:
+- Science Guardrail: 2
+- Counterexample Pressure: 1
+- Suffering Without Resolution: 1
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
 the_influence_of_parthenius_on_the_new_poets_erotika_pathemata_and_the_inward_tu_2bd4f9cff33b.md
 ------------------------------------------------------------------------------------------------
 Words: 150
@@ -4957,6 +4977,26 @@ Recommendations:
 the_teaching_and_learning_of_theological_reflection_case_studies_of_practice_f34afa37b1b6.md
 --------------------------------------------------------------------------------------------
 Words: 144
+Meaning confidence: thin meaning signal
+Test confidence: needs deeper review but still plausible
+Hold assessment: not enough friction to judge hold
+Pressure signals:
+- Science Guardrail: 2
+- Counterexample Pressure: 1
+- Suffering Without Resolution: 1
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
+the_theology_of_the_gospels_2bc1a2903c14.md
+-------------------------------------------
+Words: 136
 Meaning confidence: thin meaning signal
 Test confidence: needs deeper review but still plausible
 Hold assessment: not enough friction to judge hold

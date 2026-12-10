@@ -8,46 +8,46 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Theologian documents analyzed: 785
-Total theologian words analyzed: 134,737
+Theologian documents analyzed: 790
+Total theologian words analyzed: 135,467
 
 Era Coverage
 ------------
 - Patristic: 119
 - Medieval: 77
-- Reformation: 80
+- Reformation: 81
 - Modern: 115
 - Contemporary: 38
 
 Concept Coverage
 ----------------
-- Trinity: 643
-- Pneumatology: 465
-- Christology: 369
-- Theodicy And Suffering: 318
+- Trinity: 645
+- Pneumatology: 467
+- Christology: 372
+- Theodicy And Suffering: 320
 - Creation: 218
-- Church And Practice: 182
-- Grace And Transformation: 143
-- Justice And Public Life: 128
+- Church And Practice: 183
+- Grace And Transformation: 144
+- Justice And Public Life: 129
 
 Trinitarian Lens
 ----------------
 Signal: strong Trinitarian signal
-- Father: 4,406
-- Son: 473
-- Holy Spirit: 907
+- Father: 4,431
+- Son: 476
+- Holy Spirit: 911
 
 Layer Comparison
 ----------------
-- Physical Order: theologians 210 | broader corpus 2,700
-- Mathematical Structure: theologians 10 | broader corpus 659
-- Mathematical Theophany: theologians 463 | broader corpus 1,318
-- Quantum Probability: theologians 2 | broader corpus 179
-- Life And Consciousness: theologians 2,036 | broader corpus 7,393
-- Meaning And Logos: theologians 180 | broader corpus 6,135
-- Moral Response: theologians 147 | broader corpus 2,505
-- Worship And Community: theologians 329 | broader corpus 1,651
-- Transformation: theologians 834 | broader corpus 2,234
+- Physical Order: theologians 210 | broader corpus 2,703
+- Mathematical Structure: theologians 10 | broader corpus 657
+- Mathematical Theophany: theologians 463 | broader corpus 1,357
+- Quantum Probability: theologians 2 | broader corpus 188
+- Life And Consciousness: theologians 2,048 | broader corpus 7,486
+- Meaning And Logos: theologians 184 | broader corpus 6,197
+- Moral Response: theologians 147 | broader corpus 2,548
+- Worship And Community: theologians 330 | broader corpus 1,675
+- Transformation: theologians 837 | broader corpus 2,245
 
 Per-Source Findings
 -------------------
@@ -1848,6 +1848,17 @@ Meaning arc:
 conclusion_81d626fae4a7.md
 --------------------------
 Words: 139
+Strongest era signal: Patristic (0)
+Strongest concept signal: Pneumatology (1)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
+confessional_rigidity_in_roman_catholicism_and_protestantism_a_theological_psych_db8e86fadf41.md
+------------------------------------------------------------------------------------------------
+Words: 152
 Strongest era signal: Patristic (0)
 Strongest concept signal: Pneumatology (1)
 Meaning confidence: thin meaning signal
@@ -4078,6 +4089,17 @@ Meaning arc:
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (0)
 
+lifting_up_to_himself_john_calvin_s_doctrine_of_the_trinity_and_its_implications_6e53e94aad74.md
+------------------------------------------------------------------------------------------------
+Words: 143
+Strongest era signal: Reformation (1)
+Strongest concept signal: Trinity (1)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
 list_of_christian_theologians_wikipedia_0b2449d0964e.md
 -------------------------------------------------------
 Words: 218
@@ -4751,6 +4773,17 @@ Meaning arc:
 
 pentecostal_peacefulness_virtue_ethics_and_the_reception_of_theology_in_nepal_14a6175be6bf.md
 ---------------------------------------------------------------------------------------------
+Words: 145
+Strongest era signal: Patristic (0)
+Strongest concept signal: Pneumatology (1)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
+pentecostal_public_theology_engaged_christianity_and_transformed_society_in_euro_ac81d6c3ed9a.md
+------------------------------------------------------------------------------------------------
 Words: 145
 Strongest era signal: Patristic (0)
 Strongest concept signal: Pneumatology (1)
@@ -5453,6 +5486,17 @@ Meaning arc:
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (0)
 
+saint_gregory_the_illuminator_and_canons_of_nicene_ecumenical_council_c1531cee0b23.md
+-------------------------------------------------------------------------------------
+Words: 139
+Strongest era signal: Patristic (0)
+Strongest concept signal: Trinity (1)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
 same_storm_different_boats_a_southern_african_methodist_response_to_socio_econom_7003a9880e53.md
 ------------------------------------------------------------------------------------------------
 Words: 196
@@ -5945,6 +5989,17 @@ Strongest concept signal: Pneumatology (2)
 Meaning confidence: thin meaning signal
 Meaning arc:
 - Opening: Transformation And Hope (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
+systematic_theology_in_the_augustinian_christian_tradition_divine_truth_the_eter_c6da7168ece8.md
+------------------------------------------------------------------------------------------------
+Words: 151
+Strongest era signal: Patristic (0)
+Strongest concept signal: Christology (2)
+Meaning confidence: plausible meaning pattern
+Meaning arc:
+- Opening: Desire And Longing (1)
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (0)
 
