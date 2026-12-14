@@ -1,6 +1,6 @@
 {
   "backend": "knowledge_graph",
-  "edge_count": 38499,
+  "edge_count": 38704,
   "edges": [
     {
       "relation": "belongs_to_lane",
@@ -7909,6 +7909,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_entering_the_prophetic_realm_abd_rabbih_ibn_sulaym_n_al_qaliy_b_d_1968",
+      "target": "lane:research_documents"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_entering_the_prophetic_realm_abd_rabbih_ibn_sulaym_n_al_qaliy_b_d_1968",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_entering_the_prophetic_realm_abd_rabbih_ibn_sulaym_n_al_qaliy_b_d_1968",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_entering_the_prophetic_realm_abd_rabbih_ibn_sulaym_n_al_qaliy_b_d_1968",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_entering_the_prophetic_realm_abd_rabbih_ibn_sulaym_n_al_qaliy_b_d_1968",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:research_documents_auto_imported_cloud_candidates_environmental_awareness_consciousness_about_creation_eaef5a99042d_md",
       "target": "lane:research_documents"
     },
@@ -18249,6 +18274,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_stewarding_innovation_biblical_wisdom_for_technology_business_and_mini",
+      "target": "lane:research_documents"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_stewarding_innovation_biblical_wisdom_for_technology_business_and_mini",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_stewarding_innovation_biblical_wisdom_for_technology_business_and_mini",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_stewarding_innovation_biblical_wisdom_for_technology_business_and_mini",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_stewarding_innovation_biblical_wisdom_for_technology_business_and_mini",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:research_documents_auto_imported_cloud_candidates_stop_the_spread_gossip_covid_19_and_the_theology_of_social_life_86c13a",
       "target": "lane:research_documents"
     },
@@ -20024,6 +20074,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_the_interdisciplinary_turn_in_the_arts_and_humanities_53c5950dcdac_md",
+      "target": "lane:research_documents"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_the_interdisciplinary_turn_in_the_arts_and_humanities_53c5950dcdac_md",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_the_interdisciplinary_turn_in_the_arts_and_humanities_53c5950dcdac_md",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_the_interdisciplinary_turn_in_the_arts_and_humanities_53c5950dcdac_md",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_the_interdisciplinary_turn_in_the_arts_and_humanities_53c5950dcdac_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:research_documents_auto_imported_cloud_candidates_the_interpretation_of_the_lord_s_prayer_q_11_2b_4_in_the_formative_str",
       "target": "lane:research_documents"
     },
@@ -21780,6 +21855,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:research_documents_auto_imported_cloud_candidates_to_gallop_together_to_war_is_simple_to_make_peace_is_complex_indigenou",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_tolerable_faiths_religious_toleration_secularism_and_the_eighteenth_ce",
+      "target": "lane:research_documents"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_tolerable_faiths_religious_toleration_secularism_and_the_eighteenth_ce",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_tolerable_faiths_religious_toleration_secularism_and_the_eighteenth_ce",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_tolerable_faiths_religious_toleration_secularism_and_the_eighteenth_ce",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_tolerable_faiths_religious_toleration_secularism_and_the_eighteenth_ce",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -23155,6 +23255,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:research_documents_auto_imported_cloud_candidates_wine_6984c4de25c9_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_witnessing_a_wounded_world_a_theology_of_ecological_trauma_6deedae0282",
+      "target": "lane:research_documents"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_witnessing_a_wounded_world_a_theology_of_ecological_trauma_6deedae0282",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_witnessing_a_wounded_world_a_theology_of_ecological_trauma_6deedae0282",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_witnessing_a_wounded_world_a_theology_of_ecological_trauma_6deedae0282",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_auto_imported_cloud_candidates_witnessing_a_wounded_world_a_theology_of_ecological_trauma_6deedae0282",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -24336,16 +24461,6 @@
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:research_documents_daily_evaluation_queue_md",
       "target": "rule:pastoral_safety"
-    },
-    {
-      "relation": "satisfies_or_mentions_rule",
-      "source": "doc:research_documents_daily_evaluation_queue_md",
-      "target": "rule:liturgical_grounding"
-    },
-    {
-      "relation": "satisfies_or_mentions_rule",
-      "source": "doc:research_documents_daily_evaluation_queue_md",
-      "target": "rule:promotion_restraint"
     },
     {
       "relation": "satisfies_or_mentions_rule",
@@ -36564,6 +36679,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_artificial_intelligence_or_human_the_use_of_chatgpt_in_the_academic_trans",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_artificial_intelligence_or_human_the_use_of_chatgpt_in_the_academic_trans",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_artificial_intelligence_or_human_the_use_of_chatgpt_in_the_academic_trans",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_artificial_intelligence_or_human_the_use_of_chatgpt_in_the_academic_trans",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_artificial_intelligence_or_human_the_use_of_chatgpt_in_the_academic_trans",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:world_languages_auto_imported_cloud_candidates_asian_american_evangelicals_in_multiracial_church_ministry_52705f63e7eb_m",
       "target": "lane:world_languages"
     },
@@ -40275,6 +40415,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:world_languages_auto_imported_cloud_candidates_grammatical_metaphor_16d565a57c79_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_greek_literature_in_the_christian_east_translations_into_syriac_georgian_",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_greek_literature_in_the_christian_east_translations_into_syriac_georgian_",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_greek_literature_in_the_christian_east_translations_into_syriac_georgian_",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_greek_literature_in_the_christian_east_translations_into_syriac_georgian_",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_greek_literature_in_the_christian_east_translations_into_syriac_georgian_",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -53899,6 +54064,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_integrating_iso_30415_2021_and_sanathana_dharma_a_comparative_exploration_of_di",
+      "target": "lane:all_texts"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_integrating_iso_30415_2021_and_sanathana_dharma_a_comparative_exploration_of_di",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_integrating_iso_30415_2021_and_sanathana_dharma_a_comparative_exploration_of_di",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_integrating_iso_30415_2021_and_sanathana_dharma_a_comparative_exploration_of_di",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_integrating_iso_30415_2021_and_sanathana_dharma_a_comparative_exploration_of_di",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:all_texts_auto_imported_cloud_candidates_introduction_d0f68b7235d4_md",
       "target": "lane:all_texts"
     },
@@ -57024,6 +57214,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_the_cow_s_lament_on_speculation_scepticism_and_silence_in_multispecies_relation",
+      "target": "lane:all_texts"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_the_cow_s_lament_on_speculation_scepticism_and_silence_in_multispecies_relation",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_the_cow_s_lament_on_speculation_scepticism_and_silence_in_multispecies_relation",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_the_cow_s_lament_on_speculation_scepticism_and_silence_in_multispecies_relation",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_the_cow_s_lament_on_speculation_scepticism_and_silence_in_multispecies_relation",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:all_texts_auto_imported_cloud_candidates_the_cross_as_locus_of_the_divine_empathy_54ff63e36f64_md",
       "target": "lane:all_texts"
     },
@@ -57090,6 +57305,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:all_texts_auto_imported_cloud_candidates_the_daode_jing_as_american_scripture_text_tradition_and_translation_4233a54277a",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_the_deeper_structure_of_religious_discourse_in_aristophanes_wealth_plutos_the_e",
+      "target": "lane:all_texts"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_the_deeper_structure_of_religious_discourse_in_aristophanes_wealth_plutos_the_e",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_the_deeper_structure_of_religious_discourse_in_aristophanes_wealth_plutos_the_e",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_the_deeper_structure_of_religious_discourse_in_aristophanes_wealth_plutos_the_e",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:all_texts_auto_imported_cloud_candidates_the_deeper_structure_of_religious_discourse_in_aristophanes_wealth_plutos_the_e",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -60324,6 +60564,36 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:other_religious_texts_auto_imported_cloud_candidates_decolonising_theology_and_reconstructing_religious_identity_in_post",
+      "target": "lane:other_religious_texts"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:other_religious_texts_auto_imported_cloud_candidates_decolonising_theology_and_reconstructing_religious_identity_in_post",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:other_religious_texts_auto_imported_cloud_candidates_decolonising_theology_and_reconstructing_religious_identity_in_post",
+      "target": "rule:discernment"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:other_religious_texts_auto_imported_cloud_candidates_decolonising_theology_and_reconstructing_religious_identity_in_post",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:other_religious_texts_auto_imported_cloud_candidates_decolonising_theology_and_reconstructing_religious_identity_in_post",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:other_religious_texts_auto_imported_cloud_candidates_decolonising_theology_and_reconstructing_religious_identity_in_post",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:other_religious_texts_auto_imported_cloud_candidates_defeating_satan_and_liberating_israel_jesus_and_daniel_s_visions_46",
       "target": "lane:other_religious_texts"
     },
@@ -63800,6 +64070,36 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:other_religious_texts_auto_imported_cloud_candidates_studying_religions_as_narrative_cultures_angel_experience_narrative",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:other_religious_texts_auto_imported_cloud_candidates_sublime_sociality_an_auto_ethnographic_theory_of_chinese_christiani",
+      "target": "lane:other_religious_texts"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:other_religious_texts_auto_imported_cloud_candidates_sublime_sociality_an_auto_ethnographic_theory_of_chinese_christiani",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:other_religious_texts_auto_imported_cloud_candidates_sublime_sociality_an_auto_ethnographic_theory_of_chinese_christiani",
+      "target": "rule:discernment"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:other_religious_texts_auto_imported_cloud_candidates_sublime_sociality_an_auto_ethnographic_theory_of_chinese_christiani",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:other_religious_texts_auto_imported_cloud_candidates_sublime_sociality_an_auto_ethnographic_theory_of_chinese_christiani",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:other_religious_texts_auto_imported_cloud_candidates_sublime_sociality_an_auto_ethnographic_theory_of_chinese_christiani",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -65994,6 +66294,36 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:theologians_auto_imported_cloud_candidates_5_reading_anglophone_arab_enunciations_across_genres_narrative_display_perfor",
+      "target": "lane:theologians"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_5_reading_anglophone_arab_enunciations_across_genres_narrative_display_perfor",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_5_reading_anglophone_arab_enunciations_across_genres_narrative_display_perfor",
+      "target": "rule:discernment"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_5_reading_anglophone_arab_enunciations_across_genres_narrative_display_perfor",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_5_reading_anglophone_arab_enunciations_across_genres_narrative_display_perfor",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_5_reading_anglophone_arab_enunciations_across_genres_narrative_display_perfor",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:theologians_auto_imported_cloud_candidates_5_worship_music_as_aesthetic_domain_of_meaning_and_bonding_the_glocal_context",
       "target": "lane:theologians"
     },
@@ -66265,6 +66595,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:theologians_auto_imported_cloud_candidates_a_design_for_spiritual_formation_during_the_academic_life_of_the_adventist_se",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:theologians_auto_imported_cloud_candidates_a_formal_theological_study_on_trinitarian_salvation_and_divine_adoption_db3d7",
+      "target": "lane:theologians"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_a_formal_theological_study_on_trinitarian_salvation_and_divine_adoption_db3d7",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_a_formal_theological_study_on_trinitarian_salvation_and_divine_adoption_db3d7",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_a_formal_theological_study_on_trinitarian_salvation_and_divine_adoption_db3d7",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_a_formal_theological_study_on_trinitarian_salvation_and_divine_adoption_db3d7",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -67550,6 +67905,36 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:theologians_auto_imported_cloud_candidates_an_everyday_theology_of_suffering_cities_church_734c0321e3db_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:theologians_auto_imported_cloud_candidates_an_oral_hermeneutics_within_the_lay_preaching_context_of_the_nkhoma_synod_of_",
+      "target": "lane:theologians"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_an_oral_hermeneutics_within_the_lay_preaching_context_of_the_nkhoma_synod_of_",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_an_oral_hermeneutics_within_the_lay_preaching_context_of_the_nkhoma_synod_of_",
+      "target": "rule:discernment"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_an_oral_hermeneutics_within_the_lay_preaching_context_of_the_nkhoma_synod_of_",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_an_oral_hermeneutics_within_the_lay_preaching_context_of_the_nkhoma_synod_of_",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_an_oral_hermeneutics_within_the_lay_preaching_context_of_the_nkhoma_synod_of_",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -79479,6 +79864,36 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:theologians_auto_imported_cloud_candidates_reforming_the_revival_internal_theological_reform_in_african_charismatic_chri",
+      "target": "lane:theologians"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_reforming_the_revival_internal_theological_reform_in_african_charismatic_chri",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_reforming_the_revival_internal_theological_reform_in_african_charismatic_chri",
+      "target": "rule:discernment"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_reforming_the_revival_internal_theological_reform_in_african_charismatic_chri",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_reforming_the_revival_internal_theological_reform_in_african_charismatic_chri",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_reforming_the_revival_internal_theological_reform_in_african_charismatic_chri",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:theologians_auto_imported_cloud_candidates_rest_s_vital_place_in_spirituality_and_the_work_of_justice_youtube_89addd17fc",
       "target": "lane:theologians"
     },
@@ -80995,6 +81410,36 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:theologians_auto_imported_cloud_candidates_systematic_theology_in_the_augustinian_christian_tradition_divine_truth_the_e",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:theologians_auto_imported_cloud_candidates_te_mahi_a_te_tarakihi_m_ori_haka_w_hine_and_mormon_thought_a_wha_kaaro_analys",
+      "target": "lane:theologians"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_te_mahi_a_te_tarakihi_m_ori_haka_w_hine_and_mormon_thought_a_wha_kaaro_analys",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_te_mahi_a_te_tarakihi_m_ori_haka_w_hine_and_mormon_thought_a_wha_kaaro_analys",
+      "target": "rule:discernment"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_te_mahi_a_te_tarakihi_m_ori_haka_w_hine_and_mormon_thought_a_wha_kaaro_analys",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_te_mahi_a_te_tarakihi_m_ori_haka_w_hine_and_mormon_thought_a_wha_kaaro_analys",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_te_mahi_a_te_tarakihi_m_ori_haka_w_hine_and_mormon_thought_a_wha_kaaro_analys",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -84149,6 +84594,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:theologians_auto_imported_cloud_candidates_the_salvation_of_the_cosmos_benedict_xvi_s_eschatology_and_its_relevance_for_",
+      "target": "lane:theologians"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_the_salvation_of_the_cosmos_benedict_xvi_s_eschatology_and_its_relevance_for_",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_the_salvation_of_the_cosmos_benedict_xvi_s_eschatology_and_its_relevance_for_",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_the_salvation_of_the_cosmos_benedict_xvi_s_eschatology_and_its_relevance_for_",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_the_salvation_of_the_cosmos_benedict_xvi_s_eschatology_and_its_relevance_for_",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:theologians_auto_imported_cloud_candidates_the_serpentine_strategy_secret_societies_global_governance_and_biblical_proph",
       "target": "lane:theologians"
     },
@@ -87105,6 +87575,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:theologians_auto_imported_cloud_candidates_why_the_trinity_matters_df05959efcc6_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:theologians_auto_imported_cloud_candidates_will_independent_mereological_trinity_monotheism_a_defense_of_the_logical_coh",
+      "target": "lane:theologians"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_will_independent_mereological_trinity_monotheism_a_defense_of_the_logical_coh",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_will_independent_mereological_trinity_monotheism_a_defense_of_the_logical_coh",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_will_independent_mereological_trinity_monotheism_a_defense_of_the_logical_coh",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:theologians_auto_imported_cloud_candidates_will_independent_mereological_trinity_monotheism_a_defense_of_the_logical_coh",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -89264,6 +89759,36 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_christian_social_justice_in_indonesia_the_role_of_the_church_in_addressing",
+      "target": "lane:history_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_christian_social_justice_in_indonesia_the_role_of_the_church_in_addressing",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_christian_social_justice_in_indonesia_the_role_of_the_church_in_addressing",
+      "target": "rule:discernment"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_christian_social_justice_in_indonesia_the_role_of_the_church_in_addressing",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_christian_social_justice_in_indonesia_the_role_of_the_church_in_addressing",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_christian_social_justice_in_indonesia_the_role_of_the_church_in_addressing",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:history_inputs_auto_imported_cloud_candidates_church_planting_in_niger_a_proposal_for_integrating_wesleyan_theology_with",
       "target": "lane:history_inputs"
     },
@@ -91099,6 +91624,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_gaza_and_muslim_political_theology_three_meditations_on_justice_exterminat",
+      "target": "lane:history_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_gaza_and_muslim_political_theology_three_meditations_on_justice_exterminat",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_gaza_and_muslim_political_theology_three_meditations_on_justice_exterminat",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_gaza_and_muslim_political_theology_three_meditations_on_justice_exterminat",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_gaza_and_muslim_political_theology_three_meditations_on_justice_exterminat",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:history_inputs_auto_imported_cloud_candidates_gender_inequality_in_the_church_addressing_patriarchy_within_the_liturgica",
       "target": "lane:history_inputs"
     },
@@ -92895,6 +93445,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:history_inputs_auto_imported_cloud_candidates_memory_history_and_oblivion_in_horrelpoot_by_eben_venter_409773e5980a_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_memory_materiality_and_trauma_revisiting_the_parlour_floor_st_albans_1381_",
+      "target": "lane:history_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_memory_materiality_and_trauma_revisiting_the_parlour_floor_st_albans_1381_",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_memory_materiality_and_trauma_revisiting_the_parlour_floor_st_albans_1381_",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_memory_materiality_and_trauma_revisiting_the_parlour_floor_st_albans_1381_",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_memory_materiality_and_trauma_revisiting_the_parlour_floor_st_albans_1381_",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -95420,6 +95995,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:history_inputs_auto_imported_cloud_candidates_the_demobilization_of_diaspora_history_memory_and_latent_identity_eae68549",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_the_establishment_of_the_catholic_churches_of_the_levant_in_the_ottoman_em",
+      "target": "lane:history_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_the_establishment_of_the_catholic_churches_of_the_levant_in_the_ottoman_em",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_the_establishment_of_the_catholic_churches_of_the_levant_in_the_ottoman_em",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_the_establishment_of_the_catholic_churches_of_the_levant_in_the_ottoman_em",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_the_establishment_of_the_catholic_churches_of_the_levant_in_the_ottoman_em",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -114744,6 +115344,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_a_machiavellian_christian_analyzing_the_political_theology_of_the_prince_",
+      "target": "lane:cultural_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_a_machiavellian_christian_analyzing_the_political_theology_of_the_prince_",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_a_machiavellian_christian_analyzing_the_political_theology_of_the_prince_",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_a_machiavellian_christian_analyzing_the_political_theology_of_the_prince_",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_a_machiavellian_christian_analyzing_the_political_theology_of_the_prince_",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:cultural_inputs_auto_imported_cloud_candidates_a_minority_within_a_minority_lived_meanings_of_cancer_among_arab_young_ad",
       "target": "lane:cultural_inputs"
     },
@@ -119039,6 +119664,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_connecting_human_dignity_non_violence_and_environment_for_healthcare_ethi",
+      "target": "lane:cultural_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_connecting_human_dignity_non_violence_and_environment_for_healthcare_ethi",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_connecting_human_dignity_non_violence_and_environment_for_healthcare_ethi",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_connecting_human_dignity_non_violence_and_environment_for_healthcare_ethi",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_connecting_human_dignity_non_violence_and_environment_for_healthcare_ethi",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:cultural_inputs_auto_imported_cloud_candidates_connecting_the_dots_in_trustworthy_artificial_intelligence_from_ai_princi",
       "target": "lane:cultural_inputs"
     },
@@ -123524,6 +124174,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_fiduciary_duties_and_the_ethics_of_public_apology_3ee52f0a1347_md",
+      "target": "lane:cultural_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_fiduciary_duties_and_the_ethics_of_public_apology_3ee52f0a1347_md",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_fiduciary_duties_and_the_ethics_of_public_apology_3ee52f0a1347_md",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_fiduciary_duties_and_the_ethics_of_public_apology_3ee52f0a1347_md",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_fiduciary_duties_and_the_ethics_of_public_apology_3ee52f0a1347_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:cultural_inputs_auto_imported_cloud_candidates_filial_relationship_mercy_and_limitation_in_th_r_se_of_lisieux_towards_a_",
       "target": "lane:cultural_inputs"
     },
@@ -123869,6 +124544,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_from_border_control_to_border_care_the_political_and_ethical_potential_of",
+      "target": "lane:cultural_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_from_border_control_to_border_care_the_political_and_ethical_potential_of",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_from_border_control_to_border_care_the_political_and_ethical_potential_of",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_from_border_control_to_border_care_the_political_and_ethical_potential_of",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_from_border_control_to_border_care_the_political_and_ethical_potential_of",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:cultural_inputs_auto_imported_cloud_candidates_from_community_engagement_to_lived_experience_leadership_a_systematic_rev",
       "target": "lane:cultural_inputs"
     },
@@ -124730,6 +125430,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:cultural_inputs_auto_imported_cloud_candidates_goodbye_dolly_the_ethics_of_human_cloning_e1ba76645d3a_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_governing_artificial_intelligence_upholding_human_rights_dignity_5d11a046",
+      "target": "lane:cultural_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_governing_artificial_intelligence_upholding_human_rights_dignity_5d11a046",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_governing_artificial_intelligence_upholding_human_rights_dignity_5d11a046",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_governing_artificial_intelligence_upholding_human_rights_dignity_5d11a046",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_governing_artificial_intelligence_upholding_human_rights_dignity_5d11a046",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -127484,6 +128209,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_justice_as_fairness_in_governance_revisiting_john_rawls_in_the_context_of",
+      "target": "lane:cultural_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_justice_as_fairness_in_governance_revisiting_john_rawls_in_the_context_of",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_justice_as_fairness_in_governance_revisiting_john_rawls_in_the_context_of",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_justice_as_fairness_in_governance_revisiting_john_rawls_in_the_context_of",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_justice_as_fairness_in_governance_revisiting_john_rawls_in_the_context_of",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:cultural_inputs_auto_imported_cloud_candidates_justice_as_right_relationship_a_philosophical_and_theological_reflection_",
       "target": "lane:cultural_inputs"
     },
@@ -133395,6 +134145,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:cultural_inputs_auto_imported_cloud_candidates_restorative_justice_and_lived_religion_1c1c336bee9c_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_restorative_justice_what_is_it_and_does_it_work_4c72e8313ad7_md",
+      "target": "lane:cultural_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_restorative_justice_what_is_it_and_does_it_work_4c72e8313ad7_md",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_restorative_justice_what_is_it_and_does_it_work_4c72e8313ad7_md",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_restorative_justice_what_is_it_and_does_it_work_4c72e8313ad7_md",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_restorative_justice_what_is_it_and_does_it_work_4c72e8313ad7_md",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -160624,6 +161399,36 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:human_stories_auto_imported_cloud_candidates_neoorthopraxy_and_brian_d_mclaren_a_postmodern_reconstruction_of_kingdom_of",
+      "target": "lane:human_stories"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:human_stories_auto_imported_cloud_candidates_neoorthopraxy_and_brian_d_mclaren_a_postmodern_reconstruction_of_kingdom_of",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:human_stories_auto_imported_cloud_candidates_neoorthopraxy_and_brian_d_mclaren_a_postmodern_reconstruction_of_kingdom_of",
+      "target": "rule:discernment"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:human_stories_auto_imported_cloud_candidates_neoorthopraxy_and_brian_d_mclaren_a_postmodern_reconstruction_of_kingdom_of",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:human_stories_auto_imported_cloud_candidates_neoorthopraxy_and_brian_d_mclaren_a_postmodern_reconstruction_of_kingdom_of",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:human_stories_auto_imported_cloud_candidates_neoorthopraxy_and_brian_d_mclaren_a_postmodern_reconstruction_of_kingdom_of",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:human_stories_auto_imported_cloud_candidates_nihilism_post_truth_and_the_moral_future_of_planning_da6511138190_md",
       "target": "lane:human_stories"
     },
@@ -164149,6 +164954,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_creation_and_epiphany_theological_symbolism_in_the_creation_narrative_o",
+      "target": "lane:modern_literature"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_creation_and_epiphany_theological_symbolism_in_the_creation_narrative_o",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_creation_and_epiphany_theological_symbolism_in_the_creation_narrative_o",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_creation_and_epiphany_theological_symbolism_in_the_creation_narrative_o",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_creation_and_epiphany_theological_symbolism_in_the_creation_narrative_o",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:modern_literature_auto_imported_cloud_candidates_death_and_the_pearl_maiden_plague_poetry_england_7eba26c89e85_md",
       "target": "lane:modern_literature"
     },
@@ -164769,6 +165599,36 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_grace_confession_and_the_pilgrim_city_the_political_significance_of_st_",
+      "target": "lane:modern_literature"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_grace_confession_and_the_pilgrim_city_the_political_significance_of_st_",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_grace_confession_and_the_pilgrim_city_the_political_significance_of_st_",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_grace_confession_and_the_pilgrim_city_the_political_significance_of_st_",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_grace_confession_and_the_pilgrim_city_the_political_significance_of_st_",
+      "target": "rule:pastoral_safety"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_grace_confession_and_the_pilgrim_city_the_political_significance_of_st_",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:modern_literature_auto_imported_cloud_candidates_grace_within_the_holiness_code_43ea2a4ff7bd_md",
       "target": "lane:modern_literature"
     },
@@ -165894,6 +166754,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_narrative_context_and_conversion_an_application_of_paul_ricoeur_s_theor",
+      "target": "lane:modern_literature"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_narrative_context_and_conversion_an_application_of_paul_ricoeur_s_theor",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_narrative_context_and_conversion_an_application_of_paul_ricoeur_s_theor",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_narrative_context_and_conversion_an_application_of_paul_ricoeur_s_theor",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_narrative_context_and_conversion_an_application_of_paul_ricoeur_s_theor",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:modern_literature_auto_imported_cloud_candidates_narrative_imagination_and_criticism_baffa7903ea8_md",
       "target": "lane:modern_literature"
     },
@@ -165990,6 +166875,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:modern_literature_auto_imported_cloud_candidates_narratives_of_exchange_in_early_modern_london_1580_1600_fa33bbe83e4c_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_narratives_of_hope_a_philosophical_study_of_moral_conversion_5f79c0ecf8",
+      "target": "lane:modern_literature"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_narratives_of_hope_a_philosophical_study_of_moral_conversion_5f79c0ecf8",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_narratives_of_hope_a_philosophical_study_of_moral_conversion_5f79c0ecf8",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_narratives_of_hope_a_philosophical_study_of_moral_conversion_5f79c0ecf8",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_narratives_of_hope_a_philosophical_study_of_moral_conversion_5f79c0ecf8",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -168850,6 +169760,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:modern_literature_auto_imported_cloud_candidates_the_spiritual_experience_index_revision_and_reformulation_073ec20e7ed7_",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_the_spiritual_pursuit_in_lin_yutang_s_literary_works_a_cross_cultural_i",
+      "target": "lane:modern_literature"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_the_spiritual_pursuit_in_lin_yutang_s_literary_works_a_cross_cultural_i",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_the_spiritual_pursuit_in_lin_yutang_s_literary_works_a_cross_cultural_i",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_the_spiritual_pursuit_in_lin_yutang_s_literary_works_a_cross_cultural_i",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_the_spiritual_pursuit_in_lin_yutang_s_literary_works_a_cross_cultural_i",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -174815,6 +175750,36 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:deep_sources_auto_imported_cloud_candidates_introduction_to_quantum_mechanics_and_the_quantum_classical_transition_7d1c1",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:deep_sources_auto_imported_cloud_candidates_introduction_to_the_philosophy_of_physics_volume_2_of_the_north_holland_seri",
+      "target": "lane:deep_sources"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:deep_sources_auto_imported_cloud_candidates_introduction_to_the_philosophy_of_physics_volume_2_of_the_north_holland_seri",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:deep_sources_auto_imported_cloud_candidates_introduction_to_the_philosophy_of_physics_volume_2_of_the_north_holland_seri",
+      "target": "rule:discernment"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:deep_sources_auto_imported_cloud_candidates_introduction_to_the_philosophy_of_physics_volume_2_of_the_north_holland_seri",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:deep_sources_auto_imported_cloud_candidates_introduction_to_the_philosophy_of_physics_volume_2_of_the_north_holland_seri",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:deep_sources_auto_imported_cloud_candidates_introduction_to_the_philosophy_of_physics_volume_2_of_the_north_holland_seri",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -184039,6 +185004,36 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:pattern_tests_auto_imported_cloud_candidates_a_theological_perspective_on_the_holistic_needs_of_emeritus_pastors_of_the_",
+      "target": "lane:pattern_tests"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:pattern_tests_auto_imported_cloud_candidates_a_theological_perspective_on_the_holistic_needs_of_emeritus_pastors_of_the_",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:pattern_tests_auto_imported_cloud_candidates_a_theological_perspective_on_the_holistic_needs_of_emeritus_pastors_of_the_",
+      "target": "rule:discernment"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:pattern_tests_auto_imported_cloud_candidates_a_theological_perspective_on_the_holistic_needs_of_emeritus_pastors_of_the_",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:pattern_tests_auto_imported_cloud_candidates_a_theological_perspective_on_the_holistic_needs_of_emeritus_pastors_of_the_",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:pattern_tests_auto_imported_cloud_candidates_a_theological_perspective_on_the_holistic_needs_of_emeritus_pastors_of_the_",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:pattern_tests_auto_imported_cloud_candidates_a_vast_practical_embarrassment_john_w_nevin_the_mercersburg_theology_and_th",
       "target": "lane:pattern_tests"
     },
@@ -190415,6 +191410,36 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:pattern_tests_auto_imported_cloud_candidates_theodicies_on_trial_73e0a2dde826_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:pattern_tests_auto_imported_cloud_candidates_theological_response_to_insurgency_in_nigeria_4d86f64651c3_md",
+      "target": "lane:pattern_tests"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:pattern_tests_auto_imported_cloud_candidates_theological_response_to_insurgency_in_nigeria_4d86f64651c3_md",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:pattern_tests_auto_imported_cloud_candidates_theological_response_to_insurgency_in_nigeria_4d86f64651c3_md",
+      "target": "rule:discernment"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:pattern_tests_auto_imported_cloud_candidates_theological_response_to_insurgency_in_nigeria_4d86f64651c3_md",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:pattern_tests_auto_imported_cloud_candidates_theological_response_to_insurgency_in_nigeria_4d86f64651c3_md",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:pattern_tests_auto_imported_cloud_candidates_theological_response_to_insurgency_in_nigeria_4d86f64651c3_md",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -192499,7 +193524,7 @@
     }
   ],
   "graph_policy": "edges support retrieval and review routing; they do not prove theological claims",
-  "node_count": 6490,
+  "node_count": 6529,
   "nodes": [
     {
       "id": "lane:research_documents",
@@ -195583,6 +196608,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "research_documents/auto_imported_cloud_candidates/enrique_dussel_and_liberation_theology_cd1bb05694a6.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:research_documents_auto_imported_cloud_candidates_entering_the_prophetic_realm_abd_rabbih_ibn_sulaym_n_al_qaliy_b_d_1968",
+      "label": "Entering the Prophetic Realm: \u02bfAbd Rabbih\u012b ibn Sulaym\u0101n al-Qaliy\u016bb\u012b (d. 1968) on the Nature of Mediation (tawassul)",
+      "lane": "research_documents",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "research_documents/auto_imported_cloud_candidates/entering_the_prophetic_realm_abd_rabbih_ibn_sulaym_n_al_qaliy_b_d_1968_on_the_na_c53d710708f2.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -199625,6 +200661,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:research_documents_auto_imported_cloud_candidates_stewarding_innovation_biblical_wisdom_for_technology_business_and_mini",
+      "label": "STEWARDING INNOVATION: Biblical Wisdom for Technology, Business, and Ministry in a Digital Age",
+      "lane": "research_documents",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "research_documents/auto_imported_cloud_candidates/stewarding_innovation_biblical_wisdom_for_technology_business_and_ministry_in_a_58d296ead3fb.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:research_documents_auto_imported_cloud_candidates_stop_the_spread_gossip_covid_19_and_the_theology_of_social_life_86c13a",
       "label": "Stop the Spread: Gossip, COVID-19, and the Theology of Social Life",
       "lane": "research_documents",
@@ -200313,6 +201360,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "research_documents/auto_imported_cloud_candidates/the_infinite_undulations_of_the_snake_capitalism_desire_and_the_state_form_5e1ac60c786c.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:research_documents_auto_imported_cloud_candidates_the_interdisciplinary_turn_in_the_arts_and_humanities_53c5950dcdac_md",
+      "label": "The Interdisciplinary Turn in the Arts and Humanities.",
+      "lane": "research_documents",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "research_documents/auto_imported_cloud_candidates/the_interdisciplinary_turn_in_the_arts_and_humanities_53c5950dcdac.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -201011,6 +202069,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:research_documents_auto_imported_cloud_candidates_tolerable_faiths_religious_toleration_secularism_and_the_eighteenth_ce",
+      "label": "Tolerable faiths: religious toleration, secularism, and the eighteenth-century British novel",
+      "lane": "research_documents",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "research_documents/auto_imported_cloud_candidates/tolerable_faiths_religious_toleration_secularism_and_the_eighteenth_century_brit_58dac70e40fb.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:research_documents_auto_imported_cloud_candidates_toward_a_shared_global_ethic_among_the_abrahamic_religions_a_comparati",
       "label": "TOWARD A SHARED GLOBAL ETHIC AMONG THE ABRAHAMIC RELIGIONS: A COMPARATIVE STUDY IN LIGHT OF THE ISLAMIC PERSPECTIVE",
       "lane": "research_documents",
@@ -201556,6 +202625,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "research_documents/auto_imported_cloud_candidates/wine_6984c4de25c9.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:research_documents_auto_imported_cloud_candidates_witnessing_a_wounded_world_a_theology_of_ecological_trauma_6deedae0282",
+      "label": "Witnessing a Wounded World: A Theology of Ecological Trauma",
+      "lane": "research_documents",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "research_documents/auto_imported_cloud_candidates/witnessing_a_wounded_world_a_theology_of_ecological_trauma_6deedae0282c.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -206236,6 +207316,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_artificial_intelligence_or_human_the_use_of_chatgpt_in_the_academic_trans",
+      "label": "Artificial Intelligence or Human: The Use of ChatGPT in the Academic Translation for Religious Texts",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/artificial_intelligence_or_human_the_use_of_chatgpt_in_the_academic_translation_14f312bb5654.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:world_languages_auto_imported_cloud_candidates_asian_american_evangelicals_in_multiracial_church_ministry_52705f63e7eb_m",
       "label": "Asian American Evangelicals in Multiracial Church Ministry",
       "lane": "world_languages",
@@ -207661,6 +208752,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "world_languages/auto_imported_cloud_candidates/grammatical_metaphor_16d565a57c79.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_greek_literature_in_the_christian_east_translations_into_syriac_georgian_",
+      "label": "Greek Literature in the Christian East: Translations into Syriac, Georgian, and Armenian",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/greek_literature_in_the_christian_east_translations_into_syriac_georgian_and_arm_9f65d43ea7c8.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -212979,6 +214081,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:all_texts_auto_imported_cloud_candidates_integrating_iso_30415_2021_and_sanathana_dharma_a_comparative_exploration_of_di",
+      "label": "Integrating ISO 30415:2021 and Sanathana Dharma: A Comparative Exploration of Diversity and Inclusion Through Ancient Indian Wisdom",
+      "lane": "all_texts",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "all_texts/auto_imported_cloud_candidates/integrating_iso_30415_2021_and_sanathana_dharma_a_comparative_exploration_of_div_62ad844c1116.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:all_texts_auto_imported_cloud_candidates_introduction_d0f68b7235d4_md",
       "label": "Introduction",
       "lane": "all_texts",
@@ -214200,6 +215313,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:all_texts_auto_imported_cloud_candidates_the_cow_s_lament_on_speculation_scepticism_and_silence_in_multispecies_relation",
+      "label": "The cow's lament: on speculation, scepticism, and silence in multispecies relations",
+      "lane": "all_texts",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "all_texts/auto_imported_cloud_candidates/the_cow_s_lament_on_speculation_scepticism_and_silence_in_multispecies_relations_6b8d8907c1a6.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:all_texts_auto_imported_cloud_candidates_the_cross_as_locus_of_the_divine_empathy_54ff63e36f64_md",
       "label": "The Cross as Locus of the Divine Empathy",
       "lane": "all_texts",
@@ -214217,6 +215341,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "all_texts/auto_imported_cloud_candidates/the_daode_jing_as_american_scripture_text_tradition_and_translation_4233a54277a1.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:all_texts_auto_imported_cloud_candidates_the_deeper_structure_of_religious_discourse_in_aristophanes_wealth_plutos_the_e",
+      "label": "The Deeper Structure of Religious Discourse in Aristophanes\u2019 Wealth: Plutos, the Eiresione, Metaphor, and the Reevaluation of the Vegetation Paradigm",
+      "lane": "all_texts",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "all_texts/auto_imported_cloud_candidates/the_deeper_structure_of_religious_discourse_in_aristophanes_wealth_plutos_the_ei_eefd30341ace.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -215328,6 +216463,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "other_religious_texts/auto_imported_cloud_candidates/debating_otherness_with_richard_kearney_perspectives_from_south_africa_758689c9ef89.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:other_religious_texts_auto_imported_cloud_candidates_decolonising_theology_and_reconstructing_religious_identity_in_post",
+      "label": "DECOLONISING THEOLOGY AND RECONSTRUCTING RELIGIOUS IDENTITY IN POSTCOLONIALNIGERIA: AN INTERDISCIPLINARY STUDY OF HISTORY AND RELIGION",
+      "lane": "other_religious_texts",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "other_religious_texts/auto_imported_cloud_candidates/decolonising_theology_and_reconstructing_religious_identity_in_postcolonialniger_8e14ee30c6a1.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -216510,6 +217656,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:other_religious_texts_auto_imported_cloud_candidates_sublime_sociality_an_auto_ethnographic_theory_of_chinese_christiani",
+      "label": "Sublime Sociality: An (Auto)Ethnographic Theory of Chinese Christianity",
+      "lane": "other_religious_texts",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "other_religious_texts/auto_imported_cloud_candidates/sublime_sociality_an_auto_ethnographic_theory_of_chinese_christianity_5b4f6380b081.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:other_religious_texts_auto_imported_cloud_candidates_teaching_african_american_religious_pluralism_4e662d9829e0_md",
       "label": "Teaching African American Religious Pluralism",
       "lane": "other_religious_texts",
@@ -217236,6 +218393,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:theologians_auto_imported_cloud_candidates_5_reading_anglophone_arab_enunciations_across_genres_narrative_display_perfor",
+      "label": "5. Reading Anglophone Arab Enunciations Across Genres: Narrative Display, Performative Evidence, and the Parafiction of Theory",
+      "lane": "theologians",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "theologians/auto_imported_cloud_candidates/5_reading_anglophone_arab_enunciations_across_genres_narrative_display_performat_5ad459359458.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:theologians_auto_imported_cloud_candidates_5_worship_music_as_aesthetic_domain_of_meaning_and_bonding_the_glocal_context",
       "label": "5 Worship Music as Aesthetic Domain of Meaning and Bonding: The Glocal Context of a Dutch Pentecostal Church",
       "lane": "theologians",
@@ -217341,6 +218509,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "theologians/auto_imported_cloud_candidates/a_design_for_spiritual_formation_during_the_academic_life_of_the_adventist_semin_f828dfe514d6.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:theologians_auto_imported_cloud_candidates_a_formal_theological_study_on_trinitarian_salvation_and_divine_adoption_db3d7",
+      "label": "A Formal Theological Study on Trinitarian Salvation and Divine Adoption",
+      "lane": "theologians",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "theologians/auto_imported_cloud_candidates/a_formal_theological_study_on_trinitarian_salvation_and_divine_adoption_db3d78ce2b65.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -217792,6 +218971,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "theologians/auto_imported_cloud_candidates/an_everyday_theology_of_suffering_cities_church_734c0321e3db.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:theologians_auto_imported_cloud_candidates_an_oral_hermeneutics_within_the_lay_preaching_context_of_the_nkhoma_synod_of_",
+      "label": "An oral hermeneutics within the lay preaching context of the Nkhoma Synod of the church of Central Africa Presbyterian (CCAP) : a critical evaluation",
+      "lane": "theologians",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "theologians/auto_imported_cloud_candidates/an_oral_hermeneutics_within_the_lay_preaching_context_of_the_nkhoma_synod_of_the_ff26c472c585.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -222439,6 +223629,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:theologians_auto_imported_cloud_candidates_reforming_the_revival_internal_theological_reform_in_african_charismatic_chri",
+      "label": "Reforming the Revival? Internal Theological Reform in African Charismatic Christianity",
+      "lane": "theologians",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "theologians/auto_imported_cloud_candidates/reforming_the_revival_internal_theological_reform_in_african_charismatic_christi_4fa8f3935247.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:theologians_auto_imported_cloud_candidates_rest_s_vital_place_in_spirituality_and_the_work_of_justice_youtube_89addd17fc",
       "label": "Rest's Vital Place in Spirituality and the Work of Justice - YouTube",
       "lane": "theologians",
@@ -223017,6 +224218,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "theologians/auto_imported_cloud_candidates/systematic_theology_in_the_augustinian_christian_tradition_divine_truth_the_eter_c6da7168ece8.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:theologians_auto_imported_cloud_candidates_te_mahi_a_te_tarakihi_m_ori_haka_w_hine_and_mormon_thought_a_wha_kaaro_analys",
+      "label": "Te Mahi a te Tarakihi: M\u0101ori Haka W\u0101hine and Mormon Thought \u2013 A Wha-kaaro Analysis of Indigenous Women\u2019s Sexuality and Mana W\u0101hine",
+      "lane": "theologians",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "theologians/auto_imported_cloud_candidates/te_mahi_a_te_tarakihi_m_ori_haka_w_hine_and_mormon_thought_a_wha_kaaro_analysis_6ebbaf8eb147.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -224232,6 +225444,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:theologians_auto_imported_cloud_candidates_the_salvation_of_the_cosmos_benedict_xvi_s_eschatology_and_its_relevance_for_",
+      "label": "The Salvation of the Cosmos: Benedict XVI's Eschatology and its Relevance for the Current Ecological Crisis",
+      "lane": "theologians",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "theologians/auto_imported_cloud_candidates/the_salvation_of_the_cosmos_benedict_xvi_s_eschatology_and_its_relevance_for_the_63e924b7df2c.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:theologians_auto_imported_cloud_candidates_the_serpentine_strategy_secret_societies_global_governance_and_biblical_proph",
       "label": "THE SERPENTINE STRATEGY: Secret Societies, Global Governance, and Biblical Prophecy in the Last Days",
       "lane": "theologians",
@@ -225398,6 +226621,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:theologians_auto_imported_cloud_candidates_will_independent_mereological_trinity_monotheism_a_defense_of_the_logical_coh",
+      "label": "Will-Independent Mereological Trinity Monotheism: A Defense of the Logical Coherence of, A Priori Motivation for, and a Particular Model Concerning the Doctrine of the Trinity",
+      "lane": "theologians",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "theologians/auto_imported_cloud_candidates/will_independent_mereological_trinity_monotheism_a_defense_of_the_logical_cohere_f37e0f90210d.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:theologians_auto_imported_cloud_candidates_will_you_not_revive_us_again_psalm_85_6_an_evaluation_of_revival_in_the_conte",
       "label": "Will You Not Revive Us Again? (Psalm 85:6): An Evaluation of Revival In The Context Of Evangelical-Pentecostal Movements.",
       "lane": "theologians",
@@ -226135,6 +227369,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:history_inputs_auto_imported_cloud_candidates_christian_social_justice_in_indonesia_the_role_of_the_church_in_addressing",
+      "label": "Christian Social Justice in Indonesia: The Role of the Church in Addressing Inequality and Environmental Injustice",
+      "lane": "history_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "history_inputs/auto_imported_cloud_candidates/christian_social_justice_in_indonesia_the_role_of_the_church_in_addressing_inequ_07526ff0e113.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:history_inputs_auto_imported_cloud_candidates_church_planting_in_niger_a_proposal_for_integrating_wesleyan_theology_with",
       "label": "Church Planting in Niger: A Proposal for Integrating Wesleyan Theology with Church Planting Movements",
       "lane": "history_inputs",
@@ -226850,6 +228095,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:history_inputs_auto_imported_cloud_candidates_gaza_and_muslim_political_theology_three_meditations_on_justice_exterminat",
+      "label": "Gaza and Muslim Political Theology: Three Meditations on Justice, Extermination, and the Humanitarian Order",
+      "lane": "history_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "history_inputs/auto_imported_cloud_candidates/gaza_and_muslim_political_theology_three_meditations_on_justice_extermination_an_61ca4db7726e.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:history_inputs_auto_imported_cloud_candidates_gender_inequality_in_the_church_addressing_patriarchy_within_the_liturgica",
       "label": "Gender Inequality in the Church: Addressing Patriarchy within the Liturgical Spaces in the Johane Masowe Chishanu Church in South Africa",
       "lane": "history_inputs",
@@ -227549,6 +228805,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "history_inputs/auto_imported_cloud_candidates/memory_history_and_oblivion_in_horrelpoot_by_eben_venter_409773e5980a.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:history_inputs_auto_imported_cloud_candidates_memory_materiality_and_trauma_revisiting_the_parlour_floor_st_albans_1381_",
+      "label": "Memory, materiality, and trauma: revisiting the parlour floor, St. Albans, 1381",
+      "lane": "history_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "history_inputs/auto_imported_cloud_candidates/memory_materiality_and_trauma_revisiting_the_parlour_floor_st_albans_1381_819493faf621.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -228528,6 +229795,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "history_inputs/auto_imported_cloud_candidates/the_demobilization_of_diaspora_history_memory_and_latent_identity_eae68549a131.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:history_inputs_auto_imported_cloud_candidates_the_establishment_of_the_catholic_churches_of_the_levant_in_the_ottoman_em",
+      "label": "The Establishment of the Catholic Churches of the Levant in The Ottoman Empire",
+      "lane": "history_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "history_inputs/auto_imported_cloud_candidates/the_establishment_of_the_catholic_churches_of_the_levant_in_the_ottoman_empire_384e9c6aa46e.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -235463,6 +236741,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:cultural_inputs_auto_imported_cloud_candidates_a_machiavellian_christian_analyzing_the_political_theology_of_the_prince_",
+      "label": "A Machiavellian Christian: Analyzing the Political Theology of 'The Prince'",
+      "lane": "cultural_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "cultural_inputs/auto_imported_cloud_candidates/a_machiavellian_christian_analyzing_the_political_theology_of_the_prince_9962596085ff.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:cultural_inputs_auto_imported_cloud_candidates_a_minority_within_a_minority_lived_meanings_of_cancer_among_arab_young_ad",
       "label": "A Minority Within a Minority: Lived Meanings of Cancer Among Arab Young Adults in East Jerusalem.",
       "lane": "cultural_inputs",
@@ -237053,6 +238342,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "cultural_inputs/auto_imported_cloud_candidates/confraternity_and_community_negotiating_ethnicity_gender_and_place_in_colonial_t_2b6b84443890.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:cultural_inputs_auto_imported_cloud_candidates_connecting_human_dignity_non_violence_and_environment_for_healthcare_ethi",
+      "label": "Connecting Human Dignity, Non-Violence, and Environment for Healthcare Ethics in Nigeria",
+      "lane": "cultural_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "cultural_inputs/auto_imported_cloud_candidates/connecting_human_dignity_non_violence_and_environment_for_healthcare_ethics_in_n_5e94d7918a80.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -238752,6 +240052,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:cultural_inputs_auto_imported_cloud_candidates_fiduciary_duties_and_the_ethics_of_public_apology_3ee52f0a1347_md",
+      "label": "Fiduciary Duties and the Ethics of Public Apology",
+      "lane": "cultural_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "cultural_inputs/auto_imported_cloud_candidates/fiduciary_duties_and_the_ethics_of_public_apology_3ee52f0a1347.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:cultural_inputs_auto_imported_cloud_candidates_filial_relationship_mercy_and_limitation_in_th_r_se_of_lisieux_towards_a_",
       "label": "Filial Relationship, Mercy and limitation in Th\u00e9r\u00e8se of Lisieux: Towards a Th\u00e9r\u00e8sian Theological Anthropology and its Implications",
       "lane": "cultural_inputs",
@@ -238879,6 +240190,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "cultural_inputs/auto_imported_cloud_candidates/from_babel_to_ai_technology_human_dignity_and_theological_ethics_philosophy_of_r_932cbfc6c3f7.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:cultural_inputs_auto_imported_cloud_candidates_from_border_control_to_border_care_the_political_and_ethical_potential_of",
+      "label": "From Border Control to Border Care: The Political and Ethical Potential of Surveillance.",
+      "lane": "cultural_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "cultural_inputs/auto_imported_cloud_candidates/from_border_control_to_border_care_the_political_and_ethical_potential_of_survei_593c31403ff7.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -239209,6 +240531,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "cultural_inputs/auto_imported_cloud_candidates/goodbye_dolly_the_ethics_of_human_cloning_e1ba76645d3a.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:cultural_inputs_auto_imported_cloud_candidates_governing_artificial_intelligence_upholding_human_rights_dignity_5d11a046",
+      "label": "Governing Artificial Intelligence: Upholding Human Rights & Dignity",
+      "lane": "cultural_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "cultural_inputs/auto_imported_cloud_candidates/governing_artificial_intelligence_upholding_human_rights_dignity_5d11a046179c.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -240276,6 +241609,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "cultural_inputs/auto_imported_cloud_candidates/justice_and_poverty_as_challenges_for_the_christian_churches_with_a_case_study_o_1b7725f1fa66.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:cultural_inputs_auto_imported_cloud_candidates_justice_as_fairness_in_governance_revisiting_john_rawls_in_the_context_of",
+      "label": "Justice as fairness in governance: Revisiting John Rawls in the context of public policy and administrative ethics",
+      "lane": "cultural_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "cultural_inputs/auto_imported_cloud_candidates/justice_as_fairness_in_governance_revisiting_john_rawls_in_the_context_of_public_9722d6ceeaca.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -242575,6 +243919,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "cultural_inputs/auto_imported_cloud_candidates/restorative_justice_and_lived_religion_1c1c336bee9c.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:cultural_inputs_auto_imported_cloud_candidates_restorative_justice_what_is_it_and_does_it_work_4c72e8313ad7_md",
+      "label": "Restorative Justice: What Is It and Does It Work?",
+      "lane": "cultural_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "cultural_inputs/auto_imported_cloud_candidates/restorative_justice_what_is_it_and_does_it_work_4c72e8313ad7.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -252711,6 +254066,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:human_stories_auto_imported_cloud_candidates_neoorthopraxy_and_brian_d_mclaren_a_postmodern_reconstruction_of_kingdom_of",
+      "label": "Neoorthopraxy and Brian D. McLaren: A Postmodern Reconstruction of Kingdom of God Theology",
+      "lane": "human_stories",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "human_stories/auto_imported_cloud_candidates/neoorthopraxy_and_brian_d_mclaren_a_postmodern_reconstruction_of_kingdom_of_god_c0279539614a.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:human_stories_auto_imported_cloud_candidates_nihilism_post_truth_and_the_moral_future_of_planning_da6511138190_md",
       "label": "Nihilism, Post-Truth and the Moral Future of Planning",
       "lane": "human_stories",
@@ -253954,6 +255320,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:modern_literature_auto_imported_cloud_candidates_creation_and_epiphany_theological_symbolism_in_the_creation_narrative_o",
+      "label": "Creation and Epiphany? Theological Symbolism in the Creation Narrative of On the Origin of the World (NHC II 5)",
+      "lane": "modern_literature",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "modern_literature/auto_imported_cloud_candidates/creation_and_epiphany_theological_symbolism_in_the_creation_narrative_of_on_the_37aa9b972dae.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:modern_literature_auto_imported_cloud_candidates_death_and_the_pearl_maiden_plague_poetry_england_7eba26c89e85_md",
       "label": "Death and the Pearl Maiden: Plague, Poetry, England",
       "lane": "modern_literature",
@@ -254202,6 +255579,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "modern_literature/auto_imported_cloud_candidates/from_sacred_to_secular_memoir_of_a_midlife_transition_toward_spiritual_freedom_307c92ed92b3.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:modern_literature_auto_imported_cloud_candidates_grace_confession_and_the_pilgrim_city_the_political_significance_of_st_",
+      "label": "Grace, confession, and the Pilgrim City : the political significance of St. Augustine of Hippo's creation narratives",
+      "lane": "modern_literature",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "modern_literature/auto_imported_cloud_candidates/grace_confession_and_the_pilgrim_city_the_political_significance_of_st_augustine_2fa226b30171.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -254614,6 +256002,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:modern_literature_auto_imported_cloud_candidates_narrative_context_and_conversion_an_application_of_paul_ricoeur_s_theor",
+      "label": "Narrative, Context, and Conversion: An Application of Paul Ricoeur's Theory of Narrative to the New Catholic Evangelization in the Postconciliar United States",
+      "lane": "modern_literature",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "modern_literature/auto_imported_cloud_candidates/narrative_context_and_conversion_an_application_of_paul_ricoeur_s_theory_of_narr_568e94c93c79.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:modern_literature_auto_imported_cloud_candidates_narrative_imagination_and_criticism_baffa7903ea8_md",
       "label": "Narrative, Imagination, and Criticism",
       "lane": "modern_literature",
@@ -254653,6 +256052,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "modern_literature/auto_imported_cloud_candidates/narratives_of_exchange_in_early_modern_london_1580_1600_fa33bbe83e4c.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:modern_literature_auto_imported_cloud_candidates_narratives_of_hope_a_philosophical_study_of_moral_conversion_5f79c0ecf8",
+      "label": "Narratives of Hope: A Philosophical Study of Moral Conversion",
+      "lane": "modern_literature",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "modern_literature/auto_imported_cloud_candidates/narratives_of_hope_a_philosophical_study_of_moral_conversion_5f79c0ecf88d.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -255764,6 +257174,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "modern_literature/auto_imported_cloud_candidates/the_spiritual_experience_index_revision_and_reformulation_073ec20e7ed7.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:modern_literature_auto_imported_cloud_candidates_the_spiritual_pursuit_in_lin_yutang_s_literary_works_a_cross_cultural_i",
+      "label": "The Spiritual Pursuit in Lin Yutang\u2019s Literary Works: A Cross-Cultural Interpretation and Empirical Study in the Context of Christian New Evangelization",
+      "lane": "modern_literature",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "modern_literature/auto_imported_cloud_candidates/the_spiritual_pursuit_in_lin_yutang_s_literary_works_a_cross_cultural_interpreta_0748572a58d9.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -257821,6 +259242,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "deep_sources/auto_imported_cloud_candidates/introduction_to_quantum_mechanics_and_the_quantum_classical_transition_7d1c19e5631f.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:deep_sources_auto_imported_cloud_candidates_introduction_to_the_philosophy_of_physics_volume_2_of_the_north_holland_seri",
+      "label": "Introduction to The Philosophy of Physics: Volume 2 of the North-Holland series, the Handbook of the Philosophy of Science",
+      "lane": "deep_sources",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "deep_sources/auto_imported_cloud_candidates/introduction_to_the_philosophy_of_physics_volume_2_of_the_north_holland_series_t_a1ea4d410c43.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -260928,6 +262360,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:pattern_tests_auto_imported_cloud_candidates_a_theological_perspective_on_the_holistic_needs_of_emeritus_pastors_of_the_",
+      "label": "A theological perspective on the holistic needs of emeritus pastors of the Apostolic Faith Mission of SA",
+      "lane": "pattern_tests",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "pattern_tests/auto_imported_cloud_candidates/a_theological_perspective_on_the_holistic_needs_of_emeritus_pastors_of_the_apost_66f95e02056a.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:pattern_tests_auto_imported_cloud_candidates_a_vast_practical_embarrassment_john_w_nevin_the_mercersburg_theology_and_th",
       "label": "A 'Vast practical embarrassment': John W. Nevin, the Mercersburg theology, and the Church question",
       "lane": "pattern_tests",
@@ -263002,6 +264445,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "pattern_tests/auto_imported_cloud_candidates/theodicies_on_trial_73e0a2dde826.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:pattern_tests_auto_imported_cloud_candidates_theological_response_to_insurgency_in_nigeria_4d86f64651c3_md",
+      "label": "Theological response to insurgency in Nigeria",
+      "lane": "pattern_tests",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "pattern_tests/auto_imported_cloud_candidates/theological_response_to_insurgency_in_nigeria_4d86f64651c3.md",
       "review_note_count": 1,
       "type": "document"
     },

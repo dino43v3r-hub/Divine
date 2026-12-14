@@ -10,9 +10,9 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Music-note files analyzed: 319
-Note/chord events analyzed: 588
-Individual notes analyzed: 622
+Music-note files analyzed: 320
+Note/chord events analyzed: 589
+Individual notes analyzed: 623
 Intervals analyzed: 323
 Consonance ratio: 80.19%
 Tension ratio: 19.81%
@@ -42,13 +42,13 @@ Science And Math Relationships
 Trinitarian Lens
 ----------------
 Signal: partial Trinitarian signal
-- Father: 1,614
+- Father: 1,619
 - Son: 4
 - Holy Spirit: 0
 
 Meaning Guardrails
 ------------------
-- Desire And Longing: 351
+- Desire And Longing: 352
 - Creation And Order: 86
 - Communal Practice: 19
 - Transformation And Hope: 15
@@ -56,23 +56,23 @@ Meaning Guardrails
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: music notes 323 | religious/science corpus 2,703
-- Mathematical Structure: music notes 522 | religious/science corpus 657
-- Mathematical Theophany: music notes 0 | religious/science corpus 1,357
-- Quantum Probability: music notes 0 | religious/science corpus 188
-- Life And Consciousness: music notes 0 | religious/science corpus 7,486
-- Meaning And Logos: music notes 186 | religious/science corpus 6,197
-- Moral Response: music notes 0 | religious/science corpus 2,548
-- Worship And Community: music notes 16 | religious/science corpus 1,675
-- Transformation: music notes 64 | religious/science corpus 2,245
+- Physical Order: music notes 323 | religious/science corpus 2,706
+- Mathematical Structure: music notes 522 | religious/science corpus 659
+- Mathematical Theophany: music notes 0 | religious/science corpus 1,321
+- Quantum Probability: music notes 0 | religious/science corpus 175
+- Life And Consciousness: music notes 0 | religious/science corpus 7,473
+- Meaning And Logos: music notes 186 | religious/science corpus 6,188
+- Moral Response: music notes 0 | religious/science corpus 2,533
+- Worship And Community: music notes 16 | religious/science corpus 1,670
+- Transformation: music notes 64 | religious/science corpus 2,236
 
 Relevant Research Domains
 -------------------------
-- Philosophy Of Mathematics: corpus signal 570
-- Physics And Quantum Mechanics: corpus signal 1,459
-- Philosophy Of Science: corpus signal 2,884
-- Cognitive Science: corpus signal 1,065
-- Anthropology And Psychology Of Worship: corpus signal 880
+- Philosophy Of Mathematics: corpus signal 573
+- Physics And Quantum Mechanics: corpus signal 1,443
+- Philosophy Of Science: corpus signal 2,886
+- Cognitive Science: corpus signal 1,071
+- Anthropology And Psychology Of Worship: corpus signal 899
 
 Per-Composition Findings
 ------------------------
@@ -7062,6 +7062,27 @@ Practical theology applications:
 
 unleashing_music_s_hidden_blueprint_an_analysis_of_mathematical_symmetries_used_a0d6380dec21.md
 -----------------------------------------------------------------------------------------------
+Events: 1
+Notes: 1
+Chord events: 0
+Melodic intervals: 0
+Harmonic intervals: 0
+Consonant intervals: 0
+Tension intervals: 0
+Return motifs: 0
+Meaning confidence: word-level signal only
+Most common intervals:
+- No intervals detected.
+Layer interpretation:
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+
+weber_on_music_approaching_music_as_a_dynamic_domain_of_action_and_experience_b4f05d9fa396.md
+---------------------------------------------------------------------------------------------
 Events: 1
 Notes: 1
 Chord events: 0
