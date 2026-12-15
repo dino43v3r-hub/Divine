@@ -18,19 +18,19 @@ Pattern acceptance rule: patterns are secondary observations. They must be teste
 
 Latest Run Snapshot
 -------------------
-Collector run: 2026-12-14T04:54:55.642403+00:00
-Retained cloud candidate references: 16,581
-Brand-new candidate references this run: 52
-Top new routed layers: human_stories: 22, all_texts: 17, psychology_inputs: 15, theologians: 15
-New evidence mix: strong_scholarly_candidate: 37, weak_scholarly_candidate: 10, moderate_scholarly_candidate: 5
-New provider mix: OpenAlex: 40, Tavily Search: 10, Crossref: 1, arXiv: 1
+Collector run: 2026-12-15T11:16:24.122674+00:00
+Retained cloud candidate references: 16,654
+Brand-new candidate references this run: 73
+Top new routed layers: deep_sources: 30, pattern_tests: 30, human_stories: 25, psychology_inputs: 23
+New evidence mix: strong_scholarly_candidate: 59, weak_scholarly_candidate: 10, moderate_scholarly_candidate: 4
+New provider mix: OpenAlex: 62, Tavily Search: 10, Crossref: 1
 Query modifiers used: primary source, counterargument
 
 Journal Entry: What I Am Learning
 ---------------------------------
 I am reading this run as a conversation between what just arrived and what the project already thinks it sees.
 The older pattern map still points first toward Image Of God Pattern. Around it, I keep seeing related pressure from Cross And Reversal Pattern, Creation-To-Consciousness Pattern.
-The newest material is pulling my attention toward human_stories, especially around psychology_patterns. That does not overturn the older map, but it changes what I should ask next.
+The newest material is pulling my attention toward deep_sources, especially around quantum_science_guardrails. That does not overturn the older map, but it changes what I should ask next.
 My current thought is this: the new sources are less like final answers and more like fresh witnesses. Their strongest common quality is scholarly metadata, so I should let them sharpen questions before I let them strengthen claims.
 I also notice that Science Guardrail remains a live test. If the pattern cannot survive that friction, then it is probably only an attractive idea, not a disciplined theological insight.
 
@@ -97,15 +97,15 @@ This chart is a navigation aid, not a proof scale. Longer bars show where the cu
 
 Layer                         Signal                         Count     Reading
 -----                         ------                         -----     -------
-Physical Order                ##########..................   10,766  high internal signal
-Mathematical Structure        ########....................    8,097  high internal signal
-Mathematical Theophany        ####........................    4,511  high internal signal
-Quantum Probability           #...........................      232  early signal
-Life And Consciousness        ######################......   23,146  high internal signal
-Meaning And Logos             ############################   28,996  high internal signal
-Moral Response                ################............   16,275  high internal signal
-Worship And Community         ###############.............   15,732  high internal signal
-Transformation                ################............   16,539  high internal signal
+Physical Order                ##########..................   10,793  high internal signal
+Mathematical Structure        ########....................    8,131  high internal signal
+Mathematical Theophany        ####........................    4,582  high internal signal
+Quantum Probability           #...........................      244  early signal
+Life And Consciousness        ######################......   23,259  high internal signal
+Meaning And Logos             ############################   29,129  high internal signal
+Moral Response                ################............   16,312  high internal signal
+Worship And Community         ###############.............   15,784  high internal signal
+Transformation                ################............   16,599  high internal signal
 
 Reader note: Mathematical Theophany is deliberately placed between mathematical structure and the rest of the model. It asks whether order, pattern, symmetry, logic, infinity, and beauty may be read as secondary creaturely signs under Christ and Scripture, while keeping alternative explanations visible.
 
@@ -115,19 +115,19 @@ Use this as the table of contents for the argument. Each chapter has a main move
 
 No.  Pattern Family                 Signal   Status
 ---  --------------                 ------   ------
-1    Image Of God Pattern            84,149  high internal signal; not proof
+1    Image Of God Pattern            84,484  high internal signal; not proof
      Movement: Mind -> Symbol -> Moral Agency -> Relationship -> Worship
      Test: Do not collapse the image of God into intelligence alone.
-2    Cross And Reversal Pattern      61,810  high internal signal; not proof
+2    Cross And Reversal Pattern      62,040  high internal signal; not proof
      Movement: Power -> Humility | Violence -> Forgiveness | Suffering -> Redemption | Death -> Resurrection
      Test: Do not romanticize suffering or ignore injustice.
-3    Creation-To-Consciousness P...  65,919  high internal signal; not proof
+3    Creation-To-Consciousness P...  66,148  high internal signal; not proof
      Movement: Physical Order -> Life -> Consciousness -> Moral Awareness -> Worship
      Test: Avoid implying a simple linear proof from physics to worship.
-4    Trinity-As-Behavior Pattern     56,301  high internal signal; not proof
+4    Trinity-As-Behavior Pattern     56,521  high internal signal; not proof
      Movement: Father Creates -> Son Redeems -> Spirit Transforms
      Test: Keep the Trinity theological and relational, not merely symbolic psychology.
-5    Moral Transformation Pattern    48,546  high internal signal; not proof
+5    Moral Transformation Pattern    48,695  high internal signal; not proof
      Movement: Sin -> Conviction -> Repentance -> Forgiveness -> New Life
      Test: Do not reduce grace to self-improvement psychology.
 
@@ -145,17 +145,17 @@ Fresh research movements:
 - Psychology or human-story candidates grew in the latest collector run; separate lived repair from overclaimed theological interpretation.
 - Deep-source candidates grew in the latest collector run; review qualified evidence and counterarguments before strengthening claims.
 
-Most active new tags: psychology_patterns: 5, modern_literature_meaning: 5, general_research_methods: 5, video_teaching_patterns: 4
-Most active new layers: human_stories: 22, all_texts: 17, psychology_inputs: 15, theologians: 15
-Newest source-quality mix: scholarly metadata: 41, open web result: 10, scholarly preprint: 1
+Most active new tags: quantum_science_guardrails: 9, general_research_methods: 9, art_beauty: 6, pattern_perception_divine_response: 6
+Most active new layers: deep_sources: 30, pattern_tests: 30, human_stories: 25, psychology_inputs: 23
+Newest source-quality mix: scholarly metadata: 63, open web result: 10
 
 Fresh source leads to review first:
-- Restorative Justice: What Is It and Does It Work? (2007) | OpenAlex | layers: cultural_inputs, history_inputs, psychology_inputs | review use: may increase confidence after claim-scope and counterargument checks
-- Governing Artificial Intelligence: Upholding Human Rights & Dignity (2018) | OpenAlex | layers: cultural_inputs, visual_art | review use: may increase confidence after claim-scope and counterargument checks
-- Greek Literature in the Christian East: Translations into Syriac, Georgian, and Armenian (2015) | OpenAlex | layers: world_languages, all_texts, other_religious_texts, biblical_languages | review use: may increase confidence after claim-scope and counterargument checks
-- From Border Control to Border Care: The Political and Ethical Potential of Surveillance. (2010) | OpenAlex | layers: cultural_inputs, history_inputs | review use: may increase confidence after claim-scope and counterargument checks
-- The Interdisciplinary Turn in the Arts and Humanities. (2016) | OpenAlex | layers: research_documents, deep_sources, visual_art | review use: may increase confidence after claim-scope and counterargument checks
-- Fiduciary Duties and the Ethics of Public Apology (2016) | OpenAlex | layers: cultural_inputs, history_inputs, psychology_inputs | review use: may increase confidence after claim-scope and counterargument checks
+- Seeking learning, and the grace of insightfulness: the issue of wisdom in Orthodox tradition (2007) | OpenAlex | layers: all_texts, other_religious_texts, modern_literature | review use: may increase confidence after claim-scope and counterargument checks
+- Objective Probability in Everettian Quantum Mechanics (2012) | OpenAlex | layers: deep_sources, pattern_tests | review use: may increase confidence after claim-scope and counterargument checks
+- Israel and Empire: A Postcolonial History of Israel and Early Judaism (2015) | OpenAlex | layers: history_inputs, theologians, other_religious_texts | review use: may increase confidence after claim-scope and counterargument checks
+- The Beauty of Science without the Science of Beauty: Kant and the Rationalists on the Aesthetics of Cognition (2018) | OpenAlex | layers: visual_art, cultural_inputs, deep_sources | review use: may increase confidence after claim-scope and counterargument checks
+- Religious studies approaches to the intersection of artificial intelligence and religion: formations analogous to religion (2025) | OpenAlex | layers: cultural_inputs, history_inputs, psychology_inputs, visual_art | review use: may increase confidence after claim-scope and counterargument checks
+- Observation and superselection in quantum mechanics (1995) | OpenAlex | layers: deep_sources, pattern_tests | review use: may increase confidence after claim-scope and counterargument checks
 
 Reader rule: this new material can change the questions immediately, but it should not strengthen a claim until the original source and counterarguments are reviewed.
 
@@ -177,10 +177,10 @@ Pressure test: Test against dementia, disability, racism, caste, poverty, trauma
 Daily-life practice: Treat the person in front of you as bearing dignity before achievement. Practice listening, protection, patience, advocacy, and worship that includes the weak and overlooked.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Life And Consciousness: high internal signal (23,146 signals)
-- Meaning And Logos: high internal signal (28,996 signals)
-- Moral Response: high internal signal (16,275 signals)
-- Worship And Community: high internal signal (15,732 signals)
+- Life And Consciousness: high internal signal (23,259 signals)
+- Meaning And Logos: high internal signal (29,129 signals)
+- Moral Response: high internal signal (16,312 signals)
+- Worship And Community: high internal signal (15,784 signals)
 
 Chapter 2: Cross And Reversal Pattern
 -------------------------------------
@@ -197,9 +197,9 @@ Pressure test: Test against abuse, domestic violence, spiritual manipulation, st
 Daily-life practice: Practice humility, truth-telling, forgiveness with boundaries, justice for victims, and hope that does not deny wounds.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Meaning And Logos: high internal signal (28,996 signals)
-- Moral Response: high internal signal (16,275 signals)
-- Transformation: high internal signal (16,539 signals)
+- Meaning And Logos: high internal signal (29,129 signals)
+- Moral Response: high internal signal (16,312 signals)
+- Transformation: high internal signal (16,599 signals)
 
 Chapter 3: Creation-To-Consciousness Pattern
 --------------------------------------------
@@ -216,10 +216,10 @@ Pressure test: Test against evolution debates, disability, animal consciousness,
 Daily-life practice: Practice wonder, stewardship, embodied care, learning, humility, and worship that honors creation without confusing creation with the Creator.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Physical Order: high internal signal (10,766 signals)
-- Life And Consciousness: high internal signal (23,146 signals)
-- Moral Response: high internal signal (16,275 signals)
-- Worship And Community: high internal signal (15,732 signals)
+- Physical Order: high internal signal (10,793 signals)
+- Life And Consciousness: high internal signal (23,259 signals)
+- Moral Response: high internal signal (16,312 signals)
+- Worship And Community: high internal signal (15,784 signals)
 
 Chapter 4: Trinity-As-Behavior Pattern
 --------------------------------------
@@ -236,9 +236,9 @@ Pressure test: Test against modalism, tritheism, vague symbolism, authoritarian 
 Daily-life practice: Receive creation as gift, follow Christ in concrete obedience, and test Spirit-led change by love, holiness, humility, unity, and service.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Physical Order: high internal signal (10,766 signals)
-- Meaning And Logos: high internal signal (28,996 signals)
-- Transformation: high internal signal (16,539 signals)
+- Physical Order: high internal signal (10,793 signals)
+- Meaning And Logos: high internal signal (29,129 signals)
+- Transformation: high internal signal (16,599 signals)
 
 Chapter 5: Moral Transformation Pattern
 ---------------------------------------
@@ -255,9 +255,9 @@ Pressure test: abuse, cheap grace, unresolved harm, and failed repair tests
 Daily-life practice: practice confession, accountability, repair, and mercy without denial.
 Scholarly note: strengthen this chapter only with reviewed sources, counter-readings, and lane balance.
 Layer support in brief:
-- Moral Response: high internal signal (16,275 signals)
-- Transformation: high internal signal (16,539 signals)
-- Worship And Community: high internal signal (15,732 signals)
+- Moral Response: high internal signal (16,312 signals)
+- Transformation: high internal signal (16,599 signals)
+- Worship And Community: high internal signal (15,784 signals)
 
 Everyday Case Studies
 ---------------------
@@ -273,38 +273,38 @@ Other religions and cultures: The pattern should compare respectfully. Christian
 
 What The Research Currently Suggests
 ------------------------------------
-The project has analyzed 6,889 local documents across research, theology, music, culture, pressure tests, source reviews, and synthesis lanes.
-The daily collector has retained 16,581 cloud candidate references, including 52 brand-new candidates in the latest run.
+The project has analyzed 6,929 local documents across research, theology, music, culture, pressure tests, source reviews, and synthesis lanes.
+The daily collector has retained 16,654 cloud candidate references, including 73 brand-new candidates in the latest run.
 The current corpus most visibly repeats pattern families led by Image Of God Pattern, Cross And Reversal Pattern, Creation-To-Consciousness Pattern, Trinity-As-Behavior Pattern, and Moral Transformation Pattern.
 These are best understood as chapters in an ongoing research book. They are not final proof claims.
 
 What Changed In The Latest Collection
 -------------------------------------
-Daily collector updated: 2026-12-14T04:54:55.642403+00:00
-Retained cloud candidate references: 16,581
-Brand-new candidate references this run: 52
+Daily collector updated: 2026-12-15T11:16:24.122674+00:00
+Retained cloud candidate references: 16,654
+Brand-new candidate references this run: 73
 
 Newest evidence movement by routed layer:
-- human_stories: 22
-- all_texts: 17
-- psychology_inputs: 15
-- theologians: 15
-- history_inputs: 13
-- pattern_tests: 13
-- cultural_inputs: 12
-- deep_sources: 12
+- deep_sources: 30
+- pattern_tests: 30
+- human_stories: 25
+- psychology_inputs: 23
+- all_texts: 20
+- visual_art: 20
+- theologians: 19
+- cultural_inputs: 15
 
 Newest automated evidence mix:
-- strong_scholarly_candidate: 37
+- strong_scholarly_candidate: 59
 - weak_scholarly_candidate: 10
-- moderate_scholarly_candidate: 5
+- moderate_scholarly_candidate: 4
 
 Newest sources shaping today's questions:
-- Will-Independent Mereological Trinity Monotheism: A Defense of the Logical Coherence of, A Priori Motivation for, and a Particular Model Concerning the Doctrine of the Trinity (2019) | layers: theologians, research_documents, visual_art | evidence: strong_scholarly_candidate
-- A Formal Theological Study on Trinitarian Salvation and Divine Adoption (2026) | layers: theologians, research_documents | evidence: strong_scholarly_candidate
-- Theological response to insurgency in Nigeria (2026) | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: strong_scholarly_candidate
-- A theological perspective on the holistic needs of emeritus pastors of the Apostolic Faith Mission of SA (2014) | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: moderate_scholarly_candidate
-- Introduction to The Philosophy of Physics: Volume 2 of the North-Holland series, the Handbook of the Philosophy of Science (2007) | layers: deep_sources, pattern_tests | evidence: strong_scholarly_candidate
+- The Fossett Framework: A Theological–Anthropological Model of Identity Rupture and Re-Formation (2026) | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: strong_scholarly_candidate
+- The Heidelberg Catechism: elements for a theology of care (2014) | layers: pattern_tests, deep_sources, psychology_inputs, human_stories | evidence: strong_scholarly_candidate
+- Causal Cooperation and Intrinsic Incompleteness: An Anatomy of the Contingency Argument (2026) | layers: deep_sources, pattern_tests | evidence: strong_scholarly_candidate
+- The Line Within the Line: How Caste Crossed the Ocean and Learned English (2026) | layers: deep_sources, pattern_tests | evidence: strong_scholarly_candidate
+- The Medium Nobody Was Reading (2026) | layers: deep_sources, pattern_tests | evidence: strong_scholarly_candidate
 
 Reader note: cloud candidates change the research questions immediately, but they should strengthen conclusions only after source review.
 
@@ -312,7 +312,7 @@ Reader note: cloud candidates change the research questions immediately, but the
 Top-Five Pattern Competition
 ----------------------------
 The top five should compete under pressure before being merged into one master pattern.
-Current pressure-test material is most concentrated in: Science Guardrail (539), Suffering Without Resolution (450), Counterexample Pressure (263), Injustice And Corruption (71), Practical Case Study (39).
+Current pressure-test material is most concentrated in: Science Guardrail (543), Suffering Without Resolution (452), Counterexample Pressure (265), Injustice And Corruption (71), Practical Case Study (39).
 
 1. Image Of God Pattern
 - Best use: connects mind, symbol, moral agency, relationship, dignity, and worship.
@@ -361,20 +361,20 @@ Claims that should not be promoted without more review:
 Source Lane Balance
 -------------------
 The assistant should not strengthen broad claims while relevant lanes are thin.
-- biblical_languages: 438 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: original-language depth before using Greek, Hebrew, Aramaic, or translation claims.
-- world_languages: 700 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: global translation, metaphor, oral tradition, and language-family breadth.
-- all_texts: 534 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: sacred, wisdom, legal, poetic, ritual, oral, and philosophical comparison.
+- biblical_languages: 439 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: original-language depth before using Greek, Hebrew, Aramaic, or translation claims.
+- world_languages: 702 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: global translation, metaphor, oral tradition, and language-family breadth.
+- all_texts: 535 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: sacred, wisdom, legal, poetic, ritual, oral, and philosophical comparison.
 - other_religious_texts: 467 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: respectful comparison across traditions without flattening differences.
-- theologians: 1,166 notes; target 30-75, review cap 120; above review cap - pause unless thin lanes are growing. Purpose: primary-text theology and disagreements across eras.
-- history_inputs: 595 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: power, conflict, memory, reform, and consequences.
-- visual_art: 534 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: image, form, gesture, beauty, lament, glory, and iconography.
-- psychology_inputs: 600 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: pattern perception, attachment, trauma, habit, desire, identity, and repair.
+- theologians: 1,170 notes; target 30-75, review cap 120; above review cap - pause unless thin lanes are growing. Purpose: primary-text theology and disagreements across eras.
+- history_inputs: 598 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: power, conflict, memory, reform, and consequences.
+- visual_art: 539 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: image, form, gesture, beauty, lament, glory, and iconography.
+- psychology_inputs: 601 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: pattern perception, attachment, trauma, habit, desire, identity, and repair.
 - human_stories: 146 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: lived grief, repair, vocation, community, and transformation.
-- cultural_inputs: 947 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: politics, economics, technology, ecology, health, work, and education.
-- modern_literature: 249 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: narrative recurrence and limits through literature summaries.
-- deep_sources: 440 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: math, statistics, science, suffering, and counterargument guardrails.
-- pattern_tests: 273 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: pressure tests that challenge claims without becoming the whole project.
-- research_documents: 927 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: method, cloud review, claim rules, ledgers, and synthesis policy.
+- cultural_inputs: 951 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: politics, economics, technology, ecology, health, work, and education.
+- modern_literature: 251 notes; target 12-30, review cap 60; above review cap - pause unless thin lanes are growing. Purpose: narrative recurrence and limits through literature summaries.
+- deep_sources: 447 notes; target 20-50, review cap 90; above review cap - pause unless thin lanes are growing. Purpose: math, statistics, science, suffering, and counterargument guardrails.
+- pattern_tests: 275 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: pressure tests that challenge claims without becoming the whole project.
+- research_documents: 935 notes; target 20-45, review cap 75; above review cap - pause unless thin lanes are growing. Purpose: method, cloud review, claim rules, ledgers, and synthesis policy.
 No lane is below its minimum target, but broad claims still need source-specific review.
 
 Reviewed Source Packs
