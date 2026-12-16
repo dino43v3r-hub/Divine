@@ -1,6 +1,6 @@
 # Daily Divine Pattern Research Article
 
-Generated: 2026-12-16T07:03:56.350530+00:00
+Generated: 2026-12-16T22:13:28.546124+00:00
 
 This issue was created automatically by the Synthesize Data workflow.
 The workflow now publishes one synthesized reading article instead of a wall of generated reports.
@@ -44,9 +44,9 @@ In that room, the pattern is asking me to notice this: God's triune work appears
 
 ## Today’s Discovery
 
-The freshest thing in the available discovery record is not a new certainty for the parish road, but a new cluster needing care: 57 candidate references, led by OpenAlex (39), with the strongest routed lane showing as human_stories (21). This must be read cautiously, since the collector snapshot is current for this UTC day.
+The freshest thing in the available discovery record is not a new certainty for the parish road, but a new cluster needing care: 52 candidate references, led by OpenAlex (47), with the strongest routed lane showing as human_stories (21). This must be read cautiously, since the collector snapshot is current for this UTC day.
 
-That is a mercy-shaped warning rather than a comfort to distribute. 40 new items may be ready for the review queue, image (3) appears in the media mix, and optional `public_final_ready` metadata appears on 0 sources.
+That is a mercy-shaped warning rather than a comfort to distribute. 43 new items may be ready for the review queue, video (6) appears in the media mix, and optional `public_final_ready` metadata appears on 0 sources.
 
 No findings currently meet the optional polished-publication metadata state. Research findings remain visible below with their current strength and limitations; `public_final_ready` does not determine research visibility or theological authority.
 
@@ -54,13 +54,13 @@ No findings currently meet the optional polished-publication metadata state. Res
 
 Yesterday's snapshot says the report stood under a priest reader, the **theologian pressure** lens, and **Julian of Norwich**. Today it stands under a deaconess reader, the **hard objection** lens, and **Martin Luther**.
 
-The named pattern changed from **Image Of God Pattern** to **Trinity-As-Behavior Pattern**. candidate references fell from 73 to 57; review queue items held at 1,030; public-final claims held at 0. The strongest routed lane changed from **deep_sources** to **human_stories**.
+The named pattern changed from **Image Of God Pattern** to **Trinity-As-Behavior Pattern**. candidate references fell from 73 to 52; review queue items held at 1,030; public-final claims held at 0. The strongest routed lane changed from **deep_sources** to **human_stories**.
 
 The deaconess reading should carry those changes onto the parish road carefully: useful for attention, but not automatically ready for homes, bedsides, or wounded hearts.
 
 ## The Theologian Beside The Prayer Book
 
-The theologian section behind this entry draws on 809 analyzed theologian documents and gives special weight today to Trinity, Pneumatology, Christology.
+The theologian section behind this entry draws on 814 analyzed theologian documents and gives special weight today to Trinity, Pneumatology, Christology.
 
 Today's theologian is **Martin Luther**, chosen from the rotating theologian voices gathered for this project. I would let Martin Luther stand beside the Prayer Book and the deaconess voice today because of the cross as judgment on spiritual boasting. Luther would press the pattern under the cross and ask whether it exposes false glory or becomes another way for religious people to sound impressive.
 
