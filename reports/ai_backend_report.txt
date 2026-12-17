@@ -41,72 +41,72 @@ Backend: Media assets now enter the index through captions, transcripts, sidecar
 
 Corpus Summary
 --------------
-- Indexed documents: 6673
-- Indexed text documents: 6673
+- Indexed documents: 6713
+- Indexed text documents: 6713
 - Indexed media assets: 0
-- Graph nodes: 6644
-- Graph edges: 39320
+- Graph nodes: 6682
+- Graph edges: 39534
 - Multimodal assets needing review: {}
 
 Reviewer: Where is the strongest reviewed-note weight right now?
-Backend: theologians (1183 notes), cultural_inputs (960 notes), research_documents (948 notes), world_languages (709 notes).
+Backend: theologians (1186 notes), cultural_inputs (967 notes), research_documents (951 notes), world_languages (720 notes).
 
 Reviewer: Which leading patterns are showing up most often?
 Backend: Image Of God Pattern (11), Trinity-As-Behavior Pattern (9), Cross And Reversal Pattern (8), Creation-To-Consciousness Pattern (8), Providence And Contingency Pattern (8).
 
 Reviewer: Which review rules are most visible?
-Backend: practical_use (6641), counter_reading (6629), evidence (6570), machine_label_boundary (6501).
+Backend: practical_use (6681), counter_reading (6669), evidence (6610), machine_label_boundary (6541).
 
 Lane Coverage
 -------------
 Backend: Here is the lane map. High counts are invitations to review more carefully, not permission to overclaim.
-- all_texts: 283 documents; 538 declared reviewed notes
+- all_texts: 286 documents; 541 declared reviewed notes
 - biblical_languages: 314 documents; 443 declared reviewed notes
-- cultural_inputs: 960 documents; 960 declared reviewed notes
-- deep_sources: 432 documents; 449 declared reviewed notes
-- history_inputs: 344 documents; 599 declared reviewed notes
+- cultural_inputs: 967 documents; 967 declared reviewed notes
+- deep_sources: 434 documents; 451 declared reviewed notes
+- history_inputs: 346 documents; 601 declared reviewed notes
 - human_stories: 146 documents; 146 declared reviewed notes
 - modern_literature: 254 documents; 254 declared reviewed notes
-- other_religious_texts: 216 documents; 471 declared reviewed notes
-- pattern_tests: 275 documents; 279 declared reviewed notes
-- psychology_inputs: 607 documents; 607 declared reviewed notes
-- research_documents: 901 documents; 948 declared reviewed notes
-- theologians: 814 documents; 1183 declared reviewed notes
-- visual_art: 547 documents; 547 declared reviewed notes
-- world_languages: 580 documents; 709 declared reviewed notes
+- other_religious_texts: 217 documents; 472 declared reviewed notes
+- pattern_tests: 276 documents; 280 declared reviewed notes
+- psychology_inputs: 611 documents; 611 declared reviewed notes
+- research_documents: 904 documents; 951 declared reviewed notes
+- theologians: 817 documents; 1186 declared reviewed notes
+- visual_art: 550 documents; 550 declared reviewed notes
+- world_languages: 591 documents; 720 declared reviewed notes
 
 Confidence Tiers
 ----------------
 Reviewer: Are these tiers final verdicts?
 Backend: No. They sort review work. When a source passes every research evidence-test rule, I auto-promote it to reviewed_evidence_ready. When it also passes every public-final evidence-test rule, I auto-promote it to public_final_ready.
 - candidate_lead: 113 documents
-- developing_evidence: 6559 documents
+- developing_evidence: 6599 documents
 - reviewed_evidence_ready: 1 documents
 
 Promotion Rule Coverage
 -----------------------
 Backend: These counts show where the evidence testing queue should focus before sources strengthen claims or become final public evidence.
-- evidence: 6570 rule-present; 0 reviewed companion; 2 machine-drafted; 101 still missing of 6673
-- interpretation: 1070 rule-present; 993 reviewed companion; 2 machine-drafted; 5601 still missing of 6673
-- discernment: 2762 rule-present; 598 reviewed companion; 0 machine-drafted; 3911 still missing of 6673
-- analogy: 1037 rule-present; 976 reviewed companion; 0 machine-drafted; 5636 still missing of 6673
-- practical_use: 6641 rule-present; 0 reviewed companion; 0 machine-drafted; 32 still missing of 6673
-- counter_reading: 6629 rule-present; 0 reviewed companion; 1 machine-drafted; 43 still missing of 6673
-- failure_condition: 1047 rule-present; 932 reviewed companion; 1 machine-drafted; 5625 still missing of 6673
-- pastoral_safety: 73 rule-present; 3 reviewed companion; 407 machine-drafted; 6193 still missing of 6673
-- ecclesial_review: 10 rule-present; 2 reviewed companion; 449 machine-drafted; 6214 still missing of 6673
-- liturgical_grounding: 70 rule-present; 2 reviewed companion; 429 machine-drafted; 6174 still missing of 6673
-- promotion_restraint: 97 rule-present; 2 reviewed companion; 441 machine-drafted; 6135 still missing of 6673
-- machine_label_boundary: 6501 rule-present; 0 reviewed companion; 2 machine-drafted; 170 still missing of 6673
-- scripture_anchor: 5 rule-present; 1 reviewed companion; 0 machine-drafted; 6668 still missing of 6673
-- doctrinal_fit: 3 rule-present; 1 reviewed companion; 0 machine-drafted; 6670 still missing of 6673
-- no_unresolved_pastoral_harm: 2 rule-present; 1 reviewed companion; 0 machine-drafted; 6671 still missing of 6673
-- no_abuse_enabling_language: 2 rule-present; 1 reviewed companion; 0 machine-drafted; 6671 still missing of 6673
-- no_science_overclaim: 49 rule-present; 1 reviewed companion; 0 machine-drafted; 6624 still missing of 6673
-- no_comparative_flattening: 8 rule-present; 1 reviewed companion; 0 machine-drafted; 6665 still missing of 6673
-- does_not_prove_boundary: 18 rule-present; 1 reviewed companion; 0 machine-drafted; 6655 still missing of 6673
-- plain_language_public_summary: 3 rule-present; 1 reviewed companion; 0 machine-drafted; 6670 still missing of 6673
-- final_promotion_restraint: 2 rule-present; 1 reviewed companion; 0 machine-drafted; 6671 still missing of 6673
+- evidence: 6610 rule-present; 0 reviewed companion; 2 machine-drafted; 101 still missing of 6713
+- interpretation: 1070 rule-present; 993 reviewed companion; 2 machine-drafted; 5641 still missing of 6713
+- discernment: 2775 rule-present; 598 reviewed companion; 0 machine-drafted; 3938 still missing of 6713
+- analogy: 1038 rule-present; 976 reviewed companion; 0 machine-drafted; 5675 still missing of 6713
+- practical_use: 6681 rule-present; 0 reviewed companion; 0 machine-drafted; 32 still missing of 6713
+- counter_reading: 6669 rule-present; 0 reviewed companion; 1 machine-drafted; 43 still missing of 6713
+- failure_condition: 1047 rule-present; 932 reviewed companion; 1 machine-drafted; 5665 still missing of 6713
+- pastoral_safety: 73 rule-present; 3 reviewed companion; 407 machine-drafted; 6233 still missing of 6713
+- ecclesial_review: 10 rule-present; 2 reviewed companion; 449 machine-drafted; 6254 still missing of 6713
+- liturgical_grounding: 70 rule-present; 2 reviewed companion; 429 machine-drafted; 6214 still missing of 6713
+- promotion_restraint: 97 rule-present; 2 reviewed companion; 441 machine-drafted; 6175 still missing of 6713
+- machine_label_boundary: 6541 rule-present; 0 reviewed companion; 2 machine-drafted; 170 still missing of 6713
+- scripture_anchor: 5 rule-present; 1 reviewed companion; 0 machine-drafted; 6708 still missing of 6713
+- doctrinal_fit: 3 rule-present; 1 reviewed companion; 0 machine-drafted; 6710 still missing of 6713
+- no_unresolved_pastoral_harm: 2 rule-present; 1 reviewed companion; 0 machine-drafted; 6711 still missing of 6713
+- no_abuse_enabling_language: 2 rule-present; 1 reviewed companion; 0 machine-drafted; 6711 still missing of 6713
+- no_science_overclaim: 49 rule-present; 1 reviewed companion; 0 machine-drafted; 6664 still missing of 6713
+- no_comparative_flattening: 8 rule-present; 1 reviewed companion; 0 machine-drafted; 6705 still missing of 6713
+- does_not_prove_boundary: 18 rule-present; 1 reviewed companion; 0 machine-drafted; 6695 still missing of 6713
+- plain_language_public_summary: 3 rule-present; 1 reviewed companion; 0 machine-drafted; 6710 still missing of 6713
+- final_promotion_restraint: 2 rule-present; 1 reviewed companion; 0 machine-drafted; 6711 still missing of 6713
 
 Promotion Blockers
 ------------------
@@ -154,18 +154,18 @@ Review Rule Mentions
 Reviewer: What do the review-rule counts tell us?
 Backend: They tell us where the project is learning caution. Missing rules mark places for the next human review pass.
 
-- evidence: 6570 documents
+- evidence: 6610 documents
 - interpretation: 1070 documents
-- discernment: 2762 documents
-- analogy: 1037 documents
-- practical_use: 6641 documents
-- counter_reading: 6629 documents
+- discernment: 2775 documents
+- analogy: 1038 documents
+- practical_use: 6681 documents
+- counter_reading: 6669 documents
 - failure_condition: 1047 documents
 - pastoral_safety: 73 documents
 - ecclesial_review: 10 documents
 - liturgical_grounding: 70 documents
 - promotion_restraint: 97 documents
-- machine_label_boundary: 6501 documents
+- machine_label_boundary: 6541 documents
 - scripture_anchor: 5 documents
 - doctrinal_fit: 3 documents
 - no_unresolved_pastoral_harm: 2 documents
