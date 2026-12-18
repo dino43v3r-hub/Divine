@@ -13,14 +13,14 @@ Father creates and sustains order; Son/Logos reveals meaning and redeems disorde
 
 Test Overview
 -------------
-Test documents analyzed: 276
-Test words analyzed: 41,394
+Test documents analyzed: 279
+Test words analyzed: 41,834
 
 Pressure Types
 --------------
-- Science Guardrail: 553
-- Suffering Without Resolution: 458
-- Counterexample Pressure: 270
+- Science Guardrail: 559
+- Suffering Without Resolution: 461
+- Counterexample Pressure: 273
 - Injustice And Corruption: 71
 - Practical Case Study: 39
 - Disconfirming Failure Condition: 38
@@ -30,19 +30,19 @@ Pressure Types
 
 Source Quality Markers
 ----------------------
-- Scholarly Or Scientific Source: 593
-- Primary Or Classical Source: 253
+- Scholarly Or Scientific Source: 599
+- Primary Or Classical Source: 256
 - Practical Lived Source: 115
 - Speculative Source: 3
 
 Confidence Results
 ------------------
-- needs deeper review but still plausible: 159
+- needs deeper review but still plausible: 162
 - resilient under pressure: 117
 
 Hold Assessment
 ---------------
-- not enough friction to judge hold: 157
+- not enough friction to judge hold: 160
 - pressure present but hold question is underdeveloped: 108
 - provisionally holds; needs stronger review: 8
 - does not hold yet under this friction: 2
@@ -52,26 +52,26 @@ Trinitarian Test Lens
 ---------------------
 Test-set signal: moderate Trinitarian signal
 Research-corpus signal: strong Trinitarian signal
-- Father: test set 1,363 | research corpus 8,474
-- Son: test set 38 | research corpus 6,831
-- Holy Spirit: test set 50 | research corpus 1,860
+- Father: test set 1,378 | research corpus 8,478
+- Son: test set 39 | research corpus 6,842
+- Holy Spirit: test set 50 | research corpus 1,898
 
 Layer Pressure Comparison
 -------------------------
 - Physical Order: test set 58 | research corpus 2,698
 - Mathematical Structure: test set 19 | research corpus 661
-- Mathematical Theophany: test set 649 | research corpus 1,381
-- Quantum Probability: test set 25 | research corpus 181
-- Life And Consciousness: test set 812 | research corpus 7,603
-- Meaning And Logos: test set 46 | research corpus 6,254
-- Moral Response: test set 56 | research corpus 2,559
-- Worship And Community: test set 121 | research corpus 1,691
-- Transformation: test set 68 | research corpus 2,236
+- Mathematical Theophany: test set 655 | research corpus 1,335
+- Quantum Probability: test set 25 | research corpus 178
+- Life And Consciousness: test set 822 | research corpus 7,559
+- Meaning And Logos: test set 47 | research corpus 6,221
+- Moral Response: test set 56 | research corpus 2,544
+- Worship And Community: test set 122 | research corpus 1,683
+- Transformation: test set 68 | research corpus 2,252
 
 Meaning Contexts Under Pressure
 --------------------------------
-- Creation And Order: 675
-- Desire And Longing: 286
+- Creation And Order: 681
+- Desire And Longing: 289
 - Alienation And Lament: 105
 - Communal Practice: 98
 - Transformation And Hope: 84
@@ -3634,6 +3634,26 @@ Recommendations:
 - Name explicit failure conditions so the pattern can be revised or rejected.
 - Add rival natural, psychological, social, or comparative explanations.
 
+identity_in_sport_a_psychological_and_theological_analysis_13ec51c8faf8.md
+--------------------------------------------------------------------------
+Words: 146
+Meaning confidence: thin meaning signal
+Test confidence: needs deeper review but still plausible
+Hold assessment: not enough friction to judge hold
+Pressure signals:
+- Science Guardrail: 2
+- Counterexample Pressure: 1
+- Suffering Without Resolution: 1
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
 index_88929bbda8c4.md
 ---------------------
 Words: 136
@@ -4774,6 +4794,26 @@ Recommendations:
 - Name explicit failure conditions so the pattern can be revised or rejected.
 - Add rival natural, psychological, social, or comparative explanations.
 
+the_experience_of_the_tragic_describing_it_and_responding_to_it_theologically_3fc6331d1dec.md
+---------------------------------------------------------------------------------------------
+Words: 144
+Meaning confidence: thin meaning signal
+Test confidence: needs deeper review but still plausible
+Hold assessment: not enough friction to judge hold
+Pressure signals:
+- Science Guardrail: 2
+- Counterexample Pressure: 1
+- Suffering Without Resolution: 1
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
 the_fossett_framework_a_theological_anthropological_model_of_identity_rupture_an_84df8dbda2c2.md
 ------------------------------------------------------------------------------------------------
 Words: 147
@@ -5137,6 +5177,26 @@ Recommendations:
 the_teaching_and_learning_of_theological_reflection_case_studies_of_practice_f34afa37b1b6.md
 --------------------------------------------------------------------------------------------
 Words: 144
+Meaning confidence: thin meaning signal
+Test confidence: needs deeper review but still plausible
+Hold assessment: not enough friction to judge hold
+Pressure signals:
+- Science Guardrail: 2
+- Counterexample Pressure: 1
+- Suffering Without Resolution: 1
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
+the_tension_between_divine_sovereignty_and_human_agency_in_pentecostal_theology_5e307c819550.md
+-----------------------------------------------------------------------------------------------
+Words: 150
 Meaning confidence: thin meaning signal
 Test confidence: needs deeper review but still plausible
 Hold assessment: not enough friction to judge hold
