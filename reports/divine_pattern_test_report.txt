@@ -13,14 +13,14 @@ Father creates and sustains order; Son/Logos reveals meaning and redeems disorde
 
 Test Overview
 -------------
-Test documents analyzed: 279
-Test words analyzed: 41,834
+Test documents analyzed: 280
+Test words analyzed: 41,981
 
 Pressure Types
 --------------
-- Science Guardrail: 559
-- Suffering Without Resolution: 461
-- Counterexample Pressure: 273
+- Science Guardrail: 561
+- Suffering Without Resolution: 463
+- Counterexample Pressure: 274
 - Injustice And Corruption: 71
 - Practical Case Study: 39
 - Disconfirming Failure Condition: 38
@@ -30,20 +30,20 @@ Pressure Types
 
 Source Quality Markers
 ----------------------
-- Scholarly Or Scientific Source: 599
-- Primary Or Classical Source: 256
-- Practical Lived Source: 115
+- Scholarly Or Scientific Source: 602
+- Primary Or Classical Source: 257
+- Practical Lived Source: 116
 - Speculative Source: 3
 
 Confidence Results
 ------------------
 - needs deeper review but still plausible: 162
-- resilient under pressure: 117
+- resilient under pressure: 118
 
 Hold Assessment
 ---------------
 - not enough friction to judge hold: 160
-- pressure present but hold question is underdeveloped: 108
+- pressure present but hold question is underdeveloped: 109
 - provisionally holds; needs stronger review: 8
 - does not hold yet under this friction: 2
 - holds under added friction: 1
@@ -52,26 +52,26 @@ Trinitarian Test Lens
 ---------------------
 Test-set signal: moderate Trinitarian signal
 Research-corpus signal: strong Trinitarian signal
-- Father: test set 1,378 | research corpus 8,478
-- Son: test set 39 | research corpus 6,842
-- Holy Spirit: test set 50 | research corpus 1,898
+- Father: test set 1,383 | research corpus 8,438
+- Son: test set 40 | research corpus 6,843
+- Holy Spirit: test set 50 | research corpus 1,857
 
 Layer Pressure Comparison
 -------------------------
-- Physical Order: test set 58 | research corpus 2,698
-- Mathematical Structure: test set 19 | research corpus 661
-- Mathematical Theophany: test set 655 | research corpus 1,335
-- Quantum Probability: test set 25 | research corpus 178
-- Life And Consciousness: test set 822 | research corpus 7,559
-- Meaning And Logos: test set 47 | research corpus 6,221
-- Moral Response: test set 56 | research corpus 2,544
-- Worship And Community: test set 122 | research corpus 1,683
-- Transformation: test set 68 | research corpus 2,252
+- Physical Order: test set 58 | research corpus 2,702
+- Mathematical Structure: test set 19 | research corpus 657
+- Mathematical Theophany: test set 657 | research corpus 1,298
+- Quantum Probability: test set 25 | research corpus 176
+- Life And Consciousness: test set 825 | research corpus 7,511
+- Meaning And Logos: test set 47 | research corpus 6,160
+- Moral Response: test set 56 | research corpus 2,510
+- Worship And Community: test set 122 | research corpus 1,654
+- Transformation: test set 68 | research corpus 2,244
 
 Meaning Contexts Under Pressure
 --------------------------------
-- Creation And Order: 681
-- Desire And Longing: 289
+- Creation And Order: 683
+- Desire And Longing: 290
 - Alienation And Lament: 105
 - Communal Practice: 98
 - Transformation And Hope: 84
@@ -1557,6 +1557,26 @@ Recommendations:
 introducing_a_re_reading_of_lamentations_through_the_lens_of_trauma_studies_the_d5a6cfb5cd56.md
 -----------------------------------------------------------------------------------------------
 Words: 149
+Meaning confidence: thin meaning signal
+Test confidence: resilient under pressure
+Hold assessment: pressure present but hold question is underdeveloped
+Pressure signals:
+- Suffering Without Resolution: 2
+- Science Guardrail: 2
+- Counterexample Pressure: 1
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
+jesus_healing_ministry_as_trauma_informed_pastoral_care_a_narrative_critical_stu_4f223fa9ac26.md
+------------------------------------------------------------------------------------------------
+Words: 147
 Meaning confidence: thin meaning signal
 Test confidence: resilient under pressure
 Hold assessment: pressure present but hold question is underdeveloped

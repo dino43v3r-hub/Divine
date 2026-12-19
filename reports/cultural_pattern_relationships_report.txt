@@ -9,54 +9,54 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Cultural documents analyzed: 974
-Total cultural words analyzed: 149,145
+Cultural documents analyzed: 983
+Total cultural words analyzed: 150,876
 
 Cultural Domains
 ----------------
-- Science And Discovery: 2,041
-- Politics And Justice: 1,275
-- History And Memory: 806
-- Technology And AI: 569
-- Psychology And Human Behavior: 402
-- Family And Community: 199
-- Health And Suffering: 190
-- Art And Beauty: 188
+- Science And Discovery: 2,064
+- Politics And Justice: 1,276
+- History And Memory: 808
+- Technology And AI: 597
+- Psychology And Human Behavior: 403
+- Family And Community: 204
+- Health And Suffering: 203
+- Art And Beauty: 197
 - Global Text Traditions: 164
-- Economics And Work: 112
-- World Languages: 106
-- Education And Formation: 84
-- Visual Art And Iconography: 75
-- Ecology And Creation Care: 52
+- Economics And Work: 113
+- World Languages: 108
+- Education And Formation: 86
+- Visual Art And Iconography: 79
+- Ecology And Creation Care: 56
 - Biblical Greek And Hebrew: 2
 
 Trinitarian Lens
 ----------------
 Signal: thin but complete Trinitarian signal
-- Father: 4,913
-- Son: 59
+- Father: 4,964
+- Son: 60
 - Holy Spirit: 5
 
 Meaning Guardrails
 ------------------
-- Desire And Longing: 1,053
-- Moral Confrontation: 675
-- Creation And Order: 174
+- Desire And Longing: 1,066
+- Moral Confrontation: 676
+- Creation And Order: 178
 - Communal Practice: 141
 - Transformation And Hope: 141
 - Alienation And Lament: 23
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: cultural inputs 2,153 | religious/science corpus 2,698
-- Mathematical Structure: cultural inputs 2,627 | religious/science corpus 661
-- Mathematical Theophany: cultural inputs 56 | religious/science corpus 1,335
-- Quantum Probability: cultural inputs 4 | religious/science corpus 178
-- Life And Consciousness: cultural inputs 2,971 | religious/science corpus 7,559
-- Meaning And Logos: cultural inputs 3,519 | religious/science corpus 6,221
-- Moral Response: cultural inputs 4,160 | religious/science corpus 2,544
-- Worship And Community: cultural inputs 2,221 | religious/science corpus 1,683
-- Transformation: cultural inputs 1,891 | religious/science corpus 2,252
+- Physical Order: cultural inputs 2,183 | religious/science corpus 2,702
+- Mathematical Structure: cultural inputs 2,678 | religious/science corpus 657
+- Mathematical Theophany: cultural inputs 57 | religious/science corpus 1,298
+- Quantum Probability: cultural inputs 5 | religious/science corpus 176
+- Life And Consciousness: cultural inputs 3,016 | religious/science corpus 7,511
+- Meaning And Logos: cultural inputs 3,565 | religious/science corpus 6,160
+- Moral Response: cultural inputs 4,201 | religious/science corpus 2,510
+- Worship And Community: cultural inputs 2,242 | religious/science corpus 1,654
+- Transformation: cultural inputs 1,914 | religious/science corpus 2,244
 
 Per-Domain Findings
 -------------------
@@ -113,6 +113,31 @@ Practical domain applications:
 - Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+
+christian_perspectives_on_ai_and_technology_ethics_cfgadseden_83ce770fe4f6.md
+-----------------------------------------------------------------------------
+Words: 273
+Strongest cultural domain: Technology And AI (12)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (1)
+Layer interpretation:
+- Moral Response: 19
+- Mathematical Structure: 15
+- Meaning And Logos: 13
+- Worship And Community: 11
+- Physical Order: 6
+- Life And Consciousness: 6
+- Mathematical Theophany: 1
+Practical theology applications:
+- Practice attentiveness: notice order, beauty, limits, and responsibility in ordinary work, nature, technology, and relationships.
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
+- Use art to reveal what people love, fear, remember, and hope for; then ask what kind of formation that beauty produces.
+- Read visual form as meaning: ask how image, color, gesture, and composition reveal desire, lament, worship, power, or hope.
 
 from_seminary_to_sanctuary_reimagining_faith_and_justice_with_rev_caleb_encinas_cb122c1a4500.md
 -----------------------------------------------------------------------------------------------
@@ -824,6 +849,31 @@ Practical domain applications:
 - Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Look for practices that rebuild belonging: listening, forgiveness, shared responsibility, care, and truthful love.
+
+promoting_the_mental_health_of_black_children_in_alberta_protocol_for_participat_fdef87452c52.md
+------------------------------------------------------------------------------------------------
+Words: 215
+Strongest cultural domain: Health And Suffering (10)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Moral Confrontation (1)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Transformation: 16
+- Life And Consciousness: 13
+- Worship And Community: 5
+- Meaning And Logos: 4
+- Physical Order: 2
+- Mathematical Structure: 2
+- Moral Response: 2
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+- Move from insight to repair: connect truth, justice, repentance, forgiveness, and concrete action for neighbors.
+Practical domain applications:
+- Respond to suffering with truthful lament, practical care, patience, and hope without minimizing pain.
+- Look for practices that rebuild belonging: listening, forgiveness, shared responsibility, care, and truthful love.
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 
 tag_justice_political_theology_network_fc213baa2f84.md
 ------------------------------------------------------
@@ -1846,6 +1896,30 @@ Practical domain applications:
 - Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 
+how_can_technology_promote_human_dignity_question_1c83592b1961.md
+-----------------------------------------------------------------
+Words: 230
+Strongest cultural domain: Technology And AI (7)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Mathematical Structure: 10
+- Moral Response: 8
+- Life And Consciousness: 7
+- Meaning And Logos: 5
+- Physical Order: 4
+- Worship And Community: 1
+- Transformation: 1
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Respond to suffering with truthful lament, practical care, patience, and hope without minimizing pain.
+
 promoting_voices_of_people_with_dementia_examining_barriers_to_participation_in_953a9dcff85a.md
 -----------------------------------------------------------------------------------------------
 Words: 212
@@ -2832,6 +2906,32 @@ Practical domain applications:
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Look for practices that rebuild belonging: listening, forgiveness, shared responsibility, care, and truthful love.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+
+assessing_digital_ethical_literacy_among_chinese_university_students_an_empirica_08b02a2ffb18.md
+------------------------------------------------------------------------------------------------
+Words: 210
+Strongest cultural domain: Science And Discovery (4)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Creation And Order (1)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Meaning And Logos: 9
+- Physical Order: 6
+- Mathematical Structure: 5
+- Life And Consciousness: 3
+- Moral Response: 3
+- Transformation: 2
+- Quantum Probability: 1
+- Worship And Community: 1
+Practical theology applications:
+- Practice attentiveness: notice order, beauty, limits, and responsibility in ordinary work, nature, technology, and relationships.
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Treat learning as formation, not just information: knowledge should shape wisdom, character, and service.
+- Use art to reveal what people love, fear, remember, and hope for; then ask what kind of formation that beauty produces.
 
 conclusions_701838192200.md
 ---------------------------
@@ -5264,6 +5364,29 @@ Practical domain applications:
 - Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Respond to suffering with truthful lament, practical care, patience, and hope without minimizing pain.
+
+tech_theology_centre_for_digital_ethics_a5ece290a999.md
+-------------------------------------------------------
+Words: 235
+Strongest cultural domain: Science And Discovery (3)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Mathematical Structure: 6
+- Life And Consciousness: 5
+- Meaning And Logos: 5
+- Physical Order: 4
+- Moral Response: 3
+- Worship And Community: 1
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
+- Use translation carefully: compare semantic range, metaphor, grammar, and cultural context before turning a word match into a conclusion.
 
 the_gift_remembered_the_human_anatomy_and_physiology_society_haps_anatomical_don_74acdeb98501.md
 ------------------------------------------------------------------------------------------------
@@ -13285,6 +13408,29 @@ Practical domain applications:
 - Read visual form as meaning: ask how image, color, gesture, and composition reveal desire, lament, worship, power, or hope.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 
+human_dignity_emerging_technology_and_the_expanding_boundaries_of_health_ethics_882a72a951ce.md
+-----------------------------------------------------------------------------------------------
+Words: 141
+Strongest cultural domain: Science And Discovery (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Creation And Order (0)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Life And Consciousness: 5
+- Mathematical Structure: 4
+- Physical Order: 2
+- Meaning And Logos: 2
+- Moral Response: 2
+- Transformation: 2
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
+- Respond to suffering with truthful lament, practical care, patience, and hope without minimizing pain.
+
 human_dignity_in_the_light_of_the_constitution_human_rights_and_bioethics_d00ccf5b8e44.md
 -----------------------------------------------------------------------------------------
 Words: 140
@@ -20581,6 +20727,29 @@ Practical domain applications:
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
 
+eucharistic_recognition_in_daniel_groody_s_theology_of_migration_a_theological_r_e848399c7a55.md
+------------------------------------------------------------------------------------------------
+Words: 143
+Strongest cultural domain: Science And Discovery (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Mathematical Structure: 3
+- Meaning And Logos: 3
+- Physical Order: 2
+- Life And Consciousness: 2
+- Moral Response: 2
+- Transformation: 1
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+
 faith_ethics_citizenship_and_corporate_governance_moral_reasoning_human_dignity_149c4d3e045f.md
 -----------------------------------------------------------------------------------------------
 Words: 144
@@ -21050,6 +21219,53 @@ Practical domain applications:
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Use art to reveal what people love, fear, remember, and hope for; then ask what kind of formation that beauty produces.
 - Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
+
+artificial_intelligence_in_surgical_research_transformative_impacts_and_evolving_fa4f995c2c36.md
+------------------------------------------------------------------------------------------------
+Words: 140
+Strongest cultural domain: Science And Discovery (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Mathematical Structure: 3
+- Meaning And Logos: 3
+- Physical Order: 2
+- Life And Consciousness: 2
+- Moral Response: 1
+- Worship And Community: 1
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Use art to reveal what people love, fear, remember, and hope for; then ask what kind of formation that beauty produces.
+- Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
+
+carer_administration_of_as_needed_subcutaneous_medication_for_breakthrough_sympt_0eba787f1e99.md
+------------------------------------------------------------------------------------------------
+Words: 144
+Strongest cultural domain: Science And Discovery (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Mathematical Structure: 3
+- Physical Order: 2
+- Life And Consciousness: 2
+- Meaning And Logos: 2
+- Moral Response: 1
+- Worship And Community: 1
+- Transformation: 1
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
+- Look for practices that rebuild belonging: listening, forgiveness, shared responsibility, care, and truthful love.
 
 christian_theological_analysis_of_humanoid_technology_development_perspectives_o_927c64be5124.md
 ------------------------------------------------------------------------------------------------
