@@ -7019,6 +7019,42 @@
         }
       ],
       "searches_used": 5
+    },
+    "2026-12-20": {
+      "credits_used": 5,
+      "queries": [
+        {
+          "credits_used": 1,
+          "query": "Trinity Father Son Holy Spirit practical theology",
+          "searched_at": "2026-12-20T18:00:18.994937+00:00",
+          "tag": "trinity"
+        },
+        {
+          "credits_used": 1,
+          "query": "Nicene Creed Trinity Father Son Holy Spirit",
+          "searched_at": "2026-12-20T18:00:32.769137+00:00",
+          "tag": "trinity"
+        },
+        {
+          "credits_used": 1,
+          "query": "Trinitarian theology creation redemption sanctification",
+          "searched_at": "2026-12-20T18:00:45.624849+00:00",
+          "tag": "trinity"
+        },
+        {
+          "credits_used": 1,
+          "query": "theodicy unresolved suffering lament pastoral care",
+          "searched_at": "2026-12-20T18:01:29.685066+00:00",
+          "tag": "unresolved_suffering"
+        },
+        {
+          "credits_used": 1,
+          "query": "lament grief trauma pastoral theology",
+          "searched_at": "2026-12-20T18:01:43.767193+00:00",
+          "tag": "unresolved_suffering"
+        }
+      ],
+      "searches_used": 5
     }
   }
 }

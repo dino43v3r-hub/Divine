@@ -9,18 +9,18 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Cultural documents analyzed: 983
-Total cultural words analyzed: 150,876
+Cultural documents analyzed: 984
+Total cultural words analyzed: 151,015
 
 Cultural Domains
 ----------------
-- Science And Discovery: 2,064
-- Politics And Justice: 1,276
+- Science And Discovery: 2,066
+- Politics And Justice: 1,277
 - History And Memory: 808
-- Technology And AI: 597
+- Technology And AI: 598
 - Psychology And Human Behavior: 403
-- Family And Community: 204
-- Health And Suffering: 203
+- Family And Community: 205
+- Health And Suffering: 204
 - Art And Beauty: 197
 - Global Text Traditions: 164
 - Economics And Work: 113
@@ -33,13 +33,13 @@ Cultural Domains
 Trinitarian Lens
 ----------------
 Signal: thin but complete Trinitarian signal
-- Father: 4,964
+- Father: 4,969
 - Son: 60
 - Holy Spirit: 5
 
 Meaning Guardrails
 ------------------
-- Desire And Longing: 1,066
+- Desire And Longing: 1,067
 - Moral Confrontation: 676
 - Creation And Order: 178
 - Communal Practice: 141
@@ -48,15 +48,15 @@ Meaning Guardrails
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: cultural inputs 2,183 | religious/science corpus 2,702
-- Mathematical Structure: cultural inputs 2,678 | religious/science corpus 657
-- Mathematical Theophany: cultural inputs 57 | religious/science corpus 1,298
-- Quantum Probability: cultural inputs 5 | religious/science corpus 176
-- Life And Consciousness: cultural inputs 3,016 | religious/science corpus 7,511
-- Meaning And Logos: cultural inputs 3,565 | religious/science corpus 6,160
-- Moral Response: cultural inputs 4,201 | religious/science corpus 2,510
-- Worship And Community: cultural inputs 2,242 | religious/science corpus 1,654
-- Transformation: cultural inputs 1,914 | religious/science corpus 2,244
+- Physical Order: cultural inputs 2,185 | religious/science corpus 2,706
+- Mathematical Structure: cultural inputs 2,681 | religious/science corpus 662
+- Mathematical Theophany: cultural inputs 57 | religious/science corpus 1,327
+- Quantum Probability: cultural inputs 5 | religious/science corpus 179
+- Life And Consciousness: cultural inputs 3,020 | religious/science corpus 7,532
+- Meaning And Logos: cultural inputs 3,567 | religious/science corpus 6,180
+- Moral Response: cultural inputs 4,203 | religious/science corpus 2,514
+- Worship And Community: cultural inputs 2,244 | religious/science corpus 1,660
+- Transformation: cultural inputs 1,916 | religious/science corpus 2,272
 
 Per-Domain Findings
 -------------------
@@ -13183,6 +13183,30 @@ Practical theology applications:
 Practical domain applications:
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
 - Use art to reveal what people love, fear, remember, and hope for; then ask what kind of formation that beauty produces.
+- Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
+
+ethical_reflections_on_human_dignity_in_the_milieu_of_public_health_care_5633002335a2.md
+----------------------------------------------------------------------------------------
+Words: 139
+Strongest cultural domain: Science And Discovery (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Life And Consciousness: 4
+- Mathematical Structure: 3
+- Physical Order: 2
+- Meaning And Logos: 2
+- Moral Response: 2
+- Worship And Community: 2
+- Transformation: 2
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Use tools ethically: ask whether technology serves human dignity, truth, community, and responsible stewardship.
 
 evaluating_the_evaluators_transitional_justice_and_the_contest_of_values_6394b4af3686.md
