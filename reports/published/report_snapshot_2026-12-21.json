@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-21",
+  "generated_at_utc": "2026-12-21T22:25:05Z",
+  "reader_role": "priest",
+  "lens": "pastoral safety",
+  "theologian": "Irenaeus",
+  "pattern_name": "Trinity-As-Behavior Pattern",
+  "public_final_claim_count": 0,
+  "candidate_reference_count": 34,
+  "review_queue_count": 1030,
+  "strongest_routed_lane": "deep_sources",
+  "strongest_routed_lane_count": 17,
+  "freshness_status": "2026-12-21 22:23 UTC",
+  "source_digest_date": "2026-12-21"
+}

@@ -15,57 +15,57 @@ Status: source-supported
 Area signal: 21
 Guardrail: Do not rush grief into easy resolution. Look for truthful lament, patient presence, embodied care, and hope without denial.
 Required source types:
-- Scripture/Theology: present (68)
+- Scripture/Theology: present (74)
 - Pastoral/Clinical: present (22)
 - Lived Case: present (12)
-- Counterargument: present (463)
+- Counterargument: present (474)
 
 Quantum And Science Claims
 --------------------------
 Status: source-supported
-Area signal: 1,193
+Area signal: 1,274
 Guardrail: Do not use quantum physics as vague proof of God. Keep science claims tied to evidence, scope, and qualified sources.
 Required source types:
-- Physicist/Primary Science: present (93)
-- Peer-Reviewed/Academic: present (1,116)
-- Philosophy Of Science: present (184)
-- Counterargument: present (463)
+- Physicist/Primary Science: present (97)
+- Peer-Reviewed/Academic: present (1,135)
+- Philosophy Of Science: present (212)
+- Counterargument: present (474)
 
 Mathematics Statistics And Logic
 --------------------------------
 Status: source-supported
-Area signal: 179
+Area signal: 197
 Guardrail: Do not treat repeated patterns, analogies, or mathematical beauty as proof. Check validity, statistical inference, base rates, and alternative explanations.
 Required source types:
-- Mathematics/Logic: present (66)
+- Mathematics/Logic: present (68)
 - Statistics/Inference: present (37)
-- Peer-Reviewed/Academic: present (1,116)
-- Counterargument: present (463)
+- Peer-Reviewed/Academic: present (1,135)
+- Counterargument: present (474)
 
 Mathematical Theophany And Beauty
 ---------------------------------
 Status: source-supported
-Area signal: 524
+Area signal: 533
 Guardrail: Treat mathematical order and beauty as possible signs, not proof. Strengthen the analysis by naming naturalistic, Platonist, constructivist, cognitive, cultural, and aesthetic alternatives.
 Required source types:
-- Scripture/Theology: present (68)
-- Mathematics/Logic: present (66)
+- Scripture/Theology: present (74)
+- Mathematics/Logic: present (68)
 - Aesthetics/Beauty: present (24)
-- Alternative Interpretation: present (15)
-- Counterargument: present (463)
+- Alternative Interpretation: present (18)
+- Counterargument: present (474)
 
 All Source-Type Signals
 -----------------------
-- Peer-Reviewed/Academic: 1,116
-- Counterargument: 463
-- Philosophy Of Science: 184
-- Physicist/Primary Science: 93
-- Scripture/Theology: 68
-- Mathematics/Logic: 66
+- Peer-Reviewed/Academic: 1,135
+- Counterargument: 474
+- Philosophy Of Science: 212
+- Physicist/Primary Science: 97
+- Scripture/Theology: 74
+- Mathematics/Logic: 68
 - Statistics/Inference: 37
 - Aesthetics/Beauty: 24
 - Pastoral/Clinical: 22
-- Alternative Interpretation: 15
+- Alternative Interpretation: 18
 - Lived Case: 12
 
 Math / Statistics / Logic Congruence Filters
@@ -76,19 +76,19 @@ Math / Statistics / Logic Congruence Filters
   Rule: Pattern frequency cannot become evidence without sample size, base rates, comparison cases, and bias checks.
 - Bayesian Humility Filter: active (12)
   Rule: New evidence should update confidence modestly and should not jump from compatibility to proof.
-- Formal Proof Boundary Filter: active (47)
+- Formal Proof Boundary Filter: active (49)
   Rule: Mathematical proof applies inside formal systems; it cannot be transferred directly into theology without philosophical argument.
-- Theophany Interpretation Filter: active (50)
+- Theophany Interpretation Filter: active (53)
   Rule: Mathematical order, symmetry, logic, infinity, and beauty may be explored as secondary creaturely signs only under Christ and Scripture, and only after contrasting non-theistic, Platonist, constructivist, cognitive, and cultural explanations are named.
-- Physics Scale Filter: active (867)
+- Physics Scale Filter: active (917)
   Rule: Do not move from quantum, cosmic, or thermodynamic claims to daily spiritual claims without a justified bridge.
-- Causality Filter: active (29)
+- Causality Filter: active (30)
   Rule: Distinguish causation, correlation, compatibility, analogy, and theological interpretation.
 
 Quality And Risk Markers
 ------------------------
-- Scholarly Or Scientific Source: 979
-- Primary Or Classical Source: 432
+- Scholarly Or Scientific Source: 1,005
+- Primary Or Classical Source: 441
 - Practical Lived Source: 16
 - Speculative Source: 11
 - Reviewed Cloud Reference: 3
@@ -734,6 +734,20 @@ Source types:
 Active congruence filters:
 - Physics Scale Filter
 
+beyond_objectivity_the_quantum_shift_in_science_s_understanding_philosophy_insti_00d3a697ef36.md
+------------------------------------------------------------------------------------------------
+Words: 244
+Area scores:
+- Quantum And Science Claims: source-supported (7)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Physicist/Primary Science: 2
+- Peer-Reviewed/Academic: 2
+- Counterargument: 1
+- Philosophy Of Science: 1
+Active congruence filters:
+- Physics Scale Filter
+
 bias_against_novelty_in_science_a_cautionary_tale_for_users_of_bibliometric_indi_17faa4e669f4.md
 ------------------------------------------------------------------------------------------------
 Words: 146
@@ -846,6 +860,24 @@ Source types:
 - Counterargument: 1
 - Philosophy Of Science: 1
 Active congruence filters:
+- Physics Scale Filter
+
+can_quantum_mechanics_be_used_to_prove_or_disprove_met_8dadc30392b1.md
+----------------------------------------------------------------------
+Words: 242
+Area scores:
+- Quantum And Science Claims: under-sourced (8)
+- Mathematics Statistics And Logic: partially sourced (1)
+- Mathematical Theophany And Beauty: partially sourced (1)
+Source types:
+- Peer-Reviewed/Academic: 2
+- Scripture/Theology: 1
+- Counterargument: 1
+- Alternative Interpretation: 1
+- Mathematics/Logic: 1
+Active congruence filters:
+- Formal Proof Boundary Filter
+- Theophany Interpretation Filter
 - Physics Scale Filter
 
 capital_as_power_a_study_of_order_and_creorder_3483b0f1107e.md
@@ -3225,6 +3257,23 @@ Source types:
 Active congruence filters:
 - Physics Scale Filter
 
+probability_philosophy_investigating_meaning_and_interpretation_of_probability_i_e5b0a94cb690.md
+------------------------------------------------------------------------------------------------
+Words: 232
+Area scores:
+- Quantum And Science Claims: source-supported (15)
+- Mathematics Statistics And Logic: under-sourced (11)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Philosophy Of Science: 14
+- Peer-Reviewed/Academic: 2
+- Counterargument: 1
+- Alternative Interpretation: 1
+- Physicist/Primary Science: 1
+Active congruence filters:
+- Theophany Interpretation Filter
+- Physics Scale Filter
+
 probability_uncertainty_and_convention_95338b6a8851.md
 ------------------------------------------------------
 Words: 133
@@ -3524,6 +3573,23 @@ Source types:
 Active congruence filters:
 - Physics Scale Filter
 
+quantum_mechanics_and_physical_openness_8f24ab6a6f47.md
+-------------------------------------------------------
+Words: 221
+Area scores:
+- Quantum And Science Claims: partially sourced (6)
+- Mathematics Statistics And Logic: partially sourced (1)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Peer-Reviewed/Academic: 2
+- Philosophy Of Science: 2
+- Scripture/Theology: 1
+- Counterargument: 1
+- Mathematics/Logic: 1
+Active congruence filters:
+- Formal Proof Boundary Filter
+- Physics Scale Filter
+
 quantum_mechanics_and_quantum_information_science_the_nature_of_f04277ef24aa.md
 -------------------------------------------------------------------------------
 Words: 140
@@ -3533,6 +3599,18 @@ Area scores:
 Source types:
 - Peer-Reviewed/Academic: 3
 - Counterargument: 1
+Active congruence filters:
+- Physics Scale Filter
+
+quantum_mechanics_and_relativity_s_impact_on_metaphysical_matter_philosophy_inst_88550d5f5f53.md
+------------------------------------------------------------------------------------------------
+Words: 227
+Area scores:
+- Quantum And Science Claims: under-sourced (6)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Counterargument: 2
+- Peer-Reviewed/Academic: 2
 Active congruence filters:
 - Physics Scale Filter
 
@@ -3698,6 +3776,20 @@ Source types:
 Active congruence filters:
 - Physics Scale Filter
 
+quantum_metrology_beyond_closed_formalism_across_quadrature_squeezed_optical_par_732acfbaf864.md
+------------------------------------------------------------------------------------------------
+Words: 146
+Area scores:
+- Quantum And Science Claims: under-sourced (2)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Peer-Reviewed/Academic: 3
+- Counterargument: 1
+- Alternative Interpretation: 1
+Active congruence filters:
+- Theophany Interpretation Filter
+- Physics Scale Filter
+
 quantum_optimization_and_quantum_learning_a_survey_3aa5fc0647e4.md
 ------------------------------------------------------------------
 Words: 141
@@ -3815,6 +3907,19 @@ Source types:
 Active congruence filters:
 - Physics Scale Filter
 
+quantum_physics_promotes_humility_challenges_reality_6c603ee12622.md
+--------------------------------------------------------------------
+Words: 242
+Area scores:
+- Quantum And Science Claims: under-sourced (15)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Scripture/Theology: 4
+- Counterargument: 2
+- Peer-Reviewed/Academic: 2
+Active congruence filters:
+- Physics Scale Filter
+
 quantum_probability_and_many_worlds_f9bd20c42d53.md
 ---------------------------------------------------
 Words: 136
@@ -3828,6 +3933,21 @@ Source types:
 - Philosophy Of Science: 1
 Active congruence filters:
 - Physics Scale Filter
+
+quantum_probability_uncertainty_prediction_analysis_1aeb97c8779c.md
+-------------------------------------------------------------------
+Words: 213
+Area scores:
+- Quantum And Science Claims: partially sourced (13)
+- Mathematics Statistics And Logic: under-sourced (5)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Philosophy Of Science: 7
+- Peer-Reviewed/Academic: 2
+- Counterargument: 1
+Active congruence filters:
+- Physics Scale Filter
+- Causality Filter
 
 quantum_reality_and_the_philosophy_of_truth_8852152c3700.md
 -----------------------------------------------------------
@@ -5141,6 +5261,20 @@ Area scores:
 Source types:
 - Peer-Reviewed/Academic: 3
 - Counterargument: 1
+Active congruence filters:
+- Physics Scale Filter
+
+the_triumph_of_the_copenhagen_interpretation_in_quantum_mechanics_philosophy_ins_9ade5b4240c7.md
+------------------------------------------------------------------------------------------------
+Words: 246
+Area scores:
+- Quantum And Science Claims: source-supported (9)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Philosophy Of Science: 4
+- Peer-Reviewed/Academic: 2
+- Counterargument: 1
+- Physicist/Primary Science: 1
 Active congruence filters:
 - Physics Scale Filter
 

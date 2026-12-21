@@ -13,14 +13,14 @@ Father creates and sustains order; Son/Logos reveals meaning and redeems disorde
 
 Test Overview
 -------------
-Test documents analyzed: 281
-Test words analyzed: 42,225
+Test documents analyzed: 284
+Test words analyzed: 43,009
 
 Pressure Types
 --------------
-- Science Guardrail: 564
-- Suffering Without Resolution: 466
-- Counterexample Pressure: 275
+- Science Guardrail: 573
+- Suffering Without Resolution: 481
+- Counterexample Pressure: 279
 - Injustice And Corruption: 71
 - Practical Case Study: 39
 - Disconfirming Failure Condition: 38
@@ -30,20 +30,20 @@ Pressure Types
 
 Source Quality Markers
 ----------------------
-- Scholarly Or Scientific Source: 605
-- Primary Or Classical Source: 258
+- Scholarly Or Scientific Source: 616
+- Primary Or Classical Source: 261
 - Practical Lived Source: 119
 - Speculative Source: 3
 
 Confidence Results
 ------------------
 - needs deeper review but still plausible: 162
-- resilient under pressure: 119
+- resilient under pressure: 122
 
 Hold Assessment
 ---------------
 - not enough friction to judge hold: 160
-- pressure present but hold question is underdeveloped: 110
+- pressure present but hold question is underdeveloped: 113
 - provisionally holds; needs stronger review: 8
 - does not hold yet under this friction: 2
 - holds under added friction: 1
@@ -52,29 +52,29 @@ Trinitarian Test Lens
 ---------------------
 Test-set signal: moderate Trinitarian signal
 Research-corpus signal: strong Trinitarian signal
-- Father: test set 1,389 | research corpus 8,496
-- Son: test set 40 | research corpus 6,847
-- Holy Spirit: test set 50 | research corpus 1,893
+- Father: test set 1,408 | research corpus 8,456
+- Son: test set 41 | research corpus 6,824
+- Holy Spirit: test set 52 | research corpus 1,860
 
 Layer Pressure Comparison
 -------------------------
-- Physical Order: test set 59 | research corpus 2,706
-- Mathematical Structure: test set 19 | research corpus 662
-- Mathematical Theophany: test set 659 | research corpus 1,327
-- Quantum Probability: test set 25 | research corpus 179
-- Life And Consciousness: test set 829 | research corpus 7,532
-- Meaning And Logos: test set 48 | research corpus 6,180
+- Physical Order: test set 59 | research corpus 2,718
+- Mathematical Structure: test set 19 | research corpus 677
+- Mathematical Theophany: test set 666 | research corpus 1,329
+- Quantum Probability: test set 25 | research corpus 242
+- Life And Consciousness: test set 839 | research corpus 7,526
+- Meaning And Logos: test set 49 | research corpus 6,158
 - Moral Response: test set 56 | research corpus 2,514
-- Worship And Community: test set 122 | research corpus 1,660
-- Transformation: test set 68 | research corpus 2,272
+- Worship And Community: test set 137 | research corpus 1,670
+- Transformation: test set 70 | research corpus 2,232
 
 Meaning Contexts Under Pressure
 --------------------------------
-- Creation And Order: 687
-- Desire And Longing: 292
-- Alienation And Lament: 106
-- Communal Practice: 98
-- Transformation And Hope: 84
+- Creation And Order: 695
+- Desire And Longing: 301
+- Communal Practice: 108
+- Alienation And Lament: 107
+- Transformation And Hope: 87
 - Moral Confrontation: 52
 
 Per-Test Findings
@@ -391,6 +391,26 @@ Recommendations:
 - Name explicit failure conditions so the pattern can be revised or rejected.
 - Add rival natural, psychological, social, or comparative explanations.
 
+when_god_doesn_t_answer_finding_faith_in_unanswered_prayer_the_good_men_project_745694026e21.md
+-----------------------------------------------------------------------------------------------
+Words: 259
+Meaning confidence: context-supported pattern
+Test confidence: resilient under pressure
+Hold assessment: pressure present but hold question is underdeveloped
+Pressure signals:
+- Suffering Without Resolution: 6
+- Science Guardrail: 3
+- Counterexample Pressure: 2
+Meaning arc:
+- Opening: Communal Practice (5)
+- Middle: Desire And Longing (3)
+- Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
 chronic_illness_no_resolution_test.md
 -------------------------------------
 Words: 106
@@ -425,6 +445,26 @@ Meaning arc:
 - Opening: Creation And Order (3)
 - Middle: Desire And Longing (1)
 - Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
+moving_on_purgatorial_seriality_and_unanswered_prayer_in_lost_s_ab_aeterno_c0a3b083c0f5.md
+------------------------------------------------------------------------------------------
+Words: 274
+Meaning confidence: context-supported pattern
+Test confidence: resilient under pressure
+Hold assessment: pressure present but hold question is underdeveloped
+Pressure signals:
+- Suffering Without Resolution: 6
+- Science Guardrail: 3
+- Counterexample Pressure: 1
+Meaning arc:
+- Opening: Creation And Order (3)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (1)
 Recommendations:
 - Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
 - Add concrete daily-life case studies so the pattern can be used, not just admired.
@@ -826,6 +866,26 @@ Pressure signals:
 Meaning arc:
 - Opening: Creation And Order (4)
 - Middle: Alienation And Lament (1)
+- Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
+full_article_pain_presence_paradox_healing_prayer_as_lived_theology_amid_vulnera_c885fc6818b2.md
+------------------------------------------------------------------------------------------------
+Words: 251
+Meaning confidence: context-supported pattern
+Test confidence: resilient under pressure
+Hold assessment: pressure present but hold question is underdeveloped
+Pressure signals:
+- Suffering Without Resolution: 3
+- Science Guardrail: 3
+- Counterexample Pressure: 1
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Desire And Longing (2)
 - Ending: Creation And Order (0)
 Recommendations:
 - Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
