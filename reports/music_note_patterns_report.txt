@@ -10,23 +10,23 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Music-note files analyzed: 330
-Note/chord events analyzed: 611
-Individual notes analyzed: 645
-Intervals analyzed: 335
-Consonance ratio: 80.30%
-Tension ratio: 19.70%
+Music-note files analyzed: 336
+Note/chord events analyzed: 641
+Individual notes analyzed: 675
+Intervals analyzed: 359
+Consonance ratio: 81.62%
+Tension ratio: 18.38%
 
 Interval Patterns
 -----------------
-- unison/octave: 131 | simple ratio: 1:1 or 2:1
-- perfect fifth: 51 | simple ratio: 3:2
+- unison/octave: 137 | simple ratio: 1:1 or 2:1
+- perfect fifth: 58 | simple ratio: 3:2
 - major second: 42 | simple ratio: 9:8
-- major third: 28 | simple ratio: 5:4
+- major third: 35 | simple ratio: 5:4
+- perfect fourth: 27 | simple ratio: 4:3
 - minor third: 27 | simple ratio: 6:5
-- perfect fourth: 24 | simple ratio: 4:3
 - minor second: 18 | simple ratio: 16:15
-- major sixth: 7 | simple ratio: 5:3
+- major sixth: 8 | simple ratio: 5:3
 - major seventh: 2 | simple ratio: 15:8
 - tritone: 2 | simple ratio: 45:32
 - minor seventh: 2 | simple ratio: 9:5
@@ -34,46 +34,46 @@ Interval Patterns
 
 Science And Math Relationships
 ------------------------------
-- Mathematical Structure: 335
-- Acoustic Stability: 269
-- Symmetry And Return: 131
-- Small Integer Ratios: 75
+- Mathematical Structure: 359
+- Acoustic Stability: 293
+- Symmetry And Return: 137
+- Small Integer Ratios: 85
 - Tension And Resolution: 66
 
 Trinitarian Lens
 ----------------
 Signal: partial Trinitarian signal
-- Father: 1,671
+- Father: 1,706
 - Son: 4
 - Holy Spirit: 0
 
 Meaning Guardrails
 ------------------
-- Desire And Longing: 364
-- Creation And Order: 91
+- Desire And Longing: 375
+- Creation And Order: 102
 - Communal Practice: 19
 - Transformation And Hope: 15
 - Alienation And Lament: 3
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: music notes 335 | religious/science corpus 2,718
-- Mathematical Structure: music notes 541 | religious/science corpus 677
-- Mathematical Theophany: music notes 0 | religious/science corpus 1,329
-- Quantum Probability: music notes 0 | religious/science corpus 242
-- Life And Consciousness: music notes 0 | religious/science corpus 7,526
-- Meaning And Logos: music notes 195 | religious/science corpus 6,158
-- Moral Response: music notes 0 | religious/science corpus 2,514
-- Worship And Community: music notes 16 | religious/science corpus 1,670
-- Transformation: music notes 66 | religious/science corpus 2,232
+- Physical Order: music notes 359 | religious/science corpus 2,700
+- Mathematical Structure: music notes 581 | religious/science corpus 668
+- Mathematical Theophany: music notes 0 | religious/science corpus 1,316
+- Quantum Probability: music notes 0 | religious/science corpus 174
+- Life And Consciousness: music notes 0 | religious/science corpus 7,536
+- Meaning And Logos: music notes 212 | religious/science corpus 6,156
+- Moral Response: music notes 0 | religious/science corpus 2,521
+- Worship And Community: music notes 16 | religious/science corpus 1,654
+- Transformation: music notes 66 | religious/science corpus 2,231
 
 Relevant Research Domains
 -------------------------
-- Philosophy Of Mathematics: corpus signal 574
-- Physics And Quantum Mechanics: corpus signal 1,537
+- Philosophy Of Mathematics: corpus signal 579
+- Physics And Quantum Mechanics: corpus signal 1,445
 - Philosophy Of Science: corpus signal 2,887
-- Cognitive Science: corpus signal 1,056
-- Anthropology And Psychology Of Worship: corpus signal 870
+- Cognitive Science: corpus signal 1,060
+- Anthropology And Psychology Of Worship: corpus signal 872
 
 Per-Composition Findings
 ------------------------
@@ -256,6 +256,34 @@ Practical theology applications:
 - Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
 - Look for signs of renewal: healing, courage, patience, sobriety, reconciliation, and hope that can be practiced today.
 
+the_mathematical_beauty_of_music_theory_warrior_multimedia_7705bf100d6a.md
+--------------------------------------------------------------------------
+Events: 11
+Notes: 11
+Chord events: 0
+Melodic intervals: 10
+Harmonic intervals: 0
+Consonant intervals: 10
+Tension intervals: 0
+Return motifs: 4
+Meaning confidence: thin meaning signal
+Most common intervals:
+- perfect fifth: 3 | ratio 3:2
+- perfect fourth: 3 | ratio 4:3
+- major third: 3 | ratio 5:4
+- major sixth: 1 | ratio 5:3
+Layer interpretation:
+- Mathematical Structure: 16
+- Physical Order: 10
+- Meaning And Logos: 6
+Meaning arc:
+- Opening: Creation And Order (1)
+- Middle: Creation And Order (2)
+- Ending: Creation And Order (0)
+Practical theology applications:
+- Practice attentiveness: notice order, beauty, limits, and responsibility in ordinary work, nature, technology, and relationships.
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+
 from_bach_to_belmont_harmony_dissonance_in_music_and_gaming_e848cfa3d998.md
 ---------------------------------------------------------------------------
 Events: 10
@@ -417,6 +445,33 @@ Layer interpretation:
 Meaning arc:
 - Opening: Creation And Order (1)
 - Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+Practical theology applications:
+- Practice attentiveness: notice order, beauty, limits, and responsibility in ordinary work, nature, technology, and relationships.
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+
+the_mathematics_of_music_from_pythagoras_to_fourier_mathlumen_2529876ce81e.md
+-----------------------------------------------------------------------------
+Events: 8
+Notes: 8
+Chord events: 0
+Melodic intervals: 7
+Harmonic intervals: 0
+Consonant intervals: 7
+Tension intervals: 0
+Return motifs: 1
+Meaning confidence: thin meaning signal
+Most common intervals:
+- major third: 4 | ratio 5:4
+- unison/octave: 2 | ratio 1:1 or 2:1
+- perfect fifth: 1 | ratio 3:2
+Layer interpretation:
+- Mathematical Structure: 10
+- Physical Order: 7
+- Meaning And Logos: 4
+Meaning arc:
+- Opening: Creation And Order (1)
+- Middle: Creation And Order (3)
 - Ending: Creation And Order (0)
 Practical theology applications:
 - Practice attentiveness: notice order, beauty, limits, and responsibility in ordinary work, nature, technology, and relationships.
@@ -782,6 +837,32 @@ Practical theology applications:
 - Practice attentiveness: notice order, beauty, limits, and responsibility in ordinary work, nature, technology, and relationships.
 - Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
 
+consonance_and_dissonance_in_music_meaning_causes_and_uses_e87ac2db98b6.md
+--------------------------------------------------------------------------
+Events: 4
+Notes: 4
+Chord events: 0
+Melodic intervals: 3
+Harmonic intervals: 0
+Consonant intervals: 3
+Tension intervals: 0
+Return motifs: 1
+Meaning confidence: thin meaning signal
+Most common intervals:
+- unison/octave: 2 | ratio 1:1 or 2:1
+- perfect fifth: 1 | ratio 3:2
+Layer interpretation:
+- Mathematical Structure: 6
+- Physical Order: 3
+- Meaning And Logos: 3
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Creation And Order (1)
+- Ending: Creation And Order (0)
+Practical theology applications:
+- Practice attentiveness: notice order, beauty, limits, and responsibility in ordinary work, nature, technology, and relationships.
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+
 consonance_shapes_the_multisensory_and_emotional_mappings_of_musical_intervals_a_d6376351f39b.md
 ------------------------------------------------------------------------------------------------
 Events: 4
@@ -1112,6 +1193,32 @@ Practical theology applications:
 - Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
 - Turn belief into embodied habit: worship, service, shared meals, reconciliation, and repeated practices that form character.
 
+dissonance_in_music_msf_resources_e5db29b1214d.md
+-------------------------------------------------
+Events: 3
+Notes: 3
+Chord events: 0
+Melodic intervals: 2
+Harmonic intervals: 0
+Consonant intervals: 2
+Tension intervals: 0
+Return motifs: 0
+Meaning confidence: thin meaning signal
+Most common intervals:
+- perfect fifth: 1 | ratio 3:2
+- unison/octave: 1 | ratio 1:1 or 2:1
+Layer interpretation:
+- Mathematical Structure: 4
+- Physical Order: 2
+- Meaning And Logos: 2
+Meaning arc:
+- Opening: Creation And Order (1)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+Practical theology applications:
+- Practice attentiveness: notice order, beauty, limits, and responsibility in ordinary work, nature, technology, and relationships.
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+
 dynamic_representation_of_music_induced_emotion_regulation_and_neuroendocrine_re_2af60a23894c.md
 ------------------------------------------------------------------------------------------------
 Events: 3
@@ -1330,6 +1437,31 @@ Layer interpretation:
 - Meaning And Logos: 2
 Meaning arc:
 - Opening: Creation And Order (0)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+
+the_perception_of_melodic_consonance_an_acoustical_and_neurophysiological_explan_add31ee36bde.md
+------------------------------------------------------------------------------------------------
+Events: 3
+Notes: 3
+Chord events: 0
+Melodic intervals: 2
+Harmonic intervals: 0
+Consonant intervals: 2
+Tension intervals: 0
+Return motifs: 0
+Meaning confidence: word-level signal only
+Most common intervals:
+- perfect fifth: 1 | ratio 3:2
+- unison/octave: 1 | ratio 1:1 or 2:1
+Layer interpretation:
+- Mathematical Structure: 4
+- Physical Order: 2
+- Meaning And Logos: 2
+Meaning arc:
+- Opening: Desire And Longing (1)
 - Middle: Desire And Longing (1)
 - Ending: Creation And Order (0)
 Practical theology applications:
@@ -5172,6 +5304,27 @@ Practical theology applications:
 
 music_in_terms_of_science_245b2ea8e4c5.md
 -----------------------------------------
+Events: 1
+Notes: 1
+Chord events: 0
+Melodic intervals: 0
+Harmonic intervals: 0
+Consonant intervals: 0
+Tension intervals: 0
+Return motifs: 0
+Meaning confidence: word-level signal only
+Most common intervals:
+- No intervals detected.
+Layer interpretation:
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+
+music_listening_as_therapy_b0c8e9d27db1.md
+------------------------------------------
 Events: 1
 Notes: 1
 Chord events: 0
