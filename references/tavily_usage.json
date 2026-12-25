@@ -7163,6 +7163,42 @@
         }
       ],
       "searches_used": 5
+    },
+    "2026-12-25": {
+      "credits_used": 5,
+      "queries": [
+        {
+          "credits_used": 1,
+          "query": "sermon video spiritual formation Holy Spirit discernment transcript",
+          "searched_at": "2026-12-25T19:34:29.620437+00:00",
+          "tag": "video_teaching_patterns"
+        },
+        {
+          "credits_used": 1,
+          "query": "historical theology memory trauma justice repair",
+          "searched_at": "2026-12-25T19:34:37.058492+00:00",
+          "tag": "history_memory"
+        },
+        {
+          "credits_used": 1,
+          "query": "religion history collective memory suffering hope",
+          "searched_at": "2026-12-25T19:34:46.340873+00:00",
+          "tag": "history_memory"
+        },
+        {
+          "credits_used": 1,
+          "query": "church history reform empire injustice theological interpretation",
+          "searched_at": "2026-12-25T19:34:57.563496+00:00",
+          "tag": "history_memory"
+        },
+        {
+          "credits_used": 1,
+          "query": "translation semantics theology metaphor grammar culture",
+          "searched_at": "2026-12-25T19:35:07.701603+00:00",
+          "tag": "world_languages_translation"
+        }
+      ],
+      "searches_used": 5
     }
   }
 }

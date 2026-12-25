@@ -4,50 +4,43 @@
     "limit": 40,
     "scope": "local_lane_candidate_notes_not_human_reviewed_evidence"
   },
-  "auto_imported_local_note_count": 38,
+  "auto_imported_local_note_count": 31,
   "auto_imported_local_note_paths": [
-    "deep_sources/auto_imported_cloud_candidates/problem_of_time_in_quantum_gravity_e924d8fc766c.md",
-    "theologians/auto_imported_cloud_candidates/confessing_the_one_faith_in_many_tongues_a_decolonial_reading_of_the_nicene_cree_8b281ecad925.md",
-    "cultural_inputs/auto_imported_cloud_candidates/making_sense_as_a_cultural_practice_historical_perspectives_30070ba45905.md",
-    "all_texts/auto_imported_cloud_candidates/the_eternal_now_interpreting_scripture_as_the_present_experience_of_god_7dca7a260f5f.md",
-    "music_notes/auto_imported_cloud_candidates/the_hidden_harmony_between_mathematics_and_human_intelligence_an_analytical_fram_66de7872cd14.md",
-    "research_documents/auto_imported_cloud_candidates/the_contribution_of_law_to_interdisciplinary_conversations_on_law_and_religion_5842b78893f3.md",
-    "research_documents/auto_imported_cloud_candidates/the_relationship_between_theology_and_ethics_in_modern_christian_thought_ecc77e6cfc2a.md",
-    "modern_literature/auto_imported_cloud_candidates/apostle_to_the_gentiles_paul_s_post_conversion_theological_development_missionar_bee19678884b.md",
-    "cultural_inputs/auto_imported_cloud_candidates/diabetes_care_in_2050_a_human_centered_road_map_from_time_in_range_to_time_in_ha_6d107c548f87.md",
-    "history_inputs/auto_imported_cloud_candidates/religion_memory_and_the_making_of_resilience_post_secular_insights_from_central_15e75b19690e.md",
-    "psychology_inputs/auto_imported_cloud_candidates/the_relationship_between_individual_psychological_characteristics_and_the_percep_d2e999838491.md",
-    "world_languages/auto_imported_cloud_candidates/the_indigenous_origins_of_the_guadalupe_tradition_43860f0c4f74.md",
-    "research_documents/auto_imported_cloud_candidates/the_undirected_multidisciplinary_sweep_a_general_method_for_detecting_structural_631fd7b234ea.md",
-    "theologians/auto_imported_cloud_candidates/the_vigilant_god_providence_in_the_thought_of_augustine_aquinas_calvin_and_barth_ece229176a7f.md",
-    "psychology_inputs/auto_imported_cloud_candidates/developing_a_combined_motivation_and_planning_intervention_to_increase_uptake_of_6c2532b93b08.md",
-    "visual_art/auto_imported_cloud_candidates/gender_genre_and_the_poetic_counter_archive_reading_the_kulliy_t_of_lutf_un_nis_68734e79729d.md",
-    "deep_sources/auto_imported_cloud_candidates/information_and_shannon_entropy_quantifying_uncertainty_and_surprise_349580ea2236.md",
-    "all_texts/auto_imported_cloud_candidates/perspectives_on_women_s_everyday_religion_5142787ea5dc.md",
-    "music_notes/auto_imported_cloud_candidates/phase_ratio_synthesis_a_frequency_native_framework_for_interval_ratio_compositio_a59bbf7342f4.md",
-    "all_texts/auto_imported_cloud_candidates/review_symposium_daniel_dubuisson_the_western_construction_of_religion_20b8eee13160.md",
-    "music_notes/auto_imported_cloud_candidates/evidence_of_innate_inclination_for_predilection_of_western_harmony_b6e8d1df4f3a.md",
-    "research_documents/auto_imported_cloud_candidates/pastoral_bearings_lived_religion_and_pastoral_theology_010d3587050d.md",
-    "research_documents/auto_imported_cloud_candidates/the_future_of_catholic_theological_ethics_2ac16114bda1.md",
-    "cultural_inputs/auto_imported_cloud_candidates/the_tasks_of_embodied_love_40121c8efddf.md",
-    "research_documents/auto_imported_cloud_candidates/the_pastoral_role_of_the_sacrament_of_confession_a_life_narrative_study_in_the_m_70f8991f501d.md",
-    "human_stories/auto_imported_cloud_candidates/from_where_i_stand_an_analysis_of_female_software_engineers_struggling_for_accep_c62ef2d19161.md",
-    "cultural_inputs/auto_imported_cloud_candidates/a_ritual_reading_of_the_coroebus_episode_in_statius_thebaid_4ff0b5abb261.md",
-    "visual_art/auto_imported_cloud_candidates/a_public_theology_for_peace_photography_a_critical_analysis_of_the_roles_of_phot_7b395173711b.md",
-    "visual_art/auto_imported_cloud_candidates/theological_aesthetics_god_in_imagination_beauty_and_art_barnes_noble_119682b318c4.md",
-    "visual_art/auto_imported_cloud_candidates/biblical_and_religious_art_and_music_2f7503f27015.md",
-    "visual_art/auto_imported_cloud_candidates/chapter_7_what_s_in_that_picture_in_material_perspectives_on_religion_conflict_a_97d5903139f9.md",
-    "visual_art/auto_imported_cloud_candidates/images_as_a_resource_for_catholic_theology_bf9fed7b3ae7.md",
-    "visual_art/auto_imported_cloud_candidates/museum_montserrat_unveiling_the_artistic_and_spiritual_heart_of_catalonia_wonder_b310078db70f.md",
-    "visual_art/auto_imported_cloud_candidates/museum_of_russian_icons_in_clinton_ma_unveiling_a_world_of_sacred_art_and_spirit_672e71b72fea.md",
-    "visual_art/auto_imported_cloud_candidates/the_ethics_and_morals_of_photographing_the_suffering_of_others_1856_words_bartle_0683950a3bad.md",
-    "visual_art/auto_imported_cloud_candidates/https_journal_fi_jisocm_article_download_87810_47066_136156_5fcf874b8ce0.md",
-    "visual_art/auto_imported_cloud_candidates/lament_page_3_art_theology_33f976d9c34e.md",
-    "visual_art/auto_imported_cloud_candidates/museum_of_russian_icons_clinton_ma_a_profound_journey_into_the_sacred_art_and_en_baee3ce73a72.md"
+    "psychology_inputs/auto_imported_cloud_candidates/religious_credence_is_not_factual_belief_76e94ab9f239.md",
+    "research_documents/auto_imported_cloud_candidates/the_interdisciplinary_turn_in_the_arts_and_humanities_eb9407db66f6.md",
+    "cultural_inputs/auto_imported_cloud_candidates/conflict_repair_and_non_domination_the_political_ethics_of_civilizational_healin_b6f430488328.md",
+    "research_documents/auto_imported_cloud_candidates/marketplace_chaplaincy_as_applied_business_theology_6667a262cb39.md",
+    "world_languages/auto_imported_cloud_candidates/re_meaning_the_sacred_colonial_damage_and_indigenous_cosmologies_13fc2477737a.md",
+    "cultural_inputs/auto_imported_cloud_candidates/volume_32_gender_society_and_religion_can_christianity_challenge_women_s_oppress_fc56d2e43493.md",
+    "history_inputs/auto_imported_cloud_candidates/church_history_an_introduction_to_research_methods_and_resources_4c03e94189fe.md",
+    "theologians/auto_imported_cloud_candidates/post_conciliar_models_of_sin_and_reconciliation_towards_a_contemporary_paradigm_91cea6bdbd71.md",
+    "deep_sources/auto_imported_cloud_candidates/yoga_engineering_and_technology_as_an_interdisciplinary_educational_programme_21ec8f840421.md",
+    "modern_literature/auto_imported_cloud_candidates/acknowledgments_28619cfcfbe4.md",
+    "biblical_languages/auto_imported_cloud_candidates/cosmogonic_presuppositions_in_hebrews_and_its_first_century_philosophical_contex_cbcd91904fde.md",
+    "research_documents/auto_imported_cloud_candidates/the_prior_misalignment_problem_of_human_self_misalignment_and_the_challenge_of_a_96aea0b346a8.md",
+    "theologians/auto_imported_cloud_candidates/a_critical_analysis_of_david_coffey_s_and_colin_e_gunton_s_treatment_of_augustin_6a2704d2a63f.md",
+    "music_notes/auto_imported_cloud_candidates/giuseppe_michele_stratico_s_treatises_on_music_between_theory_and_practrice_edit_954652295b55.md",
+    "cultural_inputs/auto_imported_cloud_candidates/from_bioethics_to_artificial_intelligence_governance_selected_european_instituti_daa5118ef0c1.md",
+    "human_stories/auto_imported_cloud_candidates/deconverted_hearts_in_a_deconverted_church_the_therapeutization_of_intra_evangel_f3f219bc917a.md",
+    "theologians/auto_imported_cloud_candidates/mirrored_faith_essays_on_the_church_theology_and_christian_witness_f9f7a12cc9fa.md",
+    "visual_art/auto_imported_cloud_candidates/classifying_image_content_in_visual_collections_2a8f5d514384.md",
+    "world_languages/auto_imported_cloud_candidates/doc_translating_culture_specific_conceptual_metaphors_in_religious_texts_in_tran_0d3acbd57e39.md",
+    "history_inputs/auto_imported_cloud_candidates/pdf_on_historical_injustice_and_the_art_of_forgetting_bc2a0a6a60e5.md",
+    "history_inputs/auto_imported_cloud_candidates/contra_imperium_f5f7e83cd379.md",
+    "history_inputs/auto_imported_cloud_candidates/living_at_the_edge_of_empire_can_christianity_prevail_and_be_effective_a_theolog_44f3a4171565.md",
+    "world_languages/auto_imported_cloud_candidates/speaking_of_sin_conceptual_metaphor_and_cultural_divide_dedicated_journal_79afcfc8fe2b.md",
+    "theologians/auto_imported_cloud_candidates/how_to_develop_spiritual_discernment_as_a_christian_holy_spirit_led_d7f822cdae85.md",
+    "history_inputs/auto_imported_cloud_candidates/frontiers_land_church_and_the_politics_of_memory_in_post_1994_south_africa_6274f6ea3895.md",
+    "history_inputs/auto_imported_cloud_candidates/imperialism_of_the_mind_decolonial_theological_approaches_to_traumatic_memory_po_296916c956e2.md",
+    "history_inputs/auto_imported_cloud_candidates/memory_and_hope_reading_religion_6492c9a34275.md",
+    "history_inputs/auto_imported_cloud_candidates/religion_memory_and_the_making_of_resilience_post_secular_insights_from_central_989494e60179.md",
+    "history_inputs/auto_imported_cloud_candidates/theology_and_empire_joerg_rieger_dcc559ba9dda.md",
+    "world_languages/auto_imported_cloud_candidates/translating_metaphors_0e1dbd3b9459.md",
+    "theologians/auto_imported_cloud_candidates/discernment_watch_video_full_sermon_transcript_da4e97cb6bc0.md"
   ],
   "auto_review_approval_counts": {
-    "approved_for_review_queue": 13229,
-    "not_auto_approved": 3878
+    "approved_for_review_queue": 13244,
+    "not_auto_approved": 3894
   },
   "auto_review_approval_setup": {
     "enabled": true,
@@ -57,78 +50,79 @@
     "warnings_allowed": false
   },
   "automated_evidence_counts": {
-    "do_not_strengthen_claim": 202,
-    "moderate_scholarly_candidate": 4764,
-    "strong_scholarly_candidate": 10998,
-    "weak_scholarly_candidate": 1143
+    "do_not_strengthen_claim": 203,
+    "moderate_scholarly_candidate": 4769,
+    "strong_scholarly_candidate": 11011,
+    "weak_scholarly_candidate": 1155
   },
   "errors": [],
   "layer_counts": {
-    "all_texts": 4306,
-    "biblical_languages": 958,
-    "cultural_inputs": 4727,
-    "deep_sources": 5475,
-    "history_inputs": 3265,
-    "human_stories": 6275,
-    "modern_literature": 1690,
-    "music_notes": 837,
+    "all_texts": 4314,
+    "biblical_languages": 959,
+    "cultural_inputs": 4734,
+    "deep_sources": 5481,
+    "history_inputs": 3276,
+    "human_stories": 6282,
+    "modern_literature": 1691,
+    "music_notes": 838,
     "other_religious_texts": 2860,
-    "pattern_tests": 4902,
-    "psychology_inputs": 4389,
-    "research_documents": 2866,
-    "research_documents/christian_sources": 1161,
-    "theologians": 4712,
-    "visual_art": 3815,
-    "world_languages": 2353
+    "pattern_tests": 4913,
+    "psychology_inputs": 4396,
+    "research_documents": 2869,
+    "research_documents/christian_sources": 1164,
+    "theologians": 4727,
+    "visual_art": 3827,
+    "world_languages": 2358
   },
   "media_candidate_counts": {
-    "image": 584,
-    "podcast": 966,
-    "video": 1043
+    "image": 585,
+    "podcast": 967,
+    "video": 1046
   },
   "new_auto_review_approval_counts": {
-    "approved_for_review_queue": 25,
-    "not_auto_approved": 13
+    "approved_for_review_queue": 15,
+    "not_auto_approved": 16
   },
   "new_automated_evidence_counts": {
-    "do_not_strengthen_claim": 9,
-    "moderate_scholarly_candidate": 5,
-    "strong_scholarly_candidate": 22,
-    "weak_scholarly_candidate": 2
+    "do_not_strengthen_claim": 1,
+    "moderate_scholarly_candidate": 6,
+    "strong_scholarly_candidate": 12,
+    "weak_scholarly_candidate": 12
   },
-  "new_count": 38,
+  "new_count": 31,
   "new_layer_counts": {
-    "all_texts": 11,
-    "cultural_inputs": 16,
-    "deep_sources": 13,
-    "history_inputs": 7,
-    "human_stories": 15,
-    "modern_literature": 4,
-    "music_notes": 3,
-    "other_religious_texts": 4,
-    "pattern_tests": 15,
-    "psychology_inputs": 5,
-    "research_documents": 7,
-    "research_documents/christian_sources": 1,
-    "theologians": 5,
-    "visual_art": 15,
-    "world_languages": 1
+    "all_texts": 8,
+    "biblical_languages": 1,
+    "cultural_inputs": 7,
+    "deep_sources": 6,
+    "history_inputs": 11,
+    "human_stories": 7,
+    "modern_literature": 1,
+    "music_notes": 1,
+    "pattern_tests": 11,
+    "psychology_inputs": 7,
+    "research_documents": 3,
+    "research_documents/christian_sources": 3,
+    "theologians": 15,
+    "visual_art": 12,
+    "world_languages": 5
   },
   "new_media_candidate_counts": {
-    "image": 8,
-    "podcast": 2,
-    "video": 2
+    "image": 1,
+    "podcast": 1,
+    "video": 3
   },
   "new_provider_counts": {
     "Crossref": 3,
-    "Europe PMC": 2,
-    "OpenAlex": 22,
-    "Tavily Search": 11
+    "Europe PMC": 3,
+    "OpenAlex": 12,
+    "Tavily Search": 13
   },
   "new_sources": [
     {
       "authors": [
-        "Marina Ngursangzeli Behera"
+        "Bhandari R",
+        "Mani N."
       ],
       "auto_review_approval": "approved_for_review_queue",
       "auto_review_approval_reasons": [
@@ -143,61 +137,6 @@
         "DOI or stable scholarly identifier present",
         "author metadata present",
         "publication year present",
-        "recognized scholarly source type",
-        "summary or abstract metadata available",
-        "some citation signal",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 12,
-      "automated_evidence_warnings": [],
-      "citation_count": 2,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 5793,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 25,
-      "discovery_page": 6,
-      "doi": "https://doi.org/10.1111/irom.12506",
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.1111/irom.12506",
-      "is_retracted": false,
-      "layer_review_prompts": [
-        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
-        "Use as general research context until a more specific layer is reviewed."
-      ],
-      "layer_routes": [
-        "theologians",
-        "research_documents"
-      ],
-      "primary_layer": "theologians",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "article",
-      "summary": "OpenAlex abstract metadata available.",
-      "tags": [
-        "trinity"
-      ],
-      "title": "Confessing the One Faith in Many Tongues: A Decolonial Reading of the Nicene Creed",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.1111/irom.12506",
-      "year": 2024
-    },
-    {
-      "authors": [],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "stable DOI present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "publication year present",
-        "recognized scholarly source type",
         "summary or abstract metadata available",
         "many routed corroborating candidates"
       ],
@@ -205,15 +144,14 @@
       "automated_evidence_warnings": [],
       "citation_count": 0,
       "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 7077,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 40,
-      "discovery_page": 9,
-      "doi": "https://doi.org/10.1142/9789819838172_0035",
+      "copyright_note": "Metadata and short abstract summary only; do not store full copyrighted text.",
+      "corroborating_source_count": 7086,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 35,
+      "discovery_page": 8,
+      "doi": "10.1177/09727531261507885",
       "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.1142/9789819838172_0035",
-      "is_retracted": false,
+      "id": "10.1177/09727531261507885",
       "layer_review_prompts": [
         "Verify qualified sources and counterarguments before strengthening science or suffering claims.",
         "Name the failure condition and whether the pattern holds, breaks, or needs revision."
@@ -223,136 +161,22 @@
         "pattern_tests"
       ],
       "primary_layer": "deep_sources",
-      "provider": "OpenAlex",
+      "provider": "Europe PMC",
       "quality": "scholarly metadata",
       "review_status": "auto_approved_for_review_queue",
-      "source_type": "book-chapter",
-      "summary": "OpenAlex abstract metadata available.",
+      "source_type": "scholarly metadata",
+      "summary": "Background Yoga, though used globally in healthcare, remains largely subjective, heterogeneous and non-standardised in its practices, processes, indications and contraindications, especially across academic programmes, diverse populations and cross-cultural/multicultural environments. The frequency, severity and causality associated with adverse effects induced by specific yoga practices also warrant future research focused on specific populations, yoga forms and practice intensities by integrating advanced technology to delineate risk profiles better and provide more targeted safety recommendations. Therefore, optimising, personalising and therapeutically applying most yoga practices requir",
       "tags": [
         "quantum_science_guardrails"
       ],
-      "title": "Information and Shannon Entropy: Quantifying Uncertainty and Surprise",
+      "title": "Yoga Engineering and Technology as an Interdisciplinary Educational Programme.",
       "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.1142/9789819838172_0035",
-      "year": 2026
+      "url": "https://doi.org/10.1177/09727531261507885",
+      "year": "2026"
     },
     {
       "authors": [
-        "Edward James Anderson"
-      ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "stable DOI present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "author metadata present",
-        "publication year present",
-        "recognized scholarly source type",
-        "summary or abstract metadata available",
-        "high citation signal",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 14,
-      "automated_evidence_warnings": [],
-      "citation_count": 500,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 7077,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 25,
-      "discovery_page": 6,
-      "doi": "https://doi.org/10.1002/andp.201200147",
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.1002/andp.201200147",
-      "is_retracted": false,
-      "layer_review_prompts": [
-        "Verify qualified sources and counterarguments before strengthening science or suffering claims.",
-        "Name the failure condition and whether the pattern holds, breaks, or needs revision."
-      ],
-      "layer_routes": [
-        "deep_sources",
-        "pattern_tests"
-      ],
-      "primary_layer": "deep_sources",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "article",
-      "summary": "OpenAlex abstract metadata available.",
-      "tags": [
-        "quantum_science_guardrails"
-      ],
-      "title": "Problem of time in quantum gravity",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.1002/andp.201200147",
-      "year": 2012
-    },
-    {
-      "authors": [
-        "Ismail A Mageed"
-      ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "stable DOI present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "author metadata present",
-        "publication year present",
-        "summary or abstract metadata available",
-        "moderate citation signal",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 12,
-      "automated_evidence_warnings": [],
-      "citation_count": 61,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 5090,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 50,
-      "discovery_page": 11,
-      "doi": "https://doi.org/10.5281/zenodo.20801786",
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.5281/zenodo.20801786",
-      "is_retracted": false,
-      "layer_review_prompts": [
-        "Check musical structure directly before using it as analogy or theological support.",
-        "Verify qualified sources and counterarguments before strengthening science or suffering claims."
-      ],
-      "layer_routes": [
-        "music_notes",
-        "deep_sources"
-      ],
-      "primary_layer": "music_notes",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "preprint",
-      "summary": "OpenAlex abstract metadata available.",
-      "tags": [
-        "music_math"
-      ],
-      "title": "The Hidden Harmony Between Mathematics and Human Intelligence: An Analytical Framework",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.5281/zenodo.20801786",
-      "year": 2026
-    },
-    {
-      "authors": [
-        "Cody Kommers",
-        "Mark Jude Tramo"
+        "Lucija Konfic"
       ],
       "auto_review_approval": "approved_for_review_queue",
       "auto_review_approval_reasons": [
@@ -366,22 +190,21 @@
         "scholarly metadata provider",
         "author metadata present",
         "publication year present",
-        "recognized scholarly source type",
         "summary or abstract metadata available",
         "many routed corroborating candidates"
       ],
-      "automated_evidence_score": 9,
+      "automated_evidence_score": 8,
       "automated_evidence_warnings": [],
       "citation_count": 0,
       "confidence_effect": "none_until_human_review",
       "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 5090,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 50,
-      "discovery_page": 11,
+      "corroborating_source_count": 5096,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 25,
+      "discovery_page": 6,
       "doi": null,
       "evaluation_use": "can support cautious working claims when corroborated",
-      "id": "http://www.escholarship.org/uc/item/6vq721dx",
+      "id": "https://phaidra.kug.ac.at/o:56905",
       "is_retracted": false,
       "layer_review_prompts": [
         "Check musical structure directly before using it as analogy or theological support.",
@@ -395,98 +218,50 @@
       "provider": "OpenAlex",
       "quality": "scholarly metadata",
       "review_status": "auto_approved_for_review_queue",
-      "source_type": "article",
+      "source_type": "dissertation",
       "summary": "OpenAlex abstract metadata available.",
       "tags": [
         "music_math"
       ],
-      "title": "Evidence of Innate Inclination for Predilection of Western Harmony",
+      "title": "Giuseppe Michele Stratico's treatises on music between theory and practrice: edition and commentary",
       "truth_assessment": "moderate_scholarly_candidate",
-      "url": "http://www.escholarship.org/uc/item/6vq721dx",
-      "year": 2014
+      "url": "https://phaidra.kug.ac.at/o:56905",
+      "year": 2016
     },
     {
       "authors": [
-        "Leonardo Maria Miliacca"
+        "The Ecumencial Association of Nigerian Theologians"
       ],
       "auto_review_approval": "approved_for_review_queue",
       "auto_review_approval_reasons": [
         "automated score >= 7",
         "label is strong_scholarly_candidate",
-        "stable DOI present"
+        "author and year metadata present"
       ],
       "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
       "automated_evidence_label": "strong_scholarly_candidate",
       "automated_evidence_reasons": [
         "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
+        "trusted archive, university, government, museum, library, or public-domain domain",
         "author metadata present",
         "publication year present",
+        "recognized scholarly source type",
         "summary or abstract metadata available",
         "many routed corroborating candidates"
       ],
-      "automated_evidence_score": 10,
+      "automated_evidence_score": 11,
       "automated_evidence_warnings": [],
       "citation_count": 0,
       "confidence_effect": "none_until_human_review",
       "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 5090,
-      "date_accessed": "2026-12-23",
+      "corroborating_source_count": 5175,
+      "date_accessed": "2026-12-25",
       "discovery_offset": 45,
       "discovery_page": 10,
-      "doi": "https://doi.org/10.5281/zenodo.19128773",
+      "doi": null,
       "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.5281/zenodo.19128773",
+      "id": "https://dsc.duq.edu/beth/32",
       "is_retracted": false,
-      "layer_review_prompts": [
-        "Check musical structure directly before using it as analogy or theological support.",
-        "Verify qualified sources and counterarguments before strengthening science or suffering claims."
-      ],
-      "layer_routes": [
-        "music_notes",
-        "deep_sources"
-      ],
-      "primary_layer": "music_notes",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "preprint",
-      "summary": "OpenAlex abstract metadata available.",
-      "tags": [
-        "music_math"
-      ],
-      "title": "Phase Ratio Synthesis - A Frequency-Native Framework for Interval-Ratio Composition Beyond Equal Temperament",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.5281/zenodo.19128773",
-      "year": 2026
-    },
-    {
-      "authors": [],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is moderate_scholarly_candidate",
-        "stable DOI present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "moderate_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "publication year present",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 8,
-      "automated_evidence_warnings": [],
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata and short abstract summary only; do not store full copyrighted text.",
-      "corroborating_source_count": 5169,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 45,
-      "discovery_page": 10,
-      "doi": "10.5040/9798216512332-ch-15",
-      "evaluation_use": "can support cautious working claims when corroborated",
-      "id": "10.5040/9798216512332-ch-15",
       "layer_review_prompts": [
         "Classify the cultural domain and practical consequences before making theological claims.",
         "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences."
@@ -496,564 +271,207 @@
         "history_inputs"
       ],
       "primary_layer": "cultural_inputs",
-      "provider": "Crossref",
+      "provider": "OpenAlex",
       "quality": "scholarly metadata",
       "review_status": "auto_approved_for_review_queue",
-      "source_type": "other",
-      "summary": "",
+      "source_type": "article",
+      "summary": "OpenAlex abstract metadata available.",
       "tags": [
         "politics_justice"
       ],
-      "title": "The Tasks of Embodied Love",
-      "truth_assessment": "moderate_scholarly_candidate",
-      "url": "https://doi.org/10.5040/9798216512332-ch-15",
-      "year": 2014
-    },
-    {
-      "authors": [],
-      "auto_review_approval": "not_auto_approved",
-      "auto_review_approval_scope": "manual_review_required",
-      "auto_review_approval_warnings": [
-        "automated score below 7",
-        "label weak_scholarly_candidate is not eligible",
-        "missing DOI or author/year metadata",
-        "automated warning present",
-        "open-web source requires manual review"
-      ],
-      "automated_evidence_label": "weak_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "broad open-web search result",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 4,
-      "automated_evidence_warnings": [
-        "open-web result: require corroboration before strengthening claims"
-      ],
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
-      "corroborating_source_count": 5168,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 0,
-      "discovery_page": 1,
-      "doi": "",
-      "evaluation_use": "use as a lead or question generator, not strong evidence",
-      "id": "https://www.barnesandnoble.com/w/theological-aesthetics-richard-viladesau/1012471031",
-      "layer_review_prompts": [
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
-        "Classify the cultural domain and practical consequences before making theological claims."
-      ],
-      "layer_routes": [
-        "visual_art",
-        "cultural_inputs"
-      ],
-      "primary_layer": "visual_art",
-      "provider": "Tavily Search",
-      "quality": "open web result",
-      "relevance_score": 0.7980295,
-      "review_status": "machine_assessed_weak_scholarly_candidate",
-      "source_type": "open web result via Tavily",
-      "summary": "# Theological Aesthetics: God in Imagination, Beauty, and Art This book explores the role of aesthetic experience in our perception and understanding of the holy. Richard Viladesau's goal is to articulate a theology of revelation, examined in relation to three principal dimensions of the aesthetic realm: feeling and imagination; beauty (or taste); and the arts. After briefly considering ways in which theology itself can be imaginative or beautiful, Viladesau concentrates on the theological significance of aesthetic data provided by each of the three m...",
-      "tags": [
-        "art_beauty"
-      ],
-      "title": "Theological Aesthetics: God in Imagination, Beauty, and Art | Barnes & Noble\u00ae",
-      "truth_assessment": "weak_scholarly_candidate",
-      "url": "https://www.barnesandnoble.com/w/theological-aesthetics-richard-viladesau/1012471031",
-      "year": null
-    },
-    {
-      "authors": [],
-      "auto_review_approval": "not_auto_approved",
-      "auto_review_approval_scope": "manual_review_required",
-      "auto_review_approval_warnings": [
-        "automated score below 7",
-        "label do_not_strengthen_claim is not eligible",
-        "missing DOI or author/year metadata",
-        "automated warning present",
-        "open-web source requires manual review"
-      ],
-      "automated_evidence_label": "do_not_strengthen_claim",
-      "automated_evidence_reasons": [
-        "broad open-web search result",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 3,
-      "automated_evidence_warnings": [
-        "media candidate: inspect image/video/audio and capture caption or transcript before strengthening claims",
-        "open-web result: require corroboration before strengthening claims"
-      ],
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
-      "corroborating_source_count": 8032,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 0,
-      "discovery_page": 1,
-      "doi": "",
-      "evaluation_use": "do not use to increase confidence without stronger corroboration",
-      "id": "https://journal.fi/jisocm/article/download/87810/47066/136156",
-      "layer_review_prompts": [
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
-        "Classify the cultural domain and practical consequences before making theological claims.",
-        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit."
-      ],
-      "layer_routes": [
-        "visual_art",
-        "cultural_inputs",
-        "all_texts"
-      ],
-      "media_kind": "image",
-      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
-      "primary_layer": "visual_art",
-      "provider": "Tavily Search",
-      "quality": "open web result",
-      "relevance_score": 0.6861598,
-      "requires_multimodal_review": true,
-      "review_status": "machine_assessed_do_not_strengthen_claim",
-      "source_type": "image candidate",
-      "summary": "2 (2016), 90-96 92 of hieraticalness,\u201d5 or those particular spiritual dimensions that, when consciously imbued into the iconic image, convey theology in colour. Within an icon, a subject\u2019s posture, gesture, facial expression, and hand position all contribute toward a unified theological statement. The successful icon will evoke a careful balance of contrition and hope, presenting a converging experience of both earthly and spiritual realms. [...] Additionally, the physical appearance of a figure in terms of posture and facial expression are consciously controlled in order to convey visually an inner sense of hope, even when the figure is facing emotional distress or death. When we compare an",
-      "tags": [
-        "art_beauty"
-      ],
-      "title": "https://journal.fi/jisocm/article/download/87810/47066/136156",
-      "truth_assessment": "do_not_strengthen_claim",
-      "url": "https://journal.fi/jisocm/article/download/87810/47066/136156",
-      "year": null
-    },
-    {
-      "authors": [],
-      "auto_review_approval": "not_auto_approved",
-      "auto_review_approval_scope": "manual_review_required",
-      "auto_review_approval_warnings": [
-        "automated score below 7",
-        "label do_not_strengthen_claim is not eligible",
-        "missing DOI or author/year metadata",
-        "automated warning present",
-        "open-web source requires manual review"
-      ],
-      "automated_evidence_label": "do_not_strengthen_claim",
-      "automated_evidence_reasons": [
-        "broad open-web search result",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 3,
-      "automated_evidence_warnings": [
-        "media candidate: inspect image/video/audio and capture caption or transcript before strengthening claims",
-        "open-web result: require corroboration before strengthening claims"
-      ],
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
-      "corroborating_source_count": 7712,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 0,
-      "discovery_page": 1,
-      "doi": "",
-      "evaluation_use": "do not use to increase confidence without stronger corroboration",
-      "id": "https://artandtheology.org/tag/lament/page/3",
-      "layer_review_prompts": [
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
-        "Classify the cultural domain and practical consequences before making theological claims.",
-        "Name the failure condition and whether the pattern holds, breaks, or needs revision."
-      ],
-      "layer_routes": [
-        "visual_art",
-        "cultural_inputs",
-        "pattern_tests"
-      ],
-      "media_kind": "image",
-      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
-      "primary_layer": "visual_art",
-      "provider": "Tavily Search",
-      "quality": "open web result",
-      "relevance_score": 0.61682045,
-      "requires_multimodal_review": true,
-      "review_status": "machine_assessed_do_not_strengthen_claim",
-      "source_type": "image candidate",
-      "summary": "# Tag: lament ## Lent, Day 4 The above icon shows a religious procession, with two people carrying khorugvs (religious banners)\u2014one of the Virgin Mary and Child, one of Christ Pantocrator. Foregrounded in the center is Christ, crucified on a tree that recalls the tree of life from Revelation 22, whose leaves are for the healing of nations. The suffering Christ goes before the people and is right in their midst. He is their companion, their deliverer, their wounded healer, their life. [...] Zilinko has named the icon The Parable of the Mustard Seed, after Jesus\u2019s saying about how the kingdom of heaven starts out small but then grows into something enormous and lush (Matt. 13:31\u201332). Christ ha",
-      "tags": [
-        "art_beauty"
-      ],
-      "title": "lament \u2013 Page 3 \u2013 Art & Theology",
-      "truth_assessment": "do_not_strengthen_claim",
-      "url": "https://artandtheology.org/tag/lament/page/3",
-      "year": null
+      "title": "Volume 32 \u2014 Gender, Society, and Religion: Can Christianity Challenge Women's' Oppression?",
+      "truth_assessment": "strong_scholarly_candidate",
+      "url": "https://dsc.duq.edu/beth/32",
+      "year": 2020
     },
     {
       "authors": [
-        "Sabeena Shaikh"
+        "Chiara Franceschini"
       ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "stable DOI present"
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated warning present"
       ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
       "automated_evidence_label": "strong_scholarly_candidate",
       "automated_evidence_reasons": [
         "scholarly metadata provider",
         "DOI or stable scholarly identifier present",
         "author metadata present",
         "publication year present",
-        "summary or abstract metadata available",
+        "recognized scholarly source type",
         "many routed corroborating candidates"
       ],
       "automated_evidence_score": 10,
-      "automated_evidence_warnings": [],
+      "automated_evidence_warnings": [
+        "media candidate: inspect image/video/audio and capture caption or transcript before strengthening claims"
+      ],
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Metadata and short abstract summary only; do not store full copyrighted text.",
+      "corroborating_source_count": 9828,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 55,
+      "discovery_page": 12,
+      "doi": "10.4324/9781315298375-17",
+      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
+      "id": "10.4324/9781315298375-17",
+      "layer_review_prompts": [
+        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
+        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
+        "Classify the cultural domain and practical consequences before making theological claims.",
+        "Name the failure condition and whether the pattern holds, breaks, or needs revision."
+      ],
+      "layer_routes": [
+        "visual_art",
+        "human_stories",
+        "cultural_inputs",
+        "pattern_tests"
+      ],
+      "media_kind": "image",
+      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
+      "primary_layer": "visual_art",
+      "provider": "Crossref",
+      "quality": "scholarly metadata",
+      "requires_multimodal_review": true,
+      "review_status": "machine_assessed_strong_scholarly_candidate",
+      "source_type": "book-chapter",
+      "summary": "",
+      "tags": [
+        "visual_media_patterns"
+      ],
+      "title": "Classifying Image Content in Visual Collections",
+      "truth_assessment": "strong_scholarly_candidate",
+      "url": "https://doi.org/10.4324/9781315298375-17",
+      "year": 2016
+    },
+    {
+      "authors": [
+        "Ariane Kovac"
+      ],
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated warning present"
+      ],
+      "automated_evidence_label": "strong_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "scholarly metadata provider",
+        "DOI or stable scholarly identifier present",
+        "author metadata present",
+        "publication year present",
+        "recognized scholarly source type",
+        "summary or abstract metadata available",
+        "some citation signal",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 12,
+      "automated_evidence_warnings": [
+        "media candidate: inspect image/video/audio and capture caption or transcript before strengthening claims"
+      ],
+      "citation_count": 5,
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Metadata only; do not store full copyrighted text.",
+      "corroborating_source_count": 10362,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 15,
+      "discovery_page": 4,
+      "doi": "https://doi.org/10.46586/er.15.2024.11529",
+      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
+      "id": "https://doi.org/10.46586/er.15.2024.11529",
+      "is_retracted": false,
+      "layer_review_prompts": [
+        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
+        "Separate psychological/social process from theological interpretation and note clinical limits.",
+        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
+        "Name the failure condition and whether the pattern holds, breaks, or needs revision.",
+        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading."
+      ],
+      "layer_routes": [
+        "human_stories",
+        "psychology_inputs",
+        "theologians",
+        "pattern_tests",
+        "visual_art"
+      ],
+      "media_kind": "podcast",
+      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
+      "primary_layer": "human_stories",
+      "provider": "OpenAlex",
+      "quality": "scholarly metadata",
+      "requires_multimodal_review": true,
+      "review_status": "machine_assessed_strong_scholarly_candidate",
+      "source_type": "article",
+      "summary": "OpenAlex abstract metadata available.",
+      "tags": [
+        "podcast_testimony_patterns"
+      ],
+      "title": "Deconverted Hearts in a Deconverted Church: The Therapeutization of Intra-Evangelical Deconversion",
+      "truth_assessment": "strong_scholarly_candidate",
+      "url": "https://doi.org/10.46586/er.15.2024.11529",
+      "year": 2024
+    },
+    {
+      "authors": [
+        "Godswill Ome Ufere"
+      ],
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated warning present"
+      ],
+      "automated_evidence_label": "strong_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "scholarly metadata provider",
+        "DOI or stable scholarly identifier present",
+        "author metadata present",
+        "publication year present",
+        "recognized scholarly source type",
+        "summary or abstract metadata available",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 11,
+      "automated_evidence_warnings": [
+        "media candidate: inspect image/video/audio and capture caption or transcript before strengthening claims"
+      ],
       "citation_count": 0,
       "confidence_effect": "none_until_human_review",
       "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 9818,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 20,
-      "discovery_page": 5,
-      "doi": "https://doi.org/10.82308/56173",
+      "corroborating_source_count": 10770,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 50,
+      "discovery_page": 11,
+      "doi": "https://doi.org/10.5281/zenodo.22036018",
       "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.82308/56173",
+      "id": "https://doi.org/10.5281/zenodo.22036018",
       "is_retracted": false,
       "layer_review_prompts": [
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
+        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
         "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
         "Classify the cultural domain and practical consequences before making theological claims.",
         "Name the failure condition and whether the pattern holds, breaks, or needs revision."
       ],
       "layer_routes": [
-        "visual_art",
+        "theologians",
         "human_stories",
         "cultural_inputs",
         "pattern_tests"
       ],
-      "primary_layer": "visual_art",
+      "media_kind": "video",
+      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
+      "primary_layer": "theologians",
       "provider": "OpenAlex",
       "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "dissertation",
+      "requires_multimodal_review": true,
+      "review_status": "machine_assessed_strong_scholarly_candidate",
+      "source_type": "book",
       "summary": "OpenAlex abstract metadata available.",
       "tags": [
-        "visual_media_patterns"
+        "video_teaching_patterns"
       ],
-      "title": "Gender, genre, and the poetic counter-archive: Reading the Kulliy\u0101t of Lutf-un-Nis\u0101 \u201cImtiy\u0101z\u201d in eighteenth-century Hyderabad",
+      "title": "Mirrored Faith: Essays on the Church, Theology and Christian Witness",
       "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://hdl.handle.net/20.500.14905/141474",
+      "url": "https://doi.org/10.5281/zenodo.22036018",
       "year": 2026
-    },
-    {
-      "authors": [],
-      "auto_review_approval": "not_auto_approved",
-      "auto_review_approval_scope": "manual_review_required",
-      "auto_review_approval_warnings": [
-        "automated score below 7",
-        "label do_not_strengthen_claim is not eligible",
-        "missing DOI or author/year metadata",
-        "automated warning present",
-        "open-web source requires manual review"
-      ],
-      "automated_evidence_label": "do_not_strengthen_claim",
-      "automated_evidence_reasons": [
-        "broad open-web search result",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 3,
-      "automated_evidence_warnings": [
-        "media candidate: inspect image/video/audio and capture caption or transcript before strengthening claims",
-        "open-web result: require corroboration before strengthening claims"
-      ],
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
-      "corroborating_source_count": 9819,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 0,
-      "discovery_page": 1,
-      "doi": "",
-      "evaluation_use": "do not use to increase confidence without stronger corroboration",
-      "id": "https://catholic-resources.org/art/index.html",
-      "layer_review_prompts": [
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
-        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
-        "Classify the cultural domain and practical consequences before making theological claims.",
-        "Name the failure condition and whether the pattern holds, breaks, or needs revision."
-      ],
-      "layer_routes": [
-        "visual_art",
-        "human_stories",
-        "cultural_inputs",
-        "pattern_tests"
-      ],
-      "media_kind": "image",
-      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
-      "primary_layer": "visual_art",
-      "provider": "Tavily Search",
-      "quality": "open web result",
-      "relevance_score": 0.7198762,
-      "requires_multimodal_review": true,
-      "review_status": "machine_assessed_do_not_strengthen_claim",
-      "source_type": "image candidate",
-      "summary": "# Biblical and Religious Art and Music ## Other Websites with Christian Iconography and Art - Altar + Home by Conception Abbey (formerly The Printery House) \u2013 icons, cards, and gifts from Conception Abbey in Conception, Missouri - ArtWay \u2013 weekly \u201cvisual meditations\u201d on Christian art, including contemporary and global artists, with essays and an extensive image archive - Bridge Building Images \u2013 large selection of icons, cards & gifts; from Burlington, VT - Cooperative Digital Resources Initiative (CDRI) \u2013 from Atla, the American Theological Library Association [...] - Creator Mundi USA \u2013 \u201cDistinctive Sacred Gifts,\u201d Albuquerque, NM; esp. bronzes from Maria Laach Abbey and Butzon & Bercker, a",
-      "tags": [
-        "visual_media_patterns"
-      ],
-      "title": "Biblical and Religious Art and Music",
-      "truth_assessment": "do_not_strengthen_claim",
-      "url": "https://catholic-resources.org/Art/index.html",
-      "year": null
-    },
-    {
-      "authors": [],
-      "auto_review_approval": "not_auto_approved",
-      "auto_review_approval_scope": "manual_review_required",
-      "auto_review_approval_warnings": [
-        "automated score below 7",
-        "label do_not_strengthen_claim is not eligible",
-        "missing DOI or author/year metadata",
-        "automated warning present",
-        "open-web source requires manual review"
-      ],
-      "automated_evidence_label": "do_not_strengthen_claim",
-      "automated_evidence_reasons": [
-        "broad open-web search result",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 3,
-      "automated_evidence_warnings": [
-        "media candidate: inspect image/video/audio and capture caption or transcript before strengthening claims",
-        "open-web result: require corroboration before strengthening claims"
-      ],
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
-      "corroborating_source_count": 13012,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 0,
-      "discovery_page": 1,
-      "doi": "",
-      "evaluation_use": "do not use to increase confidence without stronger corroboration",
-      "id": "https://www.mdpi.com/2077-1444/14/10/1316",
-      "layer_review_prompts": [
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
-        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
-        "Classify the cultural domain and practical consequences before making theological claims.",
-        "Name the failure condition and whether the pattern holds, breaks, or needs revision.",
-        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point."
-      ],
-      "layer_routes": [
-        "visual_art",
-        "human_stories",
-        "cultural_inputs",
-        "pattern_tests",
-        "theologians",
-        "history_inputs",
-        "all_texts"
-      ],
-      "media_kind": "image",
-      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
-      "primary_layer": "visual_art",
-      "provider": "Tavily Search",
-      "quality": "open web result",
-      "relevance_score": 0.6950276,
-      "requires_multimodal_review": true,
-      "review_status": "machine_assessed_do_not_strengthen_claim",
-      "source_type": "image candidate",
-      "summary": "# 2. The Relationship between Images and Theology: Some Historical Aspects Scholarly research into Christian iconography and art has revealed that visual art has the capacity to communicate complex theological concepts in a unique manner. For example, Robin M. Jensen has demonstrated how early Christian art, spanning from the fourth to the sixth century, visually conveyed the central mysteries of Christian faith in diverse ways\u2014the reality of the Holy Trinity and the person of Jesus Christ. [...] Focusing on Trinitarian iconography alone is sufficient to illustrate how images can convey theological themes. Symbolic depictions of the persons of the Holy Trinity, Old Testament Trinitarian typo",
-      "tags": [
-        "visual_media_patterns"
-      ],
-      "title": "Images as a Resource for Catholic Theology",
-      "truth_assessment": "do_not_strengthen_claim",
-      "url": "https://www.mdpi.com/2077-1444/14/10/1316",
-      "year": null
-    },
-    {
-      "authors": [],
-      "auto_review_approval": "not_auto_approved",
-      "auto_review_approval_scope": "manual_review_required",
-      "auto_review_approval_warnings": [
-        "automated score below 7",
-        "label do_not_strengthen_claim is not eligible",
-        "missing DOI or author/year metadata",
-        "automated warning present",
-        "open-web source requires manual review"
-      ],
-      "automated_evidence_label": "do_not_strengthen_claim",
-      "automated_evidence_reasons": [
-        "broad open-web search result",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 3,
-      "automated_evidence_warnings": [
-        "media candidate: inspect image/video/audio and capture caption or transcript before strengthening claims",
-        "open-web result: require corroboration before strengthening claims"
-      ],
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
-      "corroborating_source_count": 12226,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 0,
-      "discovery_page": 1,
-      "doi": "",
-      "evaluation_use": "do not use to increase confidence without stronger corroboration",
-      "id": "https://www.wonderfulmuseums.com/museum/museum-of-russian-icons-clinton-ma",
-      "layer_review_prompts": [
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
-        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
-        "Classify the cultural domain and practical consequences before making theological claims.",
-        "Name the failure condition and whether the pattern holds, breaks, or needs revision.",
-        "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences."
-      ],
-      "layer_routes": [
-        "visual_art",
-        "human_stories",
-        "cultural_inputs",
-        "pattern_tests",
-        "history_inputs",
-        "all_texts"
-      ],
-      "media_kind": "image",
-      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
-      "primary_layer": "visual_art",
-      "provider": "Tavily Search",
-      "quality": "open web result",
-      "relevance_score": 0.58664125,
-      "requires_multimodal_review": true,
-      "review_status": "machine_assessed_do_not_strengthen_claim",
-      "source_type": "image candidate",
-      "summary": "# museum of russian icons clinton ma: A Profound Journey into the Sacred Art and Enduring Devotion of Russian Icons So, what exactly is the Museum of Russian Icons in Clinton, MA? Simply put, it\u2019s the largest and most comprehensive collection of Russian icons outside of Russia, right here in the heart of central Massachusetts. It\u2019s a truly exceptional institution, dedicated to preserving and studying these magnificent works of sacred art, offering visitors a unique window into Orthodox Christian spirituality, Russian history, and the intricate beauty of icon painting. [...] ## Understanding Russian Icons: More Than Just Paintings They\u2019re not just \u201cpretty pictures\u201d or even \u201creligious art\u201d in ",
-      "tags": [
-        "visual_media_patterns"
-      ],
-      "title": "museum of russian icons clinton ma: A Profound Journey into the Sacred Art and Enduring Devotion of Russian Icons - Wonderful Museums",
-      "truth_assessment": "do_not_strengthen_claim",
-      "url": "https://www.wonderfulmuseums.com/museum/museum-of-russian-icons-clinton-ma",
-      "year": null
-    },
-    {
-      "authors": [],
-      "auto_review_approval": "not_auto_approved",
-      "auto_review_approval_scope": "manual_review_required",
-      "auto_review_approval_warnings": [
-        "automated score below 7",
-        "label do_not_strengthen_claim is not eligible",
-        "missing DOI or author/year metadata",
-        "automated warning present",
-        "open-web source requires manual review"
-      ],
-      "automated_evidence_label": "do_not_strengthen_claim",
-      "automated_evidence_reasons": [
-        "broad open-web search result",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 3,
-      "automated_evidence_warnings": [
-        "media candidate: inspect image/video/audio and capture caption or transcript before strengthening claims",
-        "open-web result: require corroboration before strengthening claims"
-      ],
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
-      "corroborating_source_count": 11635,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 0,
-      "discovery_page": 1,
-      "doi": "",
-      "evaluation_use": "do not use to increase confidence without stronger corroboration",
-      "id": "https://www.wonderfulmuseums.com/museum/museum-of-russian-icons-in-clinton",
-      "layer_review_prompts": [
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
-        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
-        "Classify the cultural domain and practical consequences before making theological claims.",
-        "Name the failure condition and whether the pattern holds, breaks, or needs revision.",
-        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit."
-      ],
-      "layer_routes": [
-        "visual_art",
-        "human_stories",
-        "cultural_inputs",
-        "pattern_tests",
-        "all_texts"
-      ],
-      "media_kind": "image",
-      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
-      "primary_layer": "visual_art",
-      "provider": "Tavily Search",
-      "quality": "open web result",
-      "relevance_score": 0.5843305,
-      "requires_multimodal_review": true,
-      "review_status": "machine_assessed_do_not_strengthen_claim",
-      "source_type": "image candidate",
-      "summary": "# A Deep Dive into the Collection: What You\u2019ll See #### Chronological Journey: From Ancient Austerity to Imperial Splendor The museum effectively guides visitors through distinct periods of Russian icon painting, illustrating how external influences, spiritual shifts, and artistic innovations shaped this sacred art form. \\ \\\\Early Icons (14th-16th Centuries):\\ These are often characterized by their profound spiritual intensity, often with darker palettes, stark contrasts, and elongated figures. [...] Icons became slightly brighter, with more nuanced details and often a greater narrative quality. Artists like Andrei Rublev (though his actual works are rare and not typically found outside Russ",
-      "tags": [
-        "visual_media_patterns"
-      ],
-      "title": "Museum of Russian Icons in Clinton, MA: Unveiling a World of Sacred Art and Spiritual Heritage - Wonderful Museums",
-      "truth_assessment": "do_not_strengthen_claim",
-      "url": "https://www.wonderfulmuseums.com/museum/museum-of-russian-icons-in-clinton",
-      "year": null
-    },
-    {
-      "authors": [],
-      "auto_review_approval": "not_auto_approved",
-      "auto_review_approval_scope": "manual_review_required",
-      "auto_review_approval_warnings": [
-        "automated score below 7",
-        "label do_not_strengthen_claim is not eligible",
-        "missing DOI or author/year metadata",
-        "automated warning present",
-        "open-web source requires manual review"
-      ],
-      "automated_evidence_label": "do_not_strengthen_claim",
-      "automated_evidence_reasons": [
-        "broad open-web search result",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 3,
-      "automated_evidence_warnings": [
-        "media candidate: inspect image/video/audio and capture caption or transcript before strengthening claims",
-        "open-web result: require corroboration before strengthening claims"
-      ],
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
-      "corroborating_source_count": 11635,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 0,
-      "discovery_page": 1,
-      "doi": "",
-      "evaluation_use": "do not use to increase confidence without stronger corroboration",
-      "id": "https://www.wonderfulmuseums.com/museum/museum-montserrat",
-      "layer_review_prompts": [
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
-        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
-        "Classify the cultural domain and practical consequences before making theological claims.",
-        "Name the failure condition and whether the pattern holds, breaks, or needs revision.",
-        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit."
-      ],
-      "layer_routes": [
-        "visual_art",
-        "human_stories",
-        "cultural_inputs",
-        "pattern_tests",
-        "all_texts"
-      ],
-      "media_kind": "image",
-      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
-      "primary_layer": "visual_art",
-      "provider": "Tavily Search",
-      "quality": "open web result",
-      "relevance_score": 0.5503355,
-      "requires_multimodal_review": true,
-      "review_status": "machine_assessed_do_not_strengthen_claim",
-      "source_type": "image candidate",
-      "summary": "# Museum Montserrat: Unveiling the Artistic and Spiritual Heart of Catalonia ## Journey Through Time: The Museum\u2019s Eclectic Collections #### The Art of Faith: Icon Collection Moving from the ancient world, you step into a serene gallery dedicated to Byzantine and Slavic icons. This collection, while perhaps less flashy than the Egyptian mummies or the modern art, is deeply moving and rich in spiritual significance. Icons are not merely paintings; they are considered \u201cwindows to heaven,\u201d sacred images that facilitate prayer and contemplation. The collection features:",
-      "tags": [
-        "visual_media_patterns"
-      ],
-      "title": "Museum Montserrat: Unveiling the Artistic and Spiritual Heart of Catalonia - Wonderful Museums",
-      "truth_assessment": "do_not_strengthen_claim",
-      "url": "https://www.wonderfulmuseums.com/museum/museum-montserrat",
-      "year": null
     },
     {
       "authors": [],
@@ -1078,41 +496,43 @@
       ],
       "confidence_effect": "none_until_human_review",
       "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
-      "corroborating_source_count": 9819,
-      "date_accessed": "2026-12-23",
+      "corroborating_source_count": 12684,
+      "date_accessed": "2026-12-25",
       "discovery_offset": 0,
       "discovery_page": 1,
       "doi": "",
       "evaluation_use": "use as a lead or question generator, not strong evidence",
-      "id": "https://era.ed.ac.uk/server/api/core/bitstreams/cfc4b5e2-ddc1-41be-a634-a726c27a287a/content",
+      "id": "https://www.youtube.com/watch?v=insbmat_7au",
       "layer_review_prompts": [
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
+        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
         "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
         "Classify the cultural domain and practical consequences before making theological claims.",
-        "Name the failure condition and whether the pattern holds, breaks, or needs revision."
+        "Name the failure condition and whether the pattern holds, breaks, or needs revision.",
+        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit."
       ],
       "layer_routes": [
-        "visual_art",
+        "theologians",
         "human_stories",
         "cultural_inputs",
-        "pattern_tests"
+        "pattern_tests",
+        "all_texts"
       ],
-      "media_kind": "image",
+      "media_kind": "video",
       "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
-      "primary_layer": "visual_art",
+      "primary_layer": "theologians",
       "provider": "Tavily Search",
       "quality": "open web result",
-      "relevance_score": 0.59343255,
+      "relevance_score": 0.7303861,
       "requires_multimodal_review": true,
       "review_status": "machine_assessed_weak_scholarly_candidate",
-      "source_type": "image candidate",
-      "summary": "# Sangduk Kim ## ABSTRACT My contention is that photography has the potential to contribute to building peace through several important roles in pre-conflict, post-conflict, and conflict situations: it can bear witness to truth, represent victims\u2019 suffering, encourage nonviolent resistance against violence, reconstruct painful memories, and re-imagine justice and reconciliation. [...] In comparison with the concept of \u201ceye witnessing\u201d, I examine how photographs have contributed to bearing witness to violent events. In this fashion, I focus on the importance of journalists and their roles as bearing witness to truth. In the third chapter, I investigate how photography can represent a victim\u2019s",
+      "source_type": "video candidate",
+      "summary": "# How to Develop Spiritual Discernment as a Christian (Holy Spirit\u2013Led) ## Transcript Discernment trains your judgment so you know what to do with what you heard. One helps you hear God clearly. The other helps you interpret his leading [music] correctly. You need both. So, if you're ready to grow in clarity, ready to silence confusion, ready to walk closely and confidently with the Holy Spirit, type Holy Spirit. Give me discernment in the comments. Like this video, share it with someone who desperately needs clarity, and subscribe so you don't miss our next message. [...] Now, take a deep breath. Let's begin. Point one, discernment comes from the Holy Spirit, not intelligence. Discernment i",
       "tags": [
-        "visual_media_patterns"
+        "video_teaching_patterns"
       ],
-      "title": "A Public Theology for Peace Photography: A Critical Analysis of the Roles of Photojournalism in",
+      "title": "How to Develop Spiritual Discernment as a Christian (Holy Spirit\u2013Led)",
       "truth_assessment": "weak_scholarly_candidate",
-      "url": "https://era.ed.ac.uk/server/api/core/bitstreams/cfc4b5e2-ddc1-41be-a634-a726c27a287a/content",
+      "url": "https://www.youtube.com/watch?v=INsBmAt_7aU",
       "year": null
     },
     {
@@ -1139,171 +559,333 @@
       ],
       "confidence_effect": "none_until_human_review",
       "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
-      "corroborating_source_count": 9819,
-      "date_accessed": "2026-12-23",
+      "corroborating_source_count": 11199,
+      "date_accessed": "2026-12-25",
       "discovery_offset": 0,
       "discovery_page": 1,
       "doi": "",
       "evaluation_use": "do not use to increase confidence without stronger corroboration",
-      "id": "https://www.bartleby.com/essay/the-ethics-and-morals-of-photographing-the-pkvpjcl9n9bwq",
+      "id": "https://sermons.love/tags/discernment",
       "layer_review_prompts": [
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
-        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
-        "Classify the cultural domain and practical consequences before making theological claims.",
-        "Name the failure condition and whether the pattern holds, breaks, or needs revision."
-      ],
-      "layer_routes": [
-        "visual_art",
-        "human_stories",
-        "cultural_inputs",
-        "pattern_tests"
-      ],
-      "media_kind": "video",
-      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
-      "primary_layer": "visual_art",
-      "provider": "Tavily Search",
-      "quality": "open web result",
-      "relevance_score": 0.5567611,
-      "requires_multimodal_review": true,
-      "review_status": "machine_assessed_do_not_strengthen_claim",
-      "source_type": "video candidate",
-      "summary": "# The Ethics And Morals Of Photographing The Suffering Of Others ## You'll be redirected So-called \u201cdocumentary photography\u201d has sparked questioning of the responsibility of a witness of suffering in creating positive change. Critics continue to label certain works of photojournalists as exploitation of impoverished people, while the photojournalists themselves argue that the purpose of their photography is to spark attention, awareness, and change. The ethics of displaying photographs of suffering in the media or in exhibition lies in what these images are being used for. [...] A very direct investigation into this idea is through the photography of Brazilian photographer Sebasti\u00e3o Salgado.",
-      "tags": [
-        "visual_media_patterns"
-      ],
-      "title": "The Ethics And Morals Of Photographing The Suffering Of Others - 1856 Words | Bartleby",
-      "truth_assessment": "do_not_strengthen_claim",
-      "url": "https://www.bartleby.com/essay/The-Ethics-And-Morals-Of-Photographing-The-PKVPJCL9N9BWQ",
-      "year": null
-    },
-    {
-      "authors": [],
-      "auto_review_approval": "not_auto_approved",
-      "auto_review_approval_scope": "manual_review_required",
-      "auto_review_approval_warnings": [
-        "automated score below 7",
-        "label do_not_strengthen_claim is not eligible",
-        "missing DOI or author/year metadata",
-        "automated warning present",
-        "open-web source requires manual review"
-      ],
-      "automated_evidence_label": "do_not_strengthen_claim",
-      "automated_evidence_reasons": [
-        "broad open-web search result",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 3,
-      "automated_evidence_warnings": [
-        "media candidate: inspect image/video/audio and capture caption or transcript before strengthening claims",
-        "open-web result: require corroboration before strengthening claims"
-      ],
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
-      "corroborating_source_count": 9819,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 0,
-      "discovery_page": 1,
-      "doi": "",
-      "evaluation_use": "do not use to increase confidence without stronger corroboration",
-      "id": "https://brill.com/display/book/9789004523791/bp000007.xml",
-      "layer_review_prompts": [
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
-        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
-        "Classify the cultural domain and practical consequences before making theological claims.",
-        "Name the failure condition and whether the pattern holds, breaks, or needs revision."
-      ],
-      "layer_routes": [
-        "visual_art",
-        "human_stories",
-        "cultural_inputs",
-        "pattern_tests"
-      ],
-      "media_kind": "video",
-      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
-      "primary_layer": "visual_art",
-      "provider": "Tavily Search",
-      "quality": "open web result",
-      "relevance_score": 0.5546212,
-      "requires_multimodal_review": true,
-      "review_status": "machine_assessed_do_not_strengthen_claim",
-      "source_type": "video candidate",
-      "summary": "# Chapter 7 What\u2019s in That Picture? ## Abstract ## Humanitarian Photographs and the Christian Iconography of Suffering and Violence How do photographs and videos of suffering human bodies shock, appeal and move, and how do they shape understandings of violence and conflict? This chapter studies how we look at photographs and explores the argument that in western contexts, humanitarian and atrocity photography are deeply influenced by Christian iconographies of meaningful suffering. [...] This way, humanitarian photography can reflect a deeply rooted rescue-narrative that can be linked to Christian soteriological trajectories of suffering, guilt, and moral response but encourages at the same ",
-      "tags": [
-        "visual_media_patterns"
-      ],
-      "title": "Chapter 7 What\u2019s in That Picture? in: Material Perspectives on Religion, Conflict, and Violence",
-      "truth_assessment": "do_not_strengthen_claim",
-      "url": "https://brill.com/display/book/9789004523791/BP000007.xml",
-      "year": null
-    },
-    {
-      "authors": [
-        "David McKoskey"
-      ],
-      "auto_review_approval": "not_auto_approved",
-      "auto_review_approval_scope": "manual_review_required",
-      "auto_review_approval_warnings": [
-        "automated warning present"
-      ],
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "trusted archive, university, government, museum, library, or public-domain domain",
-        "DOI or stable scholarly identifier present",
-        "author metadata present",
-        "publication year present",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 12,
-      "automated_evidence_warnings": [
-        "media candidate: inspect image/video/audio and capture caption or transcript before strengthening claims"
-      ],
-      "citation_count": 0,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 9180,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 20,
-      "discovery_page": 5,
-      "doi": "https://doi.org/10.13140/rg.2.2.26494.46407",
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.13140/rg.2.2.26494.46407",
-      "is_retracted": false,
-      "layer_review_prompts": [
-        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
-        "Separate psychological/social process from theological interpretation and note clinical limits.",
         "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
+        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
+        "Classify the cultural domain and practical consequences before making theological claims.",
+        "Name the failure condition and whether the pattern holds, breaks, or needs revision.",
+        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading."
+      ],
+      "layer_routes": [
+        "theologians",
+        "human_stories",
+        "cultural_inputs",
+        "pattern_tests",
+        "visual_art"
+      ],
+      "media_kind": "video",
+      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
+      "primary_layer": "theologians",
+      "provider": "Tavily Search",
+      "quality": "open web result",
+      "relevance_score": 0.6873153,
+      "requires_multimodal_review": true,
+      "review_status": "machine_assessed_do_not_strengthen_claim",
+      "source_type": "video candidate",
+      "summary": "What if the demonic fear and oppression exploding in these last days can be shattered the moment you learn to discern the difference between truth and a lying spirit\u2014and start carrying God\u2019s glory so powerfully that demons manifest even in a coffee shop? Sid Roth : Welcome, Holy Spirit. This is Your platform. Just take over, we yield completely to Your Lordship. Make Messiah real. In the last [...] 0 David Reagan - Discerning Between Good and Evil with Terry James Watch [...] Joyce Meyer stresses the vital need for discernment to go beyond appearances and feelings, distinguishing not just good from evil but also good from God's best. She urges slowing down, quieting ourselves to hear the Hol",
+      "tags": [
+        "video_teaching_patterns"
+      ],
+      "title": "Discernment \u00bb Watch Video & Full Sermon Transcript",
+      "truth_assessment": "do_not_strengthen_claim",
+      "url": "https://sermons.love/tags/discernment",
+      "year": null
+    },
+    {
+      "authors": [],
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated score below 7",
+        "label weak_scholarly_candidate is not eligible",
+        "missing DOI or author/year metadata",
+        "automated warning present",
+        "open-web source requires manual review"
+      ],
+      "automated_evidence_label": "weak_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "broad open-web search result",
+        "summary or abstract metadata available",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 4,
+      "automated_evidence_warnings": [
+        "open-web result: require corroboration before strengthening claims"
+      ],
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
+      "corroborating_source_count": 9509,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 0,
+      "discovery_page": 1,
+      "doi": "",
+      "evaluation_use": "use as a lead or question generator, not strong evidence",
+      "id": "https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2025.1699497/full",
+      "layer_review_prompts": [
+        "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences.",
+        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
+        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
+        "Separate psychological/social process from theological interpretation and note clinical limits."
+      ],
+      "layer_routes": [
+        "history_inputs",
+        "theologians",
+        "visual_art",
+        "psychology_inputs"
+      ],
+      "primary_layer": "history_inputs",
+      "provider": "Tavily Search",
+      "quality": "open web result",
+      "relevance_score": 0.71163136,
+      "review_status": "machine_assessed_weak_scholarly_candidate",
+      "source_type": "open web result via Tavily",
+      "summary": "# Land as historical trauma and ethical responsibility ## Ethical responsibility of state and church in the slow pace of redistribution The Church, moreover, bears a particular moral burden\u2014not only because of its institutional landholdings but also due to its historical complicity. Drawing on theological frameworks such as Jubilee and restorative justice, ecclesial entities have the capacity\u2014and obligation\u2014to go beyond advocacy to participate actively in restitution. The \u201clocust theology\u201d of entitlement, which enabled colonial land appropriation, must be replaced with theologies of stewardship and reparative justice. [...] ## Intersections of land, identity, and dignity In theological terms",
+      "tags": [
+        "history_memory"
+      ],
+      "title": "Frontiers | Land, church, and the politics of memory in post-1994 South Africa",
+      "truth_assessment": "weak_scholarly_candidate",
+      "url": "https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2025.1699497/full",
+      "year": null
+    },
+    {
+      "authors": [],
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated score below 7",
+        "label weak_scholarly_candidate is not eligible",
+        "missing DOI or author/year metadata",
+        "automated warning present",
+        "open-web source requires manual review"
+      ],
+      "automated_evidence_label": "weak_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "broad open-web search result",
+        "summary or abstract metadata available",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 4,
+      "automated_evidence_warnings": [
+        "open-web result: require corroboration before strengthening claims"
+      ],
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
+      "corroborating_source_count": 7573,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 0,
+      "discovery_page": 1,
+      "doi": "",
+      "evaluation_use": "use as a lead or question generator, not strong evidence",
+      "id": "https://www.tandfonline.com/doi/abs/10.1080/1462317x.2022.2139227",
+      "layer_review_prompts": [
+        "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences.",
+        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
+        "Separate psychological/social process from theological interpretation and note clinical limits."
+      ],
+      "layer_routes": [
+        "history_inputs",
+        "theologians",
+        "psychology_inputs"
+      ],
+      "primary_layer": "history_inputs",
+      "provider": "Tavily Search",
+      "quality": "open web result",
+      "relevance_score": 0.6658453,
+      "review_status": "machine_assessed_weak_scholarly_candidate",
+      "source_type": "open web result via Tavily",
+      "summary": "# Imperialism of the Mind: Decolonial Theological Approaches to Traumatic Memory ## ABSTRACT Individuals are fundamentally connected to others in a way that can create ground for a thicker description of \u201cshared humanity\u201d and for liberatory practices of memory. Political theology provides a necessary space to forge theoretical and practical connections between the personal and political natures of race, trauma, and god-talk that are essential to move toward justice. [...] ## Notes Shawn Copeland\u2019s deeply rooted, praxis-oriented political theology: that theology is active, that interpretation, conversion and social transformation are inextricably linked, and that the theologian is active in h",
+      "tags": [
+        "history_memory"
+      ],
+      "title": "Imperialism of the Mind: Decolonial Theological Approaches to Traumatic Memory: Political Theology: Vol 24, No 6",
+      "truth_assessment": "weak_scholarly_candidate",
+      "url": "https://www.tandfonline.com/doi/abs/10.1080/1462317X.2022.2139227",
+      "year": null
+    },
+    {
+      "authors": [],
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated score below 7",
+        "label weak_scholarly_candidate is not eligible",
+        "open-web source requires manual review"
+      ],
+      "automated_evidence_label": "weak_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "broad open-web search result",
+        "trusted archive, university, government, museum, library, or public-domain domain",
+        "summary or abstract metadata available",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 6,
+      "automated_evidence_warnings": [],
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
+      "corroborating_source_count": 10443,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 0,
+      "discovery_page": 1,
+      "doi": "",
+      "evaluation_use": "use as a lead or question generator, not strong evidence",
+      "id": "https://www.academia.edu/15062809/on_historical_injustice_and_the_art_of_forgetting",
+      "layer_review_prompts": [
+        "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences.",
+        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
+        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
+        "Separate psychological/social process from theological interpretation and note clinical limits.",
         "Name the failure condition and whether the pattern holds, breaks, or needs revision."
       ],
       "layer_routes": [
-        "human_stories",
-        "psychology_inputs",
+        "history_inputs",
         "theologians",
+        "visual_art",
+        "psychology_inputs",
         "pattern_tests"
       ],
-      "media_kind": "podcast",
-      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
-      "primary_layer": "human_stories",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "requires_multimodal_review": true,
-      "review_status": "machine_assessed_strong_scholarly_candidate",
-      "source_type": "dissertation",
-      "summary": "OpenAlex abstract metadata available.",
+      "primary_layer": "history_inputs",
+      "provider": "Tavily Search",
+      "quality": "open web result",
+      "relevance_score": 0.6556668,
+      "review_status": "machine_assessed_weak_scholarly_candidate",
+      "source_type": "open web result via Tavily",
+      "summary": "# On historical injustice and the art of forgetting ## FAQ's Promoting forgetting alongside memory may undermine historical justice, especially concerning experiences of trauma like apartheid and the Holocaust. Why do some theorists argue for an art of forgetting?add Scholars like Paul Ricoeur suggest forgetting facilitates emotional healing, preventing past memories from perpetuating anger and hatred. ## Related topics Systematic TheologyMemory StudiesSouth African history Last updated Title Abstract Key Takeaways FAQs References 1 of 13",
       "tags": [
-        "podcast_testimony_patterns"
+        "history_memory"
       ],
-      "title": "From Where I Stand: An Analysis of Female Software Engineers Struggling for Acceptance in I.T. Careers",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://ir.stthomas.edu/caps_ed_lead_docdiss/129",
-      "year": 2023
+      "title": "(PDF) On historical injustice and the art of forgetting",
+      "truth_assessment": "weak_scholarly_candidate",
+      "url": "https://www.academia.edu/15062809/On_historical_injustice_and_the_art_of_forgetting",
+      "year": null
+    },
+    {
+      "authors": [],
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated score below 7",
+        "label weak_scholarly_candidate is not eligible",
+        "missing DOI or author/year metadata",
+        "automated warning present",
+        "open-web source requires manual review"
+      ],
+      "automated_evidence_label": "weak_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "broad open-web search result",
+        "summary or abstract metadata available",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 4,
+      "automated_evidence_warnings": [
+        "open-web result: require corroboration before strengthening claims"
+      ],
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
+      "corroborating_source_count": 10340,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 0,
+      "discovery_page": 1,
+      "doi": "",
+      "evaluation_use": "use as a lead or question generator, not strong evidence",
+      "id": "https://journals.sagepub.com/doi/full/10.1177/17506980261504582",
+      "layer_review_prompts": [
+        "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences.",
+        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
+        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
+        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit."
+      ],
+      "layer_routes": [
+        "history_inputs",
+        "theologians",
+        "visual_art",
+        "all_texts"
+      ],
+      "primary_layer": "history_inputs",
+      "provider": "Tavily Search",
+      "quality": "open web result",
+      "relevance_score": 0.71042746,
+      "review_status": "machine_assessed_weak_scholarly_candidate",
+      "source_type": "open web result via Tavily",
+      "summary": "# Introduction ## Religion as mnemonic infrastructure: From classical theory to a post-secular reframing Through stories of martyrdom, persecution, sacrifice and redemption, and their ritual enactment, religious traditions provide frameworks for confronting catastrophe and restoring collective coherence. According to Hervieu-L\u00e9ger, this chain becomes fragile in Western modern societies. Processes of individualization, secularization and social mobility have disrupted intergenerational transmission. As a result, religion risks losing its function as a stable transmitter of social memory. [...] The proliferation of museums, memorial sites and heritage institutions has often displaced religion ",
+      "tags": [
+        "history_memory"
+      ],
+      "title": "Religion, memory and the making of resilience: Post-secular insights from Central and Southeast Europe - Karin Roginer Hofmeister, Zuzanna Bogumi\u0142, 2026",
+      "truth_assessment": "weak_scholarly_candidate",
+      "url": "https://journals.sagepub.com/doi/full/10.1177/17506980261504582",
+      "year": null
+    },
+    {
+      "authors": [],
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated score below 7",
+        "label weak_scholarly_candidate is not eligible",
+        "missing DOI or author/year metadata",
+        "automated warning present",
+        "open-web source requires manual review"
+      ],
+      "automated_evidence_label": "weak_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "broad open-web search result",
+        "summary or abstract metadata available",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 4,
+      "automated_evidence_warnings": [
+        "open-web result: require corroboration before strengthening claims"
+      ],
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
+      "corroborating_source_count": 12579,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 0,
+      "discovery_page": 1,
+      "doi": "",
+      "evaluation_use": "use as a lead or question generator, not strong evidence",
+      "id": "https://readingreligion.org/9781498526388",
+      "layer_review_prompts": [
+        "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences.",
+        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
+        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
+        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit.",
+        "Separate psychological/social process from theological interpretation and note clinical limits."
+      ],
+      "layer_routes": [
+        "history_inputs",
+        "theologians",
+        "visual_art",
+        "all_texts",
+        "psychology_inputs",
+        "pattern_tests"
+      ],
+      "primary_layer": "history_inputs",
+      "provider": "Tavily Search",
+      "quality": "open web result",
+      "relevance_score": 0.69678426,
+      "review_status": "machine_assessed_weak_scholarly_candidate",
+      "source_type": "open web result via Tavily",
+      "summary": "# Memory and Hope ## Forgiveness, Healing, and Interfaith Relations The first theme is that of the \u201cfluidity and malleability of memory\u201d (5), which relates to the papers by Meir Sendor and Florea Keshgegian. Part of Sendor\u2019s aim is to show that even those collective traumas that were endured thousands of years ago, such as the subjugation of the Jews in Egypt prior to the Exodus, can be revisited through a new lens. [...] For example, memory may help individuals recognize that their personal forms of suffering are a general condition shared by all but, at the same time, memory can bind individuals to particular identities or understandings of the past that inhibit their spiritual development",
+      "tags": [
+        "history_memory"
+      ],
+      "title": "Memory and Hope - Reading Religion",
+      "truth_assessment": "weak_scholarly_candidate",
+      "url": "https://readingreligion.org/9781498526388",
+      "year": null
     },
     {
       "authors": [
-        "Karin Hofmeisterov\u00e1",
-        "Zuzanna Bogumi\u0142"
+        "James Andrew Estes"
       ],
       "auto_review_approval": "approved_for_review_queue",
       "auto_review_approval_reasons": [
@@ -1319,22 +901,19 @@
         "author metadata present",
         "publication year present",
         "recognized scholarly source type",
-        "summary or abstract metadata available",
         "many routed corroborating candidates"
       ],
-      "automated_evidence_score": 11,
+      "automated_evidence_score": 10,
       "automated_evidence_warnings": [],
-      "citation_count": 0,
       "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 5731,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 35,
-      "discovery_page": 8,
-      "doi": "https://doi.org/10.1177/17506980261504582",
+      "copyright_note": "Metadata and short abstract summary only; do not store full copyrighted text.",
+      "corroborating_source_count": 5738,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 50,
+      "discovery_page": 11,
+      "doi": "10.31046/tl.v11i1.504",
       "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.1177/17506980261504582",
-      "is_retracted": false,
+      "id": "10.31046/tl.v11i1.504",
       "layer_review_prompts": [
         "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences.",
         "Check named theologian, era, primary source, doctrine, disagreement, and pressure point."
@@ -1343,26 +922,342 @@
         "history_inputs",
         "theologians"
       ],
-      "opencitations_checked_at": "2026-12-23",
+      "opencitations_checked_at": "2026-12-25",
       "opencitations_citation_count": 0,
       "opencitations_reference_count": 0,
       "primary_layer": "history_inputs",
-      "provider": "OpenAlex",
+      "provider": "Crossref",
       "quality": "scholarly metadata",
       "review_status": "auto_approved_for_review_queue",
-      "source_type": "article",
-      "summary": "OpenAlex abstract metadata available.",
+      "source_type": "journal-article",
+      "summary": "",
       "tags": [
         "history_memory"
       ],
-      "title": "Religion, memory and the making of resilience: Post-secular insights from Central and Southeast Europe",
+      "title": "Church History: An Introduction to Research Methods and Resources",
       "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.1177/17506980261504582",
-      "year": 2026
+      "url": "https://doi.org/10.31046/tl.v11i1.504",
+      "year": 2018
+    },
+    {
+      "authors": [],
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated score below 7",
+        "label weak_scholarly_candidate is not eligible",
+        "open-web source requires manual review"
+      ],
+      "automated_evidence_label": "weak_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "broad open-web search result",
+        "trusted archive, university, government, museum, library, or public-domain domain",
+        "summary or abstract metadata available",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 6,
+      "automated_evidence_warnings": [],
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
+      "corroborating_source_count": 8613,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 0,
+      "discovery_page": 1,
+      "doi": "",
+      "evaluation_use": "use as a lead or question generator, not strong evidence",
+      "id": "https://www.academia.edu/71470033/living_at_the_edge_of_empire_can_christianity_prevail_and_be_effective_a_theological_response_to_the_historical_struggle_between_empire_and_christianity",
+      "layer_review_prompts": [
+        "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences.",
+        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
+        "Name the failure condition and whether the pattern holds, breaks, or needs revision."
+      ],
+      "layer_routes": [
+        "history_inputs",
+        "theologians",
+        "pattern_tests"
+      ],
+      "primary_layer": "history_inputs",
+      "provider": "Tavily Search",
+      "quality": "open web result",
+      "relevance_score": 0.69440633,
+      "review_status": "machine_assessed_weak_scholarly_candidate",
+      "source_type": "open web result via Tavily",
+      "summary": "# Abstract America\u2019s predispositions regarding empire and colonialism, South Africa\u2019s (neo-) colonialism and leanings toward empire in Africa, and the reactions of the World Alliance of Reformed Churches and the Lutheran World Federation are researched and portrayed. The historical research is underscored by a perspective on the concerns surrounding gospel and empire. [...] The study concludes with a theological perspective on Christ\u2019s reign over the entire world, and a brief reflection on how the injustice and self-enrichment of the empire is conquered by his love, service and justice, and the transformative engagement of Christianity with empire. ... Read more description See full PDF down",
+      "tags": [
+        "history_memory"
+      ],
+      "title": "Living at the edge of empire: can Christianity prevail and be effective? A theological response to the historical struggle between empire and Christianity",
+      "truth_assessment": "weak_scholarly_candidate",
+      "url": "https://www.academia.edu/71470033/Living_at_the_edge_of_empire_can_Christianity_prevail_and_be_effective_A_theological_response_to_the_historical_struggle_between_empire_and_Christianity",
+      "year": null
+    },
+    {
+      "authors": [],
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated score below 7",
+        "label weak_scholarly_candidate is not eligible",
+        "open-web source requires manual review"
+      ],
+      "automated_evidence_label": "weak_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "broad open-web search result",
+        "trusted archive, university, government, museum, library, or public-domain domain",
+        "summary or abstract metadata available",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 6,
+      "automated_evidence_warnings": [],
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
+      "corroborating_source_count": 9839,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 0,
+      "discovery_page": 1,
+      "doi": "",
+      "evaluation_use": "use as a lead or question generator, not strong evidence",
+      "id": "https://repository.uwtsd.ac.uk/id/eprint/408/1/kiran%20lotay.pdf",
+      "layer_review_prompts": [
+        "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences.",
+        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
+        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading.",
+        "Name the failure condition and whether the pattern holds, breaks, or needs revision."
+      ],
+      "layer_routes": [
+        "history_inputs",
+        "theologians",
+        "visual_art",
+        "pattern_tests"
+      ],
+      "primary_layer": "history_inputs",
+      "provider": "Tavily Search",
+      "quality": "open web result",
+      "relevance_score": 0.60620713,
+      "review_status": "machine_assessed_weak_scholarly_candidate",
+      "source_type": "open web result via Tavily",
+      "summary": "# Contra Imperium: ## Biblical Foundations of an Anti-Imperial Theology It has frequently highlighted the disturbing parallels between the Western economy and the injustice of Babylon in its reading of Revelation. A response to this injustice has also been articulated in the last decade through the anti-imperial interpretation of Paul's letters by Richard A. Horsley and others. [...] The model is partly vindicated by the grim fact that it reveals in both situations the characteristics of Babylon and the Beasts which lead to their destruction. Unfortunately, Richard Horsley's anti-imperial vision provides only a partial response to this recognition. The opposition of the Church to the unjust ",
+      "tags": [
+        "history_memory"
+      ],
+      "title": "Contra Imperium:",
+      "truth_assessment": "weak_scholarly_candidate",
+      "url": "https://repository.uwtsd.ac.uk/id/eprint/408/1/KIRAN%20LOTAY.pdf",
+      "year": null
+    },
+    {
+      "authors": [],
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated score below 7",
+        "label weak_scholarly_candidate is not eligible",
+        "missing DOI or author/year metadata",
+        "automated warning present",
+        "open-web source requires manual review"
+      ],
+      "automated_evidence_label": "weak_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "broad open-web search result",
+        "summary or abstract metadata available",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 4,
+      "automated_evidence_warnings": [
+        "open-web result: require corroboration before strengthening claims"
+      ],
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
+      "corroborating_source_count": 5739,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 0,
+      "discovery_page": 1,
+      "doi": "",
+      "evaluation_use": "use as a lead or question generator, not strong evidence",
+      "id": "https://www.joergrieger.com/theology-and-empire",
+      "layer_review_prompts": [
+        "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences.",
+        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point."
+      ],
+      "layer_routes": [
+        "history_inputs",
+        "theologians"
+      ],
+      "primary_layer": "history_inputs",
+      "provider": "Tavily Search",
+      "quality": "open web result",
+      "relevance_score": 0.5661984,
+      "review_status": "machine_assessed_weak_scholarly_candidate",
+      "source_type": "open web result via Tavily",
+      "summary": "# Can theology make a difference? In this context, theology can show that there are other ways of life and that empire can never really achieve absolute control. The ministry of Jesus that resisted the oppression of the Roman Empire continues to inspire churches to identify alternative ways of life and to take up sides with those exploited and excluded by empire today in resistance to empire. [...] If theology does not account for the ways empire has influenced Christian history and continues to influence the thought and practices of Christians today, then theology is bound to reinforce imperial ways of life and legitimate imperialism today in the name of God.",
+      "tags": [
+        "history_memory"
+      ],
+      "title": "Theology and Empire \u2014 Joerg Rieger",
+      "truth_assessment": "weak_scholarly_candidate",
+      "url": "https://www.joergrieger.com/theology-and-empire",
+      "year": null
+    },
+    {
+      "authors": [],
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated score below 7",
+        "label weak_scholarly_candidate is not eligible",
+        "open-web source requires manual review"
+      ],
+      "automated_evidence_label": "weak_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "broad open-web search result",
+        "trusted archive, university, government, museum, library, or public-domain domain",
+        "summary or abstract metadata available",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 6,
+      "automated_evidence_warnings": [],
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
+      "corroborating_source_count": 6318,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 0,
+      "discovery_page": 1,
+      "doi": "",
+      "evaluation_use": "use as a lead or question generator, not strong evidence",
+      "id": "https://www.academia.edu/11599814/translating_culture_specific_conceptual_metaphors_in_religious_texts_in_translation_practice_course",
+      "layer_review_prompts": [
+        "Track original language, translation range, metaphor, grammar, culture, and rival reading.",
+        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit.",
+        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading."
+      ],
+      "layer_routes": [
+        "world_languages",
+        "all_texts",
+        "visual_art"
+      ],
+      "primary_layer": "world_languages",
+      "provider": "Tavily Search",
+      "quality": "open web result",
+      "relevance_score": 0.66082937,
+      "review_status": "machine_assessed_weak_scholarly_candidate",
+      "source_type": "open web result via Tavily",
+      "summary": "# Translating Culture-specific Conceptual Metaphors in Religious Texts in translation practice course ## Abstract This article aimed at investigating translation problems caused by culture-specific conceptual metaphors in religious texts and ways to translate and overcome them. The research experiment was conducted in translation practice courses for students majoring in English translation at University of the Humanities from 2012 to December, 2014. Metaphors are found to play a main role in the religious texts. [...] ## Related papers Besides, the translator has not employed any new starategy in rendering the metaphors into the target language apart from those proposed by Newmark. The find",
+      "tags": [
+        "world_languages_translation"
+      ],
+      "title": "(DOC) Translating Culture-specific Conceptual Metaphors in Religious Texts in translation practice course",
+      "truth_assessment": "weak_scholarly_candidate",
+      "url": "https://www.academia.edu/11599814/Translating_Culture_specific_Conceptual_Metaphors_in_Religious_Texts_in_translation_practice_course",
+      "year": null
+    },
+    {
+      "authors": [],
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated score below 7",
+        "label weak_scholarly_candidate is not eligible",
+        "missing DOI or author/year metadata",
+        "automated warning present",
+        "open-web source requires manual review"
+      ],
+      "automated_evidence_label": "weak_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "broad open-web search result",
+        "summary or abstract metadata available",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 4,
+      "automated_evidence_warnings": [
+        "open-web result: require corroboration before strengthening claims"
+      ],
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
+      "corroborating_source_count": 6318,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 0,
+      "discovery_page": 1,
+      "doi": "",
+      "evaluation_use": "use as a lead or question generator, not strong evidence",
+      "id": "https://benjamins.com/catalog/aral.11.1.05cro",
+      "layer_review_prompts": [
+        "Track original language, translation range, metaphor, grammar, culture, and rival reading.",
+        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit.",
+        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading."
+      ],
+      "layer_routes": [
+        "world_languages",
+        "all_texts",
+        "visual_art"
+      ],
+      "primary_layer": "world_languages",
+      "provider": "Tavily Search",
+      "quality": "open web result",
+      "relevance_score": 0.62555254,
+      "review_status": "machine_assessed_weak_scholarly_candidate",
+      "source_type": "open web result via Tavily",
+      "summary": "# Translating metaphors We may 1) leave the metaphor literal, 2) render it a simile, 3) make explicit one or more of the parts, 4) use a cultural substitute or 5) drop the metaphor and translate the meaning. Making all 5 parts explicit may skew the focus or result in unnatural style. Share via WhatsApp References (5) References Beekman, J. and J. Callow (1974) Translating the Word of God. Dallas, TX, Summer Institute of Linguistics.",
+      "tags": [
+        "world_languages_translation"
+      ],
+      "title": "Translating metaphors",
+      "truth_assessment": "weak_scholarly_candidate",
+      "url": "https://benjamins.com/catalog/aral.11.1.05cro",
+      "year": null
+    },
+    {
+      "authors": [],
+      "auto_review_approval": "not_auto_approved",
+      "auto_review_approval_scope": "manual_review_required",
+      "auto_review_approval_warnings": [
+        "automated score below 7",
+        "label weak_scholarly_candidate is not eligible",
+        "open-web source requires manual review"
+      ],
+      "automated_evidence_label": "weak_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "broad open-web search result",
+        "trusted archive, university, government, museum, library, or public-domain domain",
+        "summary or abstract metadata available",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 6,
+      "automated_evidence_warnings": [],
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Open web search metadata and short snippet only; do not store full copyrighted text.",
+      "corroborating_source_count": 4009,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 0,
+      "discovery_page": 1,
+      "doi": "",
+      "evaluation_use": "use as a lead or question generator, not strong evidence",
+      "id": "https://blogs.corban.edu/ministry/index.php/2015/07/speaking-of-sin-conceptual-metaphor-and-cultural-divide",
+      "layer_review_prompts": [
+        "Track original language, translation range, metaphor, grammar, culture, and rival reading.",
+        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit."
+      ],
+      "layer_routes": [
+        "world_languages",
+        "all_texts"
+      ],
+      "primary_layer": "world_languages",
+      "provider": "Tavily Search",
+      "quality": "open web result",
+      "relevance_score": 0.6178009,
+      "review_status": "machine_assessed_weak_scholarly_candidate",
+      "source_type": "open web result via Tavily",
+      "summary": "# Speaking of Sin: Conceptual Metaphor and Cultural Divide We are familiar with the need to avoid \u201cChristianese,\u201d and some are adept at expressing Biblical truths in contemporary language. But good translators must go beyond substituting a word in the source language for one in the target language. Good translators also study the culture and the conceptualizations of the source community \u2013 in this case the Biblical cultures and languages \u2013 and those of the target community, i.e., non-believers.",
+      "tags": [
+        "world_languages_translation"
+      ],
+      "title": "Speaking of Sin: Conceptual Metaphor and Cultural Divide | Dedicated Journal",
+      "truth_assessment": "weak_scholarly_candidate",
+      "url": "https://blogs.corban.edu/ministry/index.php/2015/07/speaking-of-sin-conceptual-metaphor-and-cultural-divide",
+      "year": null
     },
     {
       "authors": [
-        "Timothy M. Matovina"
+        "Vanessa Watts"
       ],
       "auto_review_approval": "approved_for_review_queue",
       "auto_review_approval_reasons": [
@@ -1377,540 +1272,48 @@
         "DOI or stable scholarly identifier present",
         "author metadata present",
         "publication year present",
-        "recognized scholarly source type",
         "summary or abstract metadata available",
+        "some citation signal",
         "many routed corroborating candidates"
       ],
       "automated_evidence_score": 11,
       "automated_evidence_warnings": [],
-      "citation_count": 0,
+      "citation_count": 15,
       "confidence_effect": "none_until_human_review",
       "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 5048,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 15,
-      "discovery_page": 4,
-      "doi": "https://doi.org/10.1017/hor.2026.10127",
+      "corroborating_source_count": 4008,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 55,
+      "discovery_page": 12,
+      "doi": "https://doi.org/10.83197/7442",
       "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.1017/hor.2026.10127",
+      "id": "https://doi.org/10.83197/7442",
       "is_retracted": false,
       "layer_review_prompts": [
         "Track original language, translation range, metaphor, grammar, culture, and rival reading.",
-        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit.",
-        "Read the tradition on its own terms; do not flatten it into Christian categories."
+        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit."
       ],
       "layer_routes": [
         "world_languages",
-        "all_texts",
-        "other_religious_texts"
+        "all_texts"
       ],
       "primary_layer": "world_languages",
       "provider": "OpenAlex",
       "quality": "scholarly metadata",
       "review_status": "auto_approved_for_review_queue",
-      "source_type": "article",
+      "source_type": "dissertation",
       "summary": "OpenAlex abstract metadata available.",
       "tags": [
-        "world_language_source_sampling"
+        "world_languages_translation"
       ],
-      "title": "The Indigenous Origins of the Guadalupe Tradition",
+      "title": "Re-Meaning the Sacred: Colonial Damage and Indigenous Cosmologies",
       "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.1017/hor.2026.10127",
-      "year": 2026
+      "url": "http://hdl.handle.net/1974/15058",
+      "year": 2016
     },
     {
       "authors": [
-        "Soliyev Otabek Davlatjon o'g'li"
-      ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "stable DOI present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "author metadata present",
-        "publication year present",
-        "recognized scholarly source type",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 11,
-      "automated_evidence_warnings": [],
-      "citation_count": 0,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 10057,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 35,
-      "discovery_page": 8,
-      "doi": "https://doi.org/10.5281/zenodo.21806813",
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.5281/zenodo.21806813",
-      "is_retracted": false,
-      "layer_review_prompts": [
-        "Separate psychological/social process from theological interpretation and note clinical limits.",
-        "Name the failure condition and whether the pattern holds, breaks, or needs revision.",
-        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
-        "Verify qualified sources and counterarguments before strengthening science or suffering claims."
-      ],
-      "layer_routes": [
-        "psychology_inputs",
-        "pattern_tests",
-        "human_stories",
-        "deep_sources"
-      ],
-      "primary_layer": "psychology_inputs",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "article",
-      "summary": "OpenAlex abstract metadata available.",
-      "tags": [
-        "pattern_perception_divine_response"
-      ],
-      "title": "THE RELATIONSHIP BETWEEN INDIVIDUAL PSYCHOLOGICAL CHARACTERISTICS AND THE PERCEPTION OF RELIGIOUS INFORMATION",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.5281/zenodo.21806813",
-      "year": 2026
-    },
-    {
-      "authors": [
-        "Wren GH",
-        "Williams EA",
-        "Robb KA"
-      ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "stable DOI present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "author metadata present",
-        "publication year present",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 10,
-      "automated_evidence_warnings": [],
-      "citation_count": 0,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata and short abstract summary only; do not store full copyrighted text.",
-      "corroborating_source_count": 11059,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 20,
-      "discovery_page": 5,
-      "doi": "10.1080/21642850.2026.2776963",
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "10.1080/21642850.2026.2776963",
-      "layer_review_prompts": [
-        "Separate psychological/social process from theological interpretation and note clinical limits.",
-        "Name the failure condition and whether the pattern holds, breaks, or needs revision.",
-        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
-        "Verify qualified sources and counterarguments before strengthening science or suffering claims.",
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading."
-      ],
-      "layer_routes": [
-        "psychology_inputs",
-        "pattern_tests",
-        "human_stories",
-        "deep_sources",
-        "visual_art"
-      ],
-      "primary_layer": "psychology_inputs",
-      "provider": "Europe PMC",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "scholarly metadata",
-      "summary": "Background Colorectal cancer (CRC) is the fourth most common cancer in the UK, yet uptake of bowel cancer screening remains suboptimal, particularly among individuals from minority ethnic backgrounds and socioeconomically deprived communities. Behavioural science suggests that interventions targeting both motivation and planning may improve screening engagement, but evidence on their acceptability and feasibility within the UK context is limited. This paper reports the development and adaptation of two behaviour change interventions to support uptake of the Faecal Immunochemical Test (FIT) for colorectal cancer screening for the BENE-FIT trial: a combined social norm-based motivation and a v",
-      "tags": [
-        "pattern_perception_divine_response"
-      ],
-      "title": "Developing a combined motivation and planning intervention to increase uptake of colorectal cancer screening: a mixed\u2011methods, sequential intervention development study in the United Kingdom (UK).",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.1080/21642850.2026.2776963",
-      "year": "2026"
-    },
-    {
-      "authors": [
-        "Steven Joseph Engler",
-        "Dean A. Miller"
-      ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "author and year metadata present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "author metadata present",
-        "publication year present",
-        "recognized scholarly source type",
-        "summary or abstract metadata available",
-        "some citation signal",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 10,
-      "automated_evidence_warnings": [],
-      "citation_count": 2,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 4742,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 45,
-      "discovery_page": 10,
-      "doi": null,
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "http://deathandreligion.plamienok.sk/files/10-daniel%20dubuisson%20the%20western%20construction%20of%20religion.pdf",
-      "is_retracted": false,
-      "layer_review_prompts": [
-        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit.",
-        "Read the tradition on its own terms; do not flatten it into Christian categories.",
-        "Use summaries or public-domain material only; preserve ambiguity and rival interpretations."
-      ],
-      "layer_routes": [
-        "all_texts",
-        "other_religious_texts",
-        "modern_literature"
-      ],
-      "primary_layer": "all_texts",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "article",
-      "summary": "OpenAlex abstract metadata available.",
-      "tags": [
-        "global_text_traditions"
-      ],
-      "title": "Review symposium Daniel Dubuisson, The Western Construction of Religion",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "http://deathandreligion.plamienok.sk/files/10-Daniel%20Dubuisson%20The%20Western%20Construction%20of%20Religion.pdf",
-      "year": 2006
-    },
-    {
-      "authors": [
-        "Marja-Liisa Kein\u00e4nen"
-      ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "author and year metadata present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "author metadata present",
-        "publication year present",
-        "recognized scholarly source type",
-        "summary or abstract metadata available",
-        "some citation signal",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 10,
-      "automated_evidence_warnings": [],
-      "citation_count": 19,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 4742,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 45,
-      "discovery_page": 10,
-      "doi": null,
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "http://urn.kb.se/resolve?urn=urn:nbn:se:su:diva-41673",
-      "is_retracted": false,
-      "layer_review_prompts": [
-        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit.",
-        "Read the tradition on its own terms; do not flatten it into Christian categories.",
-        "Use summaries or public-domain material only; preserve ambiguity and rival interpretations."
-      ],
-      "layer_routes": [
-        "all_texts",
-        "other_religious_texts",
-        "modern_literature"
-      ],
-      "primary_layer": "all_texts",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "book",
-      "summary": "OpenAlex abstract metadata available.",
-      "tags": [
-        "global_text_traditions"
-      ],
-      "title": "Perspectives on Women's Everyday Religion",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:su:diva-41673",
-      "year": 2010
-    },
-    {
-      "authors": [
-        "R. Gordon Zyne"
-      ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "stable DOI present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "author metadata present",
-        "publication year present",
-        "recognized scholarly source type",
-        "summary or abstract metadata available",
-        "some citation signal",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 12,
-      "automated_evidence_warnings": [],
-      "citation_count": 1,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 4742,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 55,
-      "discovery_page": 12,
-      "doi": "https://doi.org/10.5281/zenodo.25212674",
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.5281/zenodo.25212674",
-      "is_retracted": false,
-      "layer_review_prompts": [
-        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit.",
-        "Read the tradition on its own terms; do not flatten it into Christian categories.",
-        "Use summaries or public-domain material only; preserve ambiguity and rival interpretations."
-      ],
-      "layer_routes": [
-        "all_texts",
-        "other_religious_texts",
-        "modern_literature"
-      ],
-      "opencitations_checked_at": "2026-12-23",
-      "opencitations_citation_count": 0,
-      "opencitations_reference_count": 0,
-      "primary_layer": "all_texts",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "book-chapter",
-      "summary": "OpenAlex abstract metadata available.",
-      "tags": [
-        "global_text_traditions"
-      ],
-      "title": "The Eternal Now: Interpreting Scripture as the Present Experience of God",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.5281/zenodo.25212674",
-      "year": 2026
-    },
-    {
-      "authors": [
-        "Laszlo Pokorny"
-      ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "stable DOI present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "author metadata present",
-        "publication year present",
-        "recognized scholarly source type",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 11,
-      "automated_evidence_warnings": [],
-      "citation_count": 0,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 7960,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 40,
-      "discovery_page": 9,
-      "doi": "https://doi.org/10.5281/zenodo.21525008",
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.5281/zenodo.21525008",
-      "is_retracted": false,
-      "layer_review_prompts": [
-        "Use summaries or public-domain material only; preserve ambiguity and rival interpretations.",
-        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit.",
-        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering."
-      ],
-      "layer_routes": [
-        "modern_literature",
-        "all_texts",
-        "human_stories"
-      ],
-      "opencitations_checked_at": "2026-12-23",
-      "opencitations_citation_count": 0,
-      "opencitations_reference_count": 0,
-      "primary_layer": "modern_literature",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "article",
-      "summary": "OpenAlex abstract metadata available.",
-      "tags": [
-        "modern_literature_meaning"
-      ],
-      "title": "Apostle to the Gentiles: Paul's Post-Conversion Theological Development, Missionary Praxis, and Ecclesial Legacy in the Formation of Early Christianity",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.5281/zenodo.21525008",
-      "year": 2026
-    },
-    {
-      "authors": [
-        "Tim Noens"
-      ],
-      "auto_review_approval": "not_auto_approved",
-      "auto_review_approval_scope": "manual_review_required",
-      "auto_review_approval_warnings": [
-        "automated warning present"
-      ],
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "author metadata present",
-        "publication year present",
-        "recognized scholarly source type",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 11,
-      "automated_evidence_warnings": [
-        "media candidate: inspect image/video/audio and capture caption or transcript before strengthening claims"
-      ],
-      "citation_count": 0,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 10456,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 45,
-      "discovery_page": 10,
-      "doi": "https://doi.org/10.1400/239854",
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.1400/239854",
-      "is_retracted": false,
-      "layer_review_prompts": [
-        "Classify the cultural domain and practical consequences before making theological claims.",
-        "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences.",
-        "Separate psychological/social process from theological interpretation and note clinical limits.",
-        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit."
-      ],
-      "layer_routes": [
-        "cultural_inputs",
-        "history_inputs",
-        "psychology_inputs",
-        "all_texts"
-      ],
-      "media_kind": "podcast",
-      "media_review_prompt": "Evaluate the actual media, not only the title/snippet. Capture a short caption or transcript note, source context, rights status, smallest allowed claim, and at least one counter-reading before strengthening a pattern.",
-      "opencitations_checked_at": "2026-12-23",
-      "opencitations_citation_count": 0,
-      "opencitations_reference_count": 0,
-      "primary_layer": "cultural_inputs",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "requires_multimodal_review": true,
-      "review_status": "machine_assessed_strong_scholarly_candidate",
-      "source_type": "article",
-      "summary": "OpenAlex abstract metadata available.",
-      "tags": [
-        "cultural_practice_patterns"
-      ],
-      "title": "A ritual reading of the Coroebus episode in Statius' Thebaid",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.1400/239854",
-      "year": 2015
-    },
-    {
-      "authors": [
-        "J\u00f6rg Rogge"
-      ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "stable DOI present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "author metadata present",
-        "publication year present",
-        "recognized scholarly source type",
-        "summary or abstract metadata available",
-        "some citation signal",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 12,
-      "automated_evidence_warnings": [],
-      "citation_count": 6,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 7955,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 45,
-      "discovery_page": 10,
-      "doi": "https://doi.org/10.14361/transcript.9783839425312",
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.14361/transcript.9783839425312",
-      "is_retracted": false,
-      "layer_review_prompts": [
-        "Classify the cultural domain and practical consequences before making theological claims.",
-        "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences.",
-        "Separate psychological/social process from theological interpretation and note clinical limits."
-      ],
-      "layer_routes": [
-        "cultural_inputs",
-        "history_inputs",
-        "psychology_inputs"
-      ],
-      "opencitations_checked_at": "2026-12-23",
-      "opencitations_citation_count": 0,
-      "opencitations_reference_count": 0,
-      "primary_layer": "cultural_inputs",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "book",
-      "summary": "OpenAlex abstract metadata available.",
-      "tags": [
-        "cultural_practice_patterns"
-      ],
-      "title": "Making Sense as a Cultural Practice: Historical Perspectives",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.14361/transcript.9783839425312",
-      "year": 2013
-    },
-    {
-      "authors": [
-        "Anna Abram"
+        "Benjam\u00edn Rojas Yauri"
       ],
       "auto_review_approval": "approved_for_review_queue",
       "auto_review_approval_reasons": [
@@ -1924,48 +1327,50 @@
         "scholarly metadata provider",
         "author metadata present",
         "publication year present",
-        "recognized scholarly source type",
         "summary or abstract metadata available",
+        "some citation signal",
         "many routed corroborating candidates"
       ],
       "automated_evidence_score": 9,
       "automated_evidence_warnings": [],
-      "citation_count": 0,
+      "citation_count": 1,
       "confidence_effect": "none_until_human_review",
       "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 5726,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 55,
-      "discovery_page": 12,
+      "corroborating_source_count": 2442,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 20,
+      "discovery_page": 5,
       "doi": null,
       "evaluation_use": "can support cautious working claims when corroborated",
-      "id": "https://www.doabooks.org/doab?func=fulltext&uilanguage=en&rid=26230",
+      "id": "http://hdl.handle.net/10019.1/102671",
       "is_retracted": false,
       "layer_review_prompts": [
-        "Use as general research context until a more specific layer is reviewed.",
-        "Verify qualified sources and counterarguments before strengthening science or suffering claims."
+        "Check lemma, syntax, canonical context, translation history, and scholarly counter-reading.",
+        "Check Christian source context, doctrine, and source quality.",
+        "Track original language, translation range, metaphor, grammar, culture, and rival reading."
       ],
       "layer_routes": [
-        "research_documents",
-        "deep_sources"
+        "biblical_languages",
+        "research_documents/christian_sources",
+        "world_languages"
       ],
-      "primary_layer": "research_documents",
+      "primary_layer": "biblical_languages",
       "provider": "OpenAlex",
       "quality": "scholarly metadata",
       "review_status": "auto_approved_for_review_queue",
-      "source_type": "book",
+      "source_type": "dissertation",
       "summary": "OpenAlex abstract metadata available.",
       "tags": [
-        "general_research_methods"
+        "biblical_languages"
       ],
-      "title": "The Future of Catholic Theological Ethics",
+      "title": "Cosmogonic presuppositions in Hebrews and its first-century philosophical context",
       "truth_assessment": "moderate_scholarly_candidate",
-      "url": "https://www.doabooks.org/doab?func=fulltext&uiLanguage=en&rid=26230",
-      "year": 2018
+      "url": "http://hdl.handle.net/10019.1/102671",
+      "year": 2017
     },
     {
       "authors": [
-        "Sean Ming-Jun Lau"
+        "Neil Van Leeuwen"
       ],
       "auto_review_approval": "approved_for_review_queue",
       "auto_review_approval_reasons": [
@@ -1977,25 +1382,201 @@
       "automated_evidence_label": "strong_scholarly_candidate",
       "automated_evidence_reasons": [
         "scholarly metadata provider",
-        "trusted archive, university, government, museum, library, or public-domain domain",
+        "DOI or stable scholarly identifier present",
+        "author metadata present",
+        "publication year present",
+        "recognized scholarly source type",
+        "high citation signal",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 13,
+      "automated_evidence_warnings": [],
+      "citation_count": 317,
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Metadata only; do not store full copyrighted text.",
+      "corroborating_source_count": 10068,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 15,
+      "discovery_page": 4,
+      "doi": "https://doi.org/10.1016/j.cognition.2014.08.015",
+      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
+      "id": "https://doi.org/10.1016/j.cognition.2014.08.015",
+      "is_retracted": false,
+      "layer_review_prompts": [
+        "Separate psychological/social process from theological interpretation and note clinical limits.",
+        "Name the failure condition and whether the pattern holds, breaks, or needs revision.",
+        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering.",
+        "Verify qualified sources and counterarguments before strengthening science or suffering claims."
+      ],
+      "layer_routes": [
+        "psychology_inputs",
+        "pattern_tests",
+        "human_stories",
+        "deep_sources"
+      ],
+      "primary_layer": "psychology_inputs",
+      "provider": "OpenAlex",
+      "quality": "scholarly metadata",
+      "review_status": "auto_approved_for_review_queue",
+      "source_type": "article",
+      "summary": "",
+      "tags": [
+        "pattern_perception_divine_response"
+      ],
+      "title": "Religious credence is not factual belief",
+      "truth_assessment": "strong_scholarly_candidate",
+      "url": "https://doi.org/10.1016/j.cognition.2014.08.015",
+      "year": 2014
+    },
+    {
+      "authors": [],
+      "auto_review_approval": "approved_for_review_queue",
+      "auto_review_approval_reasons": [
+        "automated score >= 7",
+        "label is moderate_scholarly_candidate",
+        "stable DOI present"
+      ],
+      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
+      "automated_evidence_label": "moderate_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "scholarly metadata provider",
+        "DOI or stable scholarly identifier present",
+        "publication year present",
+        "recognized scholarly source type",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 9,
+      "automated_evidence_warnings": [],
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Metadata and short abstract summary only; do not store full copyrighted text.",
+      "corroborating_source_count": 7966,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 55,
+      "discovery_page": 12,
+      "doi": "10.18574/nyu/9781479818273.003.0012",
+      "evaluation_use": "can support cautious working claims when corroborated",
+      "id": "10.18574/nyu/9781479818273.003.0012",
+      "layer_review_prompts": [
+        "Use summaries or public-domain material only; preserve ambiguity and rival interpretations.",
+        "Classify text tradition, genre, community context, and whether recurrence is broad or overfit.",
+        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering."
+      ],
+      "layer_routes": [
+        "modern_literature",
+        "all_texts",
+        "human_stories"
+      ],
+      "opencitations_checked_at": "2026-12-25",
+      "opencitations_citation_count": 0,
+      "opencitations_reference_count": 0,
+      "primary_layer": "modern_literature",
+      "provider": "Crossref",
+      "quality": "scholarly metadata",
+      "review_status": "auto_approved_for_review_queue",
+      "source_type": "book-chapter",
+      "summary": "",
+      "tags": [
+        "modern_literature_meaning"
+      ],
+      "title": "Acknowledgments",
+      "truth_assessment": "moderate_scholarly_candidate",
+      "url": "https://doi.org/10.18574/nyu/9781479818273.003.0012",
+      "year": 2020
+    },
+    {
+      "authors": [
+        "Bichara Sahely"
+      ],
+      "auto_review_approval": "approved_for_review_queue",
+      "auto_review_approval_reasons": [
+        "automated score >= 7",
+        "label is strong_scholarly_candidate",
+        "stable DOI present"
+      ],
+      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
+      "automated_evidence_label": "strong_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "scholarly metadata provider",
         "DOI or stable scholarly identifier present",
         "author metadata present",
         "publication year present",
         "summary or abstract metadata available",
+        "some citation signal",
         "many routed corroborating candidates"
       ],
-      "automated_evidence_score": 12,
+      "automated_evidence_score": 11,
+      "automated_evidence_warnings": [],
+      "citation_count": 2,
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Metadata only; do not store full copyrighted text.",
+      "corroborating_source_count": 7963,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 40,
+      "discovery_page": 9,
+      "doi": "https://doi.org/10.5281/zenodo.22181113",
+      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
+      "id": "https://doi.org/10.5281/zenodo.22181113",
+      "is_retracted": false,
+      "layer_review_prompts": [
+        "Classify the cultural domain and practical consequences before making theological claims.",
+        "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences.",
+        "Separate psychological/social process from theological interpretation and note clinical limits."
+      ],
+      "layer_routes": [
+        "cultural_inputs",
+        "history_inputs",
+        "psychology_inputs"
+      ],
+      "opencitations_checked_at": "2026-12-25",
+      "opencitations_citation_count": 0,
+      "opencitations_reference_count": 0,
+      "primary_layer": "cultural_inputs",
+      "provider": "OpenAlex",
+      "quality": "scholarly metadata",
+      "review_status": "auto_approved_for_review_queue",
+      "source_type": "preprint",
+      "summary": "OpenAlex abstract metadata available.",
+      "tags": [
+        "cultural_practice_patterns"
+      ],
+      "title": "Conflict, Repair, and Non-Domination: The Political Ethics of Civilizational Healing",
+      "truth_assessment": "strong_scholarly_candidate",
+      "url": "https://doi.org/10.5281/zenodo.22181113",
+      "year": 2026
+    },
+    {
+      "authors": [
+        "Sixbert Sangwa"
+      ],
+      "auto_review_approval": "approved_for_review_queue",
+      "auto_review_approval_reasons": [
+        "automated score >= 7",
+        "label is strong_scholarly_candidate",
+        "stable DOI present"
+      ],
+      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
+      "automated_evidence_label": "strong_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "scholarly metadata provider",
+        "DOI or stable scholarly identifier present",
+        "author metadata present",
+        "publication year present",
+        "recognized scholarly source type",
+        "summary or abstract metadata available",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 11,
       "automated_evidence_warnings": [],
       "citation_count": 0,
       "confidence_effect": "none_until_human_review",
       "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 5726,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 55,
-      "discovery_page": 12,
-      "doi": "https://doi.org/10.5287/ora-nrabevpdn",
+      "corroborating_source_count": 5732,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 10,
+      "discovery_page": 3,
+      "doi": "https://doi.org/10.65655/ocur.m41",
       "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.5287/ora-nrabevpdn",
+      "id": "https://doi.org/10.65655/ocur.m41",
       "is_retracted": false,
       "layer_review_prompts": [
         "Use as general research context until a more specific layer is reviewed.",
@@ -2005,26 +1586,187 @@
         "research_documents",
         "deep_sources"
       ],
-      "opencitations_checked_at": "2026-12-23",
+      "opencitations_checked_at": "2026-12-25",
       "opencitations_citation_count": 0,
       "opencitations_reference_count": 0,
       "primary_layer": "research_documents",
       "provider": "OpenAlex",
       "quality": "scholarly metadata",
       "review_status": "auto_approved_for_review_queue",
-      "source_type": "dissertation",
+      "source_type": "book",
       "summary": "OpenAlex abstract metadata available.",
       "tags": [
         "general_research_methods"
       ],
-      "title": "The relationship between theology and ethics in modern Christian thought",
+      "title": "Marketplace Chaplaincy as Applied Business Theology",
       "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://ora.ox.ac.uk/objects/uuid:b5d36cff-d532-4a45-be6b-22c6f2a31311",
-      "year": 2020
+      "url": "https://doi.org/10.65655/ocur.m41",
+      "year": 2026
     },
     {
       "authors": [
-        "Rudolf Nyandoro"
+        "Makris E."
+      ],
+      "auto_review_approval": "approved_for_review_queue",
+      "auto_review_approval_reasons": [
+        "automated score >= 7",
+        "label is moderate_scholarly_candidate",
+        "author and year metadata present"
+      ],
+      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
+      "automated_evidence_label": "moderate_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "scholarly metadata provider",
+        "trusted archive, university, government, museum, library, or public-domain domain",
+        "author metadata present",
+        "publication year present",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 9,
+      "automated_evidence_warnings": [],
+      "citation_count": 0,
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Metadata and short abstract summary only; do not store full copyrighted text.",
+      "corroborating_source_count": 5732,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 55,
+      "discovery_page": 12,
+      "doi": "",
+      "evaluation_use": "can support cautious working claims when corroborated",
+      "id": "https://www.ncbi.nlm.nih.gov/pmc/articles/pmc13898482/?tool=ebi",
+      "layer_review_prompts": [
+        "Use as general research context until a more specific layer is reviewed.",
+        "Verify qualified sources and counterarguments before strengthening science or suffering claims."
+      ],
+      "layer_routes": [
+        "research_documents",
+        "deep_sources"
+      ],
+      "primary_layer": "research_documents",
+      "provider": "Europe PMC",
+      "quality": "scholarly metadata",
+      "review_status": "auto_approved_for_review_queue",
+      "source_type": "scholarly metadata",
+      "summary": "",
+      "tags": [
+        "general_research_methods"
+      ],
+      "title": "The prior misalignment problem of human self-misalignment and the challenge of AI alignment",
+      "truth_assessment": "moderate_scholarly_candidate",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13898482/?tool=EBI",
+      "year": "2026"
+    },
+    {
+      "authors": [
+        "William Faricy Condee"
+      ],
+      "auto_review_approval": "approved_for_review_queue",
+      "auto_review_approval_reasons": [
+        "automated score >= 7",
+        "label is strong_scholarly_candidate",
+        "author and year metadata present"
+      ],
+      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
+      "automated_evidence_label": "strong_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "scholarly metadata provider",
+        "trusted archive, university, government, museum, library, or public-domain domain",
+        "author metadata present",
+        "publication year present",
+        "recognized scholarly source type",
+        "summary or abstract metadata available",
+        "moderate citation signal",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 13,
+      "automated_evidence_warnings": [],
+      "citation_count": 29,
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Metadata only; do not store full copyrighted text.",
+      "corroborating_source_count": 7835,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 0,
+      "discovery_page": 1,
+      "doi": null,
+      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
+      "id": "https://eric.ed.gov/?id=ej1171320",
+      "is_retracted": false,
+      "layer_review_prompts": [
+        "Use as general research context until a more specific layer is reviewed.",
+        "Verify qualified sources and counterarguments before strengthening science or suffering claims.",
+        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading."
+      ],
+      "layer_routes": [
+        "research_documents",
+        "deep_sources",
+        "visual_art"
+      ],
+      "primary_layer": "research_documents",
+      "provider": "OpenAlex",
+      "quality": "scholarly metadata",
+      "review_status": "auto_approved_for_review_queue",
+      "source_type": "article",
+      "summary": "OpenAlex abstract metadata available.",
+      "tags": [
+        "general_research_methods"
+      ],
+      "title": "The Interdisciplinary Turn in the Arts and Humanities",
+      "truth_assessment": "strong_scholarly_candidate",
+      "url": "https://eric.ed.gov/?id=EJ1171320",
+      "year": 2016
+    },
+    {
+      "authors": [],
+      "auto_review_approval": "approved_for_review_queue",
+      "auto_review_approval_reasons": [
+        "automated score >= 7",
+        "label is moderate_scholarly_candidate",
+        "trusted open-web domain present"
+      ],
+      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
+      "automated_evidence_label": "moderate_scholarly_candidate",
+      "automated_evidence_reasons": [
+        "scholarly metadata provider",
+        "trusted archive, university, government, museum, library, or public-domain domain",
+        "many routed corroborating candidates"
+      ],
+      "automated_evidence_score": 7,
+      "automated_evidence_warnings": [],
+      "citation_count": 0,
+      "confidence_effect": "none_until_human_review",
+      "copyright_note": "Metadata and short abstract summary only; do not store full copyrighted text.",
+      "corroborating_source_count": 5174,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 40,
+      "discovery_page": 9,
+      "doi": "",
+      "evaluation_use": "can support cautious working claims when corroborated",
+      "id": "https://www.ncbi.nlm.nih.gov/pmc/articles/pmc13898987/?tool=ebi",
+      "layer_review_prompts": [
+        "Classify the cultural domain and practical consequences before making theological claims.",
+        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading."
+      ],
+      "layer_routes": [
+        "cultural_inputs",
+        "visual_art"
+      ],
+      "primary_layer": "cultural_inputs",
+      "provider": "Europe PMC",
+      "quality": "scholarly metadata",
+      "review_status": "auto_approved_for_review_queue",
+      "source_type": "scholarly metadata",
+      "summary": "",
+      "tags": [
+        "technology_ethics"
+      ],
+      "title": "From bioethics to artificial intelligence governance: selected European institutional models for ethics advice on artificial intelligence",
+      "truth_assessment": "moderate_scholarly_candidate",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13898987/?tool=EBI",
+      "year": null
+    },
+    {
+      "authors": [
+        "Erlend Johansen"
       ],
       "auto_review_approval": "approved_for_review_queue",
       "auto_review_approval_reasons": [
@@ -2046,161 +1788,39 @@
       "citation_count": 0,
       "confidence_effect": "none_until_human_review",
       "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 9757,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 55,
-      "discovery_page": 12,
+      "corroborating_source_count": 4624,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 45,
+      "discovery_page": 10,
       "doi": null,
       "evaluation_use": "can support cautious working claims when corroborated",
-      "id": "http://hdl.handle.net/10500/18866",
+      "id": "https://nva.sikt.no/registration/01999f0a8872-9772ed7d-2c18-416f-b94d-8c4b048a1588",
       "is_retracted": false,
       "layer_review_prompts": [
-        "Use as general research context until a more specific layer is reviewed.",
-        "Verify qualified sources and counterarguments before strengthening science or suffering claims.",
-        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering."
+        "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
+        "Check Christian source context, doctrine, and source quality."
       ],
       "layer_routes": [
-        "research_documents",
-        "deep_sources",
-        "human_stories"
+        "theologians",
+        "research_documents/christian_sources"
       ],
-      "primary_layer": "research_documents",
+      "primary_layer": "theologians",
       "provider": "OpenAlex",
       "quality": "scholarly metadata",
       "review_status": "auto_approved_for_review_queue",
       "source_type": "dissertation",
       "summary": "OpenAlex abstract metadata available.",
       "tags": [
-        "general_research_methods"
+        "theologians_cross_era"
       ],
-      "title": "The pastoral role of the sacrament of confession : a life narrative study in the Masvingo Diocese in Zimbabwe",
+      "title": "A critical analysis of David Coffey`s and Colin E. Gunton\u00b4s treatment of Augustine\u00b4s mutual-love theory",
       "truth_assessment": "moderate_scholarly_candidate",
-      "url": "http://hdl.handle.net/10500/18866",
-      "year": 2014
+      "url": "https://nva.sikt.no/registration/01999f0a8872-9772ed7d-2c18-416f-b94d-8c4b048a1588",
+      "year": 2009
     },
     {
       "authors": [
-        "Jane F. Maynard",
-        "Mary Clark Moschella",
-        "Leonard Hummel"
-      ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is moderate_scholarly_candidate",
-        "stable DOI present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "moderate_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "author metadata present",
-        "publication year present",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 9,
-      "automated_evidence_warnings": [],
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata and short abstract summary only; do not store full copyrighted text.",
-      "corroborating_source_count": 9757,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 50,
-      "discovery_page": 11,
-      "doi": "10.5040/9798216495031.ch-1",
-      "evaluation_use": "can support cautious working claims when corroborated",
-      "id": "10.5040/9798216495031.ch-1",
-      "layer_review_prompts": [
-        "Use as general research context until a more specific layer is reviewed.",
-        "Verify qualified sources and counterarguments before strengthening science or suffering claims.",
-        "Protect privacy; look for truth, care, justice, repair, and unresolved suffering."
-      ],
-      "layer_routes": [
-        "research_documents",
-        "deep_sources",
-        "human_stories"
-      ],
-      "opencitations_checked_at": "2026-12-23",
-      "opencitations_citation_count": 0,
-      "opencitations_reference_count": 0,
-      "primary_layer": "research_documents",
-      "provider": "Crossref",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "other",
-      "summary": "",
-      "tags": [
-        "general_research_methods"
-      ],
-      "title": "Pastoral Bearings: Lived Religion and Pastoral Theology",
-      "truth_assessment": "moderate_scholarly_candidate",
-      "url": "https://doi.org/10.5040/9798216495031.ch-1",
-      "year": 2010
-    },
-    {
-      "authors": [
-        "Boris Kriger"
-      ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "stable DOI present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "author metadata present",
-        "publication year present",
-        "recognized scholarly source type",
-        "summary or abstract metadata available",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 11,
-      "automated_evidence_warnings": [],
-      "citation_count": 0,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 7985,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 45,
-      "discovery_page": 10,
-      "doi": "https://doi.org/10.5281/zenodo.19516594",
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://doi.org/10.5281/zenodo.19516594",
-      "is_retracted": false,
-      "layer_review_prompts": [
-        "Use as general research context until a more specific layer is reviewed.",
-        "Verify qualified sources and counterarguments before strengthening science or suffering claims.",
-        "Check era, power, conflict, memory, harmed communities, reform, and unintended consequences."
-      ],
-      "layer_routes": [
-        "research_documents",
-        "deep_sources",
-        "history_inputs"
-      ],
-      "opencitations_checked_at": "2026-12-23",
-      "opencitations_citation_count": 0,
-      "opencitations_reference_count": 0,
-      "primary_layer": "research_documents",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "article",
-      "summary": "OpenAlex abstract metadata available.",
-      "tags": [
-        "general_research_methods"
-      ],
-      "title": "The Undirected Multidisciplinary Sweep: A General Method for Detecting Structural Blindness in Historical Records",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.5281/zenodo.19516594",
-      "year": 2026
-    },
-    {
-      "authors": [
-        "Peter W. Edge"
+        "James Cross"
       ],
       "auto_review_approval": "approved_for_review_queue",
       "auto_review_approval_reasons": [
@@ -2215,157 +1835,43 @@
         "trusted archive, university, government, museum, library, or public-domain domain",
         "author metadata present",
         "publication year present",
-        "recognized scholarly source type",
         "summary or abstract metadata available",
-        "some citation signal",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 12,
-      "automated_evidence_warnings": [],
-      "citation_count": 3,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata only; do not store full copyrighted text.",
-      "corroborating_source_count": 5726,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 20,
-      "discovery_page": 5,
-      "doi": null,
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "https://radar.brookes.ac.uk/radar/items/1a73b297-7fb4-4329-b459-d53438cfafb5/1/",
-      "is_retracted": false,
-      "layer_review_prompts": [
-        "Use as general research context until a more specific layer is reviewed.",
-        "Verify qualified sources and counterarguments before strengthening science or suffering claims."
-      ],
-      "layer_routes": [
-        "research_documents",
-        "deep_sources"
-      ],
-      "primary_layer": "research_documents",
-      "provider": "OpenAlex",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "book-chapter",
-      "summary": "OpenAlex abstract metadata available.",
-      "tags": [
-        "general_research_methods"
-      ],
-      "title": "The contribution of law to interdisciplinary conversations on law and religion",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://radar.brookes.ac.uk/radar/items/1a73b297-7fb4-4329-b459-d53438cfafb5/1/",
-      "year": 2015
-    },
-    {
-      "authors": [
-        "Fagherazzi G",
-        "Cosson E",
-        "Mathieu C"
-      ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "stable DOI present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "author metadata present",
-        "publication year present",
-        "summary or abstract metadata available",
-        "some citation signal",
-        "many routed corroborating candidates"
-      ],
-      "automated_evidence_score": 11,
-      "automated_evidence_warnings": [],
-      "citation_count": 1,
-      "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata and short abstract summary only; do not store full copyrighted text.",
-      "corroborating_source_count": 5167,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 55,
-      "discovery_page": 12,
-      "doi": "10.2337/dci26-0059",
-      "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "10.2337/dci26-0059",
-      "layer_review_prompts": [
-        "Classify the cultural domain and practical consequences before making theological claims.",
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading."
-      ],
-      "layer_routes": [
-        "cultural_inputs",
-        "visual_art"
-      ],
-      "primary_layer": "cultural_inputs",
-      "provider": "Europe PMC",
-      "quality": "scholarly metadata",
-      "review_status": "auto_approved_for_review_queue",
-      "source_type": "scholarly metadata",
-      "summary": "By 2050, diabetes care should transform into a human-centered, technology-augmented ecosystem focused on well-being. In this work, we first present a deliberately idealistic, forward-looking scenario in which advanced treatments, artificial intelligence, and integrated care delivery significantly reduce the burden on individuals with diabetes and enable person-centered health care. In this utopian vision, success in diabetes care is measured not only by glycemic metrics such as time in range but also by time in happiness, i.e., the quality time people spend unencumbered by their condition. Second, while such idealistic progress may be unlikely by 2050 due to socioeconomic and public health c",
-      "tags": [
-        "technology_ethics"
-      ],
-      "title": "Diabetes Care in 2050: A Human-Centered Road Map From Time in Range to Time in Happiness.",
-      "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.2337/dci26-0059",
-      "year": "2027"
-    },
-    {
-      "authors": [
-        "Diarmaid MacCulloch"
-      ],
-      "auto_review_approval": "approved_for_review_queue",
-      "auto_review_approval_reasons": [
-        "automated score >= 7",
-        "label is strong_scholarly_candidate",
-        "stable DOI present"
-      ],
-      "auto_review_approval_scope": "routing_and_queue_only_not_claim_confidence",
-      "automated_evidence_label": "strong_scholarly_candidate",
-      "automated_evidence_reasons": [
-        "scholarly metadata provider",
-        "DOI or stable scholarly identifier present",
-        "author metadata present",
-        "publication year present",
-        "recognized scholarly source type",
         "many routed corroborating candidates"
       ],
       "automated_evidence_score": 10,
       "automated_evidence_warnings": [],
+      "citation_count": 0,
       "confidence_effect": "none_until_human_review",
-      "copyright_note": "Metadata and short abstract summary only; do not store full copyrighted text.",
-      "corroborating_source_count": 6991,
-      "date_accessed": "2026-12-23",
-      "discovery_offset": 10,
-      "discovery_page": 3,
-      "doi": "10.2307/2544071",
+      "copyright_note": "Metadata only; do not store full copyrighted text.",
+      "corroborating_source_count": 4624,
+      "date_accessed": "2026-12-25",
+      "discovery_offset": 45,
+      "discovery_page": 10,
+      "doi": null,
       "evaluation_use": "may increase confidence after claim-scope and counterargument checks",
-      "id": "10.2307/2544071",
+      "id": "https://dsc.duq.edu/etd/444",
+      "is_retracted": false,
       "layer_review_prompts": [
         "Check named theologian, era, primary source, doctrine, disagreement, and pressure point.",
-        "Check Christian source context, doctrine, and source quality.",
-        "Review actual image/form, composition, symbol, context, beauty, lament, source rights, and counter-reading."
+        "Check Christian source context, doctrine, and source quality."
       ],
       "layer_routes": [
         "theologians",
-        "research_documents/christian_sources",
-        "visual_art"
+        "research_documents/christian_sources"
       ],
       "primary_layer": "theologians",
-      "provider": "Crossref",
+      "provider": "OpenAlex",
       "quality": "scholarly metadata",
       "review_status": "auto_approved_for_review_queue",
-      "source_type": "journal-article",
-      "summary": "",
+      "source_type": "dissertation",
+      "summary": "OpenAlex abstract metadata available.",
       "tags": [
         "theologians_cross_era"
       ],
-      "title": ": The Vigilant God: Providence in the Thought of Augustine, Aquinas, Calvin and Barth",
+      "title": "Post-Conciliar Models of Sin and Reconciliation: Towards a Contemporary Paradigm",
       "truth_assessment": "strong_scholarly_candidate",
-      "url": "https://doi.org/10.2307/2544071",
-      "year": 1996
+      "url": "https://dsc.duq.edu/etd/444",
+      "year": 2004
     }
   ],
   "opencitations_enriched_count": 25,
@@ -2374,21 +1880,21 @@
     "counterargument"
   ],
   "run_provider_counts": {
-    "Crossref": 464,
+    "Crossref": 465,
     "Europe PMC": 322,
-    "Internet Archive": 40,
-    "OpenAlex": 408,
-    "PubMed": 10,
+    "Internet Archive": 58,
+    "OpenAlex": 429,
+    "PubMed": 15,
     "Tavily Search": 15,
     "arXiv": 50
   },
   "search_strategy": {
-    "discovery_run_index": 2811,
+    "discovery_run_index": 2831,
     "discovery_window_pages": 12,
     "path": "references/next_search_strategy.json",
     "priority_lanes": [],
     "suggested_query_count": 11,
-    "updated_at": "2026-12-22T20:20:17.917558+00:00"
+    "updated_at": "2026-12-23T20:02:58.550685+00:00"
   },
-  "updated_at": "2026-12-23T20:01:57.769465+00:00"
+  "updated_at": "2026-12-25T19:48:19.614282+00:00"
 }
