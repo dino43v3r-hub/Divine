@@ -9,23 +9,23 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Cultural documents analyzed: 1,001
-Total cultural words analyzed: 153,987
+Cultural documents analyzed: 1,002
+Total cultural words analyzed: 154,200
 
 Cultural Domains
 ----------------
-- Science And Discovery: 2,104
-- Politics And Justice: 1,314
-- History And Memory: 828
-- Technology And AI: 607
+- Science And Discovery: 2,109
+- Politics And Justice: 1,315
+- History And Memory: 831
+- Technology And AI: 608
 - Psychology And Human Behavior: 407
 - Family And Community: 215
 - Health And Suffering: 207
-- Art And Beauty: 202
-- Global Text Traditions: 169
+- Art And Beauty: 203
+- Global Text Traditions: 170
 - Economics And Work: 119
 - World Languages: 109
-- Education And Formation: 86
+- Education And Formation: 87
 - Visual Art And Iconography: 82
 - Ecology And Creation Care: 56
 - Biblical Greek And Hebrew: 3
@@ -33,13 +33,13 @@ Cultural Domains
 Trinitarian Lens
 ----------------
 Signal: thin but complete Trinitarian signal
-- Father: 5,059
+- Father: 5,064
 - Son: 62
 - Holy Spirit: 5
 
 Meaning Guardrails
 ------------------
-- Desire And Longing: 1,091
+- Desire And Longing: 1,092
 - Moral Confrontation: 692
 - Creation And Order: 183
 - Transformation And Hope: 147
@@ -48,15 +48,15 @@ Meaning Guardrails
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: cultural inputs 2,223 | religious/science corpus 2,701
-- Mathematical Structure: cultural inputs 2,728 | religious/science corpus 656
-- Mathematical Theophany: cultural inputs 59 | religious/science corpus 1,314
-- Quantum Probability: cultural inputs 5 | religious/science corpus 174
-- Life And Consciousness: cultural inputs 3,072 | religious/science corpus 7,548
-- Meaning And Logos: cultural inputs 3,641 | religious/science corpus 6,153
-- Moral Response: cultural inputs 4,302 | religious/science corpus 2,517
-- Worship And Community: cultural inputs 2,310 | religious/science corpus 1,666
-- Transformation: cultural inputs 1,960 | religious/science corpus 2,245
+- Physical Order: cultural inputs 2,228 | religious/science corpus 2,701
+- Mathematical Structure: cultural inputs 2,734 | religious/science corpus 656
+- Mathematical Theophany: cultural inputs 59 | religious/science corpus 1,290
+- Quantum Probability: cultural inputs 5 | religious/science corpus 173
+- Life And Consciousness: cultural inputs 3,075 | religious/science corpus 7,524
+- Meaning And Logos: cultural inputs 3,652 | religious/science corpus 6,139
+- Moral Response: cultural inputs 4,308 | religious/science corpus 2,502
+- Worship And Community: cultural inputs 2,313 | religious/science corpus 1,665
+- Transformation: cultural inputs 1,965 | religious/science corpus 2,228
 
 Per-Domain Findings
 -------------------
@@ -1492,6 +1492,30 @@ Practical domain applications:
 - Use the pattern to move political anger toward truth, neighbor-love, justice, accountability, and practical repair.
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 - Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+
+the_perceived_benefits_of_integrating_civic_virtues_in_zambian_society_stakehold_4dd88a417a83.md
+------------------------------------------------------------------------------------------------
+Words: 213
+Strongest cultural domain: Science And Discovery (5)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Creation And Order (0)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Meaning And Logos: 11
+- Mathematical Structure: 6
+- Moral Response: 6
+- Physical Order: 5
+- Transformation: 5
+- Life And Consciousness: 3
+- Worship And Community: 3
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+- Use art to reveal what people love, fear, remember, and hope for; then ask what kind of formation that beauty produces.
 
 what_role_does_religion_play_in_ethical_decisions_question_01d90267c952.md
 --------------------------------------------------------------------------

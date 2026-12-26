@@ -10,16 +10,16 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Music-note files analyzed: 340
-Note/chord events analyzed: 645
-Individual notes analyzed: 679
-Intervals analyzed: 359
-Consonance ratio: 81.62%
-Tension ratio: 18.38%
+Music-note files analyzed: 341
+Note/chord events analyzed: 650
+Individual notes analyzed: 684
+Intervals analyzed: 363
+Consonance ratio: 81.82%
+Tension ratio: 18.18%
 
 Interval Patterns
 -----------------
-- unison/octave: 137 | simple ratio: 1:1 or 2:1
+- unison/octave: 141 | simple ratio: 1:1 or 2:1
 - perfect fifth: 58 | simple ratio: 3:2
 - major second: 42 | simple ratio: 9:8
 - major third: 35 | simple ratio: 5:4
@@ -34,46 +34,46 @@ Interval Patterns
 
 Science And Math Relationships
 ------------------------------
-- Mathematical Structure: 359
-- Acoustic Stability: 293
-- Symmetry And Return: 137
+- Mathematical Structure: 363
+- Acoustic Stability: 297
+- Symmetry And Return: 141
 - Small Integer Ratios: 85
 - Tension And Resolution: 66
 
 Trinitarian Lens
 ----------------
 Signal: partial Trinitarian signal
-- Father: 1,726
+- Father: 1,733
 - Son: 4
 - Holy Spirit: 0
 
 Meaning Guardrails
 ------------------
-- Desire And Longing: 379
-- Creation And Order: 104
+- Desire And Longing: 380
+- Creation And Order: 105
 - Communal Practice: 19
-- Transformation And Hope: 15
+- Transformation And Hope: 16
 - Alienation And Lament: 3
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: music notes 359 | religious/science corpus 2,701
-- Mathematical Structure: music notes 581 | religious/science corpus 656
-- Mathematical Theophany: music notes 0 | religious/science corpus 1,314
-- Quantum Probability: music notes 0 | religious/science corpus 174
-- Life And Consciousness: music notes 0 | religious/science corpus 7,548
-- Meaning And Logos: music notes 212 | religious/science corpus 6,153
-- Moral Response: music notes 0 | religious/science corpus 2,517
-- Worship And Community: music notes 16 | religious/science corpus 1,666
-- Transformation: music notes 66 | religious/science corpus 2,245
+- Physical Order: music notes 363 | religious/science corpus 2,701
+- Mathematical Structure: music notes 589 | religious/science corpus 656
+- Mathematical Theophany: music notes 0 | religious/science corpus 1,290
+- Quantum Probability: music notes 0 | religious/science corpus 173
+- Life And Consciousness: music notes 0 | religious/science corpus 7,524
+- Meaning And Logos: music notes 216 | religious/science corpus 6,139
+- Moral Response: music notes 0 | religious/science corpus 2,502
+- Worship And Community: music notes 16 | religious/science corpus 1,665
+- Transformation: music notes 66 | religious/science corpus 2,228
 
 Relevant Research Domains
 -------------------------
 - Philosophy Of Mathematics: corpus signal 570
-- Physics And Quantum Mechanics: corpus signal 1,442
-- Philosophy Of Science: corpus signal 2,887
-- Cognitive Science: corpus signal 1,081
-- Anthropology And Psychology Of Worship: corpus signal 872
+- Physics And Quantum Mechanics: corpus signal 1,441
+- Philosophy Of Science: corpus signal 2,886
+- Cognitive Science: corpus signal 1,050
+- Anthropology And Psychology Of Worship: corpus signal 869
 
 Per-Composition Findings
 ------------------------
@@ -633,6 +633,32 @@ Meaning arc:
 Practical theology applications:
 - Practice attentiveness: notice order, beauty, limits, and responsibility in ordinary work, nature, technology, and relationships.
 - Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+
+musicmorpher_music_morphing_via_style_tokens_462e3f38e407.md
+------------------------------------------------------------
+Events: 5
+Notes: 5
+Chord events: 0
+Melodic intervals: 4
+Harmonic intervals: 0
+Consonant intervals: 4
+Tension intervals: 0
+Return motifs: 3
+Meaning confidence: plausible meaning pattern
+Most common intervals:
+- unison/octave: 4 | ratio 1:1 or 2:1
+Layer interpretation:
+- Mathematical Structure: 8
+- Physical Order: 4
+- Meaning And Logos: 4
+Meaning arc:
+- Opening: Transformation And Hope (1)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (1)
+Practical theology applications:
+- Practice attentiveness: notice order, beauty, limits, and responsibility in ordinary work, nature, technology, and relationships.
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+- Look for signs of renewal: healing, courage, patience, sobriety, reconciliation, and hope that can be practiced today.
 
 partitional_harmony_the_partitioning_of_pitch_spaces_d9995f86b17d.md
 --------------------------------------------------------------------

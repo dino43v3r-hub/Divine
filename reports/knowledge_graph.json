@@ -1,6 +1,6 @@
 {
   "backend": "knowledge_graph",
-  "edge_count": 40797,
+  "edge_count": 40896,
   "edges": [
     {
       "relation": "belongs_to_lane",
@@ -25678,6 +25678,11 @@
       "target": "rule:machine_label_boundary"
     },
     {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:research_documents_daily_evaluation_queue_md",
+      "target": "rule:no_comparative_flattening"
+    },
+    {
       "relation": "belongs_to_lane",
       "source": "doc:research_documents_divine_pattern_concept_md",
       "target": "lane:research_documents"
@@ -27674,6 +27679,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:biblical_languages_auto_imported_cloud_candidates_a_cognitive_semantic_analysis_of_the_uses_of_toledoth_in_the_hebrew_bi",
+      "target": "lane:biblical_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:biblical_languages_auto_imported_cloud_candidates_a_cognitive_semantic_analysis_of_the_uses_of_toledoth_in_the_hebrew_bi",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:biblical_languages_auto_imported_cloud_candidates_a_cognitive_semantic_analysis_of_the_uses_of_toledoth_in_the_hebrew_bi",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:biblical_languages_auto_imported_cloud_candidates_a_cognitive_semantic_analysis_of_the_uses_of_toledoth_in_the_hebrew_bi",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:biblical_languages_auto_imported_cloud_candidates_a_cognitive_semantic_analysis_of_the_uses_of_toledoth_in_the_hebrew_bi",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:biblical_languages_auto_imported_cloud_candidates_a_dream_carries_much_implication_e74e8d9d01bd_md",
       "target": "lane:biblical_languages"
     },
@@ -30660,6 +30690,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:biblical_languages_auto_imported_cloud_candidates_is_the_choice_of_ap_eno_in_lxx_isa_7_14_theologically_motivated_6c8dcb",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:biblical_languages_auto_imported_cloud_candidates_is_the_critical_academic_study_of_the_bible_inextricably_bound_to_the_",
+      "target": "lane:biblical_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:biblical_languages_auto_imported_cloud_candidates_is_the_critical_academic_study_of_the_bible_inextricably_bound_to_the_",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:biblical_languages_auto_imported_cloud_candidates_is_the_critical_academic_study_of_the_bible_inextricably_bound_to_the_",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:biblical_languages_auto_imported_cloud_candidates_is_the_critical_academic_study_of_the_bible_inextricably_bound_to_the_",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:biblical_languages_auto_imported_cloud_candidates_is_the_critical_academic_study_of_the_bible_inextricably_bound_to_the_",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -38504,6 +38559,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_beyond_words_language_communication_and_the_sacred_dimensions_of_therapeu",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_beyond_words_language_communication_and_the_sacred_dimensions_of_therapeu",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_beyond_words_language_communication_and_the_sacred_dimensions_of_therapeu",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_beyond_words_language_communication_and_the_sacred_dimensions_of_therapeu",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_beyond_words_language_communication_and_the_sacred_dimensions_of_therapeu",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:world_languages_auto_imported_cloud_candidates_bible_translation_in_latin_america_wycliffe_associates_5a0d7b287c4b_md",
       "target": "lane:world_languages"
     },
@@ -39815,6 +39895,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:world_languages_auto_imported_cloud_candidates_classroom_exercise_interpreting_sacred_texts_319a5e3ae289_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_cloud_candidate_c02bac4634f9_md",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_cloud_candidate_c02bac4634f9_md",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_cloud_candidate_c02bac4634f9_md",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_cloud_candidate_c02bac4634f9_md",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_cloud_candidate_c02bac4634f9_md",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -41689,6 +41794,36 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_first_nations_version_an_indigenous_bible_translation_of_the_new_testamen",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_first_nations_version_an_indigenous_bible_translation_of_the_new_testamen",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_first_nations_version_an_indigenous_bible_translation_of_the_new_testamen",
+      "target": "rule:discernment"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_first_nations_version_an_indigenous_bible_translation_of_the_new_testamen",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_first_nations_version_an_indigenous_bible_translation_of_the_new_testamen",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_first_nations_version_an_indigenous_bible_translation_of_the_new_testamen",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:world_languages_auto_imported_cloud_candidates_floristic_metaphor_in_french_and_tatar_literary_texts_7d57e38c404f_md",
       "target": "lane:world_languages"
     },
@@ -42030,6 +42165,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:world_languages_auto_imported_cloud_candidates_george_steiner_s_metaphors_for_translation_a_critical_commentary_ba3716f5",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_global_south_theology_as_theological_and_missiological_imperative_decolon",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_global_south_theology_as_theological_and_missiological_imperative_decolon",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_global_south_theology_as_theological_and_missiological_imperative_decolon",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_global_south_theology_as_theological_and_missiological_imperative_decolon",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_global_south_theology_as_theological_and_missiological_imperative_decolon",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -42469,6 +42629,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_how_do_contextual_theologies_in_asia_latin_america_africa_and_indigenous_",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_how_do_contextual_theologies_in_asia_latin_america_africa_and_indigenous_",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_how_do_contextual_theologies_in_asia_latin_america_africa_and_indigenous_",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_how_do_contextual_theologies_in_asia_latin_america_africa_and_indigenous_",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_how_do_contextual_theologies_in_asia_latin_america_africa_and_indigenous_",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:world_languages_auto_imported_cloud_candidates_how_the_bible_is_translated_into_new_languages_0b2f7c9df320_md",
       "target": "lane:world_languages"
     },
@@ -42490,6 +42675,56 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:world_languages_auto_imported_cloud_candidates_how_the_bible_is_translated_into_new_languages_0b2f7c9df320_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_https_ejournalunwmataram_org_index_php_trendi_article_download_2820_1211_",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_https_ejournalunwmataram_org_index_php_trendi_article_download_2820_1211_",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_https_ejournalunwmataram_org_index_php_trendi_article_download_2820_1211_",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_https_ejournalunwmataram_org_index_php_trendi_article_download_2820_1211_",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_https_ejournalunwmataram_org_index_php_trendi_article_download_2820_1211_",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_https_journals_ust_edu_index_php_jss_article_download_3296_2480_cfe6cd3d7",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_https_journals_ust_edu_index_php_jss_article_download_3296_2480_cfe6cd3d7",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_https_journals_ust_edu_index_php_jss_article_download_3296_2480_cfe6cd3d7",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_https_journals_ust_edu_index_php_jss_article_download_3296_2480_cfe6cd3d7",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_https_journals_ust_edu_index_php_jss_article_download_3296_2480_cfe6cd3d7",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -46309,6 +46544,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_pdf_introduction_beyond_logos_extensions_of_the_language_ideology_paradig",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_pdf_introduction_beyond_logos_extensions_of_the_language_ideology_paradig",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_pdf_introduction_beyond_logos_extensions_of_the_language_ideology_paradig",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_pdf_introduction_beyond_logos_extensions_of_the_language_ideology_paradig",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_pdf_introduction_beyond_logos_extensions_of_the_language_ideology_paradig",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:world_languages_auto_imported_cloud_candidates_pdf_metaphor_and_cultural_models_in_translation_researchgate_be9c297062dc",
       "target": "lane:world_languages"
     },
@@ -46355,6 +46615,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:world_languages_auto_imported_cloud_candidates_pdf_metaphor_language_and_culture_fd0e99875372_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_pdf_the_hermeneutical_abyss_navigating_the_complexities_of_religious_tran",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_pdf_the_hermeneutical_abyss_navigating_the_complexities_of_religious_tran",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_pdf_the_hermeneutical_abyss_navigating_the_complexities_of_religious_tran",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_pdf_the_hermeneutical_abyss_navigating_the_complexities_of_religious_tran",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_pdf_the_hermeneutical_abyss_navigating_the_complexities_of_religious_tran",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -47564,6 +47849,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_sanneh_lamin_dictionary_of_african_christian_biography_4eccca433087_md",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_sanneh_lamin_dictionary_of_african_christian_biography_4eccca433087_md",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_sanneh_lamin_dictionary_of_african_christian_biography_4eccca433087_md",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_sanneh_lamin_dictionary_of_african_christian_biography_4eccca433087_md",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_sanneh_lamin_dictionary_of_african_christian_biography_4eccca433087_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:world_languages_auto_imported_cloud_candidates_secular_shadows_african_immanent_post_colonial_f6984e30d013_md",
       "target": "lane:world_languages"
     },
@@ -48150,6 +48460,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:world_languages_auto_imported_cloud_candidates_studying_world_christianity_4d2780cddeca_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_studying_world_christianity_wild_wood_2024_religious_studies_review_wiley",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_studying_world_christianity_wild_wood_2024_religious_studies_review_wiley",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_studying_world_christianity_wild_wood_2024_religious_studies_review_wiley",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_studying_world_christianity_wild_wood_2024_religious_studies_review_wiley",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_studying_world_christianity_wild_wood_2024_religious_studies_review_wiley",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -51009,6 +51344,36 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_theology_in_the_mother_tongue_oral_bible_translation_and_embodied_faith_f",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_theology_in_the_mother_tongue_oral_bible_translation_and_embodied_faith_f",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_theology_in_the_mother_tongue_oral_bible_translation_and_embodied_faith_f",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_theology_in_the_mother_tongue_oral_bible_translation_and_embodied_faith_f",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_theology_in_the_mother_tongue_oral_bible_translation_and_embodied_faith_f",
+      "target": "rule:promotion_restraint"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_theology_in_the_mother_tongue_oral_bible_translation_and_embodied_faith_f",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:world_languages_auto_imported_cloud_candidates_theories_of_lexical_semantics_255086798239_md",
       "target": "lane:world_languages"
     },
@@ -51620,6 +51985,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:world_languages_auto_imported_cloud_candidates_translating_metaphor_a_study_of_four_translations_of_hamlet_38cc23230c62_",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_translating_metaphor_in_qur_an_into_english_strategies_and_challenges_c5a",
+      "target": "lane:world_languages"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_translating_metaphor_in_qur_an_into_english_strategies_and_challenges_c5a",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_translating_metaphor_in_qur_an_into_english_strategies_and_challenges_c5a",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_translating_metaphor_in_qur_an_into_english_strategies_and_challenges_c5a",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:world_languages_auto_imported_cloud_candidates_translating_metaphor_in_qur_an_into_english_strategies_and_challenges_c5a",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -94595,6 +94985,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:history_inputs_auto_imported_cloud_candidates_cia_reading_room_cia_rdp82_00850r000200030002_4_jprs_id_74695_near_east_no",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_cia_reading_room_cia_rdp82_00850r000400020020_3_jprs_id_9781_sub_saharan_a",
+      "target": "lane:history_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_cia_reading_room_cia_rdp82_00850r000400020020_3_jprs_id_9781_sub_saharan_a",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_cia_reading_room_cia_rdp82_00850r000400020020_3_jprs_id_9781_sub_saharan_a",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_cia_reading_room_cia_rdp82_00850r000400020020_3_jprs_id_9781_sub_saharan_a",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:history_inputs_auto_imported_cloud_candidates_cia_reading_room_cia_rdp82_00850r000400020020_3_jprs_id_9781_sub_saharan_a",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -145894,6 +146309,31 @@
     },
     {
       "relation": "belongs_to_lane",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_the_perceived_benefits_of_integrating_civic_virtues_in_zambian_society_st",
+      "target": "lane:cultural_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_the_perceived_benefits_of_integrating_civic_virtues_in_zambian_society_st",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_the_perceived_benefits_of_integrating_civic_virtues_in_zambian_society_st",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_the_perceived_benefits_of_integrating_civic_virtues_in_zambian_society_st",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:cultural_inputs_auto_imported_cloud_candidates_the_perceived_benefits_of_integrating_civic_virtues_in_zambian_society_st",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
       "source": "doc:cultural_inputs_auto_imported_cloud_candidates_the_personal_and_the_political_forgiveness_and_reconciliation_in_restorat",
       "target": "lane:cultural_inputs"
     },
@@ -163915,6 +164355,36 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:psychology_inputs_auto_imported_cloud_candidates_the_art_of_flourishing_integrating_positive_psychology_with_art_therapy",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:psychology_inputs_auto_imported_cloud_candidates_the_case_for_universal_game_theory_as_a_synthesis_of_science_religion_a",
+      "target": "lane:psychology_inputs"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:psychology_inputs_auto_imported_cloud_candidates_the_case_for_universal_game_theory_as_a_synthesis_of_science_religion_a",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:psychology_inputs_auto_imported_cloud_candidates_the_case_for_universal_game_theory_as_a_synthesis_of_science_religion_a",
+      "target": "rule:discernment"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:psychology_inputs_auto_imported_cloud_candidates_the_case_for_universal_game_theory_as_a_synthesis_of_science_religion_a",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:psychology_inputs_auto_imported_cloud_candidates_the_case_for_universal_game_theory_as_a_synthesis_of_science_religion_a",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:psychology_inputs_auto_imported_cloud_candidates_the_case_for_universal_game_theory_as_a_synthesis_of_science_religion_a",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -173130,6 +173600,31 @@
     {
       "relation": "satisfies_or_mentions_rule",
       "source": "doc:modern_literature_auto_imported_cloud_candidates_at_home_in_exile_a_memoir_ed061b1cfcfb_md",
+      "target": "rule:machine_label_boundary"
+    },
+    {
+      "relation": "belongs_to_lane",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_at_the_back_of_my_ear_essays_on_poetry_and_literary_crossings_b2ccf2c13",
+      "target": "lane:modern_literature"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_at_the_back_of_my_ear_essays_on_poetry_and_literary_crossings_b2ccf2c13",
+      "target": "rule:evidence"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_at_the_back_of_my_ear_essays_on_poetry_and_literary_crossings_b2ccf2c13",
+      "target": "rule:practical_use"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_at_the_back_of_my_ear_essays_on_poetry_and_literary_crossings_b2ccf2c13",
+      "target": "rule:counter_reading"
+    },
+    {
+      "relation": "satisfies_or_mentions_rule",
+      "source": "doc:modern_literature_auto_imported_cloud_candidates_at_the_back_of_my_ear_essays_on_poetry_and_literary_crossings_b2ccf2c13",
       "target": "rule:machine_label_boundary"
     },
     {
@@ -203989,7 +204484,7 @@
     }
   ],
   "graph_policy": "edges support retrieval and review routing; they do not prove theological claims",
-  "node_count": 6906,
+  "node_count": 6924,
   "nodes": [
     {
       "id": "lane:research_documents",
@@ -214470,6 +214965,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:biblical_languages_auto_imported_cloud_candidates_a_cognitive_semantic_analysis_of_the_uses_of_toledoth_in_the_hebrew_bi",
+      "label": "A cognitive semantic analysis of the uses of toledoth in the Hebrew bible with special reference to its translation in the book of Genesis",
+      "lane": "biblical_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "biblical_languages/auto_imported_cloud_candidates/a_cognitive_semantic_analysis_of_the_uses_of_toledoth_in_the_hebrew_bible_with_s_398d59c2e413.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:biblical_languages_auto_imported_cloud_candidates_a_dream_carries_much_implication_e74e8d9d01bd_md",
       "label": "\u201cA Dream Carries Much Implication\u201d",
       "lane": "biblical_languages",
@@ -215641,7 +216147,7 @@
       "lane": "biblical_languages",
       "media_review_status": "text_reviewable",
       "modality": "text",
-      "path": "biblical_languages/auto_imported_cloud_candidates/is_the_critical_academic_study_of_the_bible_inextricably_bound_to_the_destinies_7d18bee74771.md",
+      "path": "biblical_languages/auto_imported_cloud_candidates/is_the_critical_academic_study_of_the_bible_inextricably_bound_to_the_destinies_8c90531b90fd.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -218529,6 +219035,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_beyond_words_language_communication_and_the_sacred_dimensions_of_therapeu",
+      "label": "Beyond Words: Language, Communication, and the Sacred Dimensions of Therapeutic Dialogue",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/beyond_words_language_communication_and_the_sacred_dimensions_of_therapeutic_dia_bc6b84603f50.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:world_languages_auto_imported_cloud_candidates_bible_translation_in_latin_america_wycliffe_associates_5a0d7b287c4b_md",
       "label": "Bible Translation in Latin America | Wycliffe Associates",
       "lane": "world_languages",
@@ -219008,6 +219525,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "world_languages/auto_imported_cloud_candidates/classroom_exercise_interpreting_sacred_texts_319a5e3ae289.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_cloud_candidate_c02bac4634f9_md",
+      "label": "????? ????? ??????? ??????? ?? ???? ??????",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/cloud_candidate_c02bac4634f9.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -219783,6 +220311,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_first_nations_version_an_indigenous_bible_translation_of_the_new_testamen",
+      "label": "First Nations Version: An Indigenous Bible Translation of the New Testament: Wildman, Terry M., Translation Council, First Nations Version: 9780830813506: Amazon.com: Books",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/first_nations_version_an_indigenous_bible_translation_of_the_new_testament_wildm_b23875ee716d.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:world_languages_auto_imported_cloud_candidates_floristic_metaphor_in_french_and_tatar_literary_texts_7d57e38c404f_md",
       "label": "Floristic Metaphor in French and Tatar Literary Texts",
       "lane": "world_languages",
@@ -219910,6 +220449,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "world_languages/auto_imported_cloud_candidates/george_steiner_s_metaphors_for_translation_a_critical_commentary_ba3716f51171.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_global_south_theology_as_theological_and_missiological_imperative_decolon",
+      "label": "Global South Theology as Theological and Missiological Imperative: Decolonising Christian Theological Discourse",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/global_south_theology_as_theological_and_missiological_imperative_decolonising_c_36d30bc1f31d.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -220069,12 +220619,45 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_how_do_contextual_theologies_in_asia_latin_america_africa_and_indigenous_",
+      "label": "How Do Contextual Theologies in Asia, Latin America, Africa, and Indigenous Settings Reframe the Gospel? \u2014 Anthony Delgado",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/how_do_contextual_theologies_in_asia_latin_america_africa_and_indigenous_setting_58f42023961f.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:world_languages_auto_imported_cloud_candidates_how_the_bible_is_translated_into_new_languages_0b2f7c9df320_md",
       "label": "How The Bible is Translated into New Languages",
       "lane": "world_languages",
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "world_languages/auto_imported_cloud_candidates/how_the_bible_is_translated_into_new_languages_0b2f7c9df320.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_https_ejournalunwmataram_org_index_php_trendi_article_download_2820_1211_",
+      "label": "https://ejournalunwmataram.org/index.php/trendi/article/download/2820/1211",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/https_ejournalunwmataram_org_index_php_trendi_article_download_2820_1211_06d0606d330d.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_https_journals_ust_edu_index_php_jss_article_download_3296_2480_cfe6cd3d7",
+      "label": "https://journals.ust.edu/index.php/JSS/article/download/3296/2480",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/https_journals_ust_edu_index_php_jss_article_download_3296_2480_cfe6cd3d7bbe.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -221598,6 +222181,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_pdf_introduction_beyond_logos_extensions_of_the_language_ideology_paradig",
+      "label": "(PDF) Introduction: Beyond Logos: Extensions of the Language Ideology Paradigm in the Study of Global Christianity (-ies)",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/pdf_introduction_beyond_logos_extensions_of_the_language_ideology_paradigm_in_th_04f417af0fec.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:world_languages_auto_imported_cloud_candidates_pdf_metaphor_and_cultural_models_in_translation_researchgate_be9c297062dc",
       "label": "(PDF) Metaphor and Cultural Models in Translation - ResearchGate",
       "lane": "world_languages",
@@ -221615,6 +222209,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "world_languages/auto_imported_cloud_candidates/pdf_metaphor_language_and_culture_fd0e99875372.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_pdf_the_hermeneutical_abyss_navigating_the_complexities_of_religious_tran",
+      "label": "(PDF) The Hermeneutical Abyss: Navigating the Complexities of Religious Translation | Academia",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/pdf_the_hermeneutical_abyss_navigating_the_complexities_of_religious_translation_d62bb722bb05.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -222126,6 +222731,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_sanneh_lamin_dictionary_of_african_christian_biography_4eccca433087_md",
+      "label": "Sanneh, Lamin - Dictionary of African Christian Biography",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/sanneh_lamin_dictionary_of_african_christian_biography_4eccca433087.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:world_languages_auto_imported_cloud_candidates_secular_shadows_african_immanent_post_colonial_f6984e30d013_md",
       "label": "Secular shadows: African, immanent, post-colonial",
       "lane": "world_languages",
@@ -222352,6 +222968,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "world_languages/auto_imported_cloud_candidates/studying_world_christianity_4d2780cddeca.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_studying_world_christianity_wild_wood_2024_religious_studies_review_wiley",
+      "label": "Studying World Christianity - Wild\u2010Wood - 2024 - Religious Studies Review - Wiley Online Library",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/studying_world_christianity_wild_wood_2024_religious_studies_review_wiley_online_3a0cdd64c75b.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -223457,6 +224084,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_theology_in_the_mother_tongue_oral_bible_translation_and_embodied_faith_f",
+      "label": "Theology in the Mother Tongue: Oral Bible Translation and Embodied Faith (Fausto Liriano) Ep. #216 | The Biblical Mind",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/theology_in_the_mother_tongue_oral_bible_translation_and_embodied_faith_fausto_l_36064632597e.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:world_languages_auto_imported_cloud_candidates_theories_of_lexical_semantics_255086798239_md",
       "label": "Theories of Lexical Semantics",
       "lane": "world_languages",
@@ -223694,6 +224332,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "world_languages/auto_imported_cloud_candidates/translating_metaphor_a_study_of_four_translations_of_hamlet_38cc23230c62.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:world_languages_auto_imported_cloud_candidates_translating_metaphor_in_qur_an_into_english_strategies_and_challenges_c5a",
+      "label": "Translating Metaphor in Qur'an into English: Strategies and Challenges",
+      "lane": "world_languages",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "world_languages/auto_imported_cloud_candidates/translating_metaphor_in_qur_an_into_english_strategies_and_challenges_c5aef24ce473.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -239864,6 +240513,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "history_inputs/auto_imported_cloud_candidates/cia_reading_room_cia_rdp82_00850r000200030002_4_jprs_id_74695_near_east_north_af_0405e984e3de.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:history_inputs_auto_imported_cloud_candidates_cia_reading_room_cia_rdp82_00850r000400020020_3_jprs_id_9781_sub_saharan_a",
+      "label": "CIA Reading Room cia-rdp82-00850r000400020020-3: JPRS ID: 9781 SUB-SAHARAN AFRICA REPORT",
+      "lane": "history_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "history_inputs/auto_imported_cloud_candidates/cia_reading_room_cia_rdp82_00850r000400020020_3_jprs_id_9781_sub_saharan_africa_a91648958811.md",
       "review_note_count": 1,
       "type": "document"
     },
@@ -259174,6 +259834,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:cultural_inputs_auto_imported_cloud_candidates_the_perceived_benefits_of_integrating_civic_virtues_in_zambian_society_st",
+      "label": "The Perceived Benefits of Integrating Civic Virtues in Zambian Society: Stakeholders\u2019 Perspectives",
+      "lane": "cultural_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "cultural_inputs/auto_imported_cloud_candidates/the_perceived_benefits_of_integrating_civic_virtues_in_zambian_society_stakehold_4dd88a417a83.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:cultural_inputs_auto_imported_cloud_candidates_the_personal_and_the_political_forgiveness_and_reconciliation_in_restorat",
       "label": "The personal and the political: forgiveness and reconciliation in restorative justice",
       "lane": "cultural_inputs",
@@ -265807,6 +266478,17 @@
     },
     {
       "confidence_tier": "developing_evidence",
+      "id": "doc:psychology_inputs_auto_imported_cloud_candidates_the_case_for_universal_game_theory_as_a_synthesis_of_science_religion_a",
+      "label": "The Case for Universal Game Theory as a Synthesis of Science, Religion, and Ancient Knowledge",
+      "lane": "psychology_inputs",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "psychology_inputs/auto_imported_cloud_candidates/the_case_for_universal_game_theory_as_a_synthesis_of_science_religion_and_ancien_25ef1e1d0c11.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
       "id": "doc:psychology_inputs_auto_imported_cloud_candidates_the_cognitive_approach_to_understanding_religion_d70c4fcf2ed9_md",
       "label": "The cognitive approach to understanding religion",
       "lane": "psychology_inputs",
@@ -269113,6 +269795,17 @@
       "media_review_status": "text_reviewable",
       "modality": "text",
       "path": "modern_literature/auto_imported_cloud_candidates/at_home_in_exile_a_memoir_ed061b1cfcfb.md",
+      "review_note_count": 1,
+      "type": "document"
+    },
+    {
+      "confidence_tier": "developing_evidence",
+      "id": "doc:modern_literature_auto_imported_cloud_candidates_at_the_back_of_my_ear_essays_on_poetry_and_literary_crossings_b2ccf2c13",
+      "label": "At the Back of My Ear. Essays on Poetry and Literary Crossings",
+      "lane": "modern_literature",
+      "media_review_status": "text_reviewable",
+      "modality": "text",
+      "path": "modern_literature/auto_imported_cloud_candidates/at_the_back_of_my_ear_essays_on_poetry_and_literary_crossings_b2ccf2c1386e.md",
       "review_note_count": 1,
       "type": "document"
     },

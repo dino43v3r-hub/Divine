@@ -64,32 +64,32 @@ Shared Divine-Pattern Layers
 ----------------------------
 - Physical Order: lyrics 12 | religious corpus 2,701
 - Mathematical Structure: lyrics 2 | religious corpus 656
-- Mathematical Theophany: lyrics 7 | religious corpus 1,314
-- Quantum Probability: lyrics 0 | religious corpus 174
-- Life And Consciousness: lyrics 38 | religious corpus 7,548
-- Meaning And Logos: lyrics 47 | religious corpus 6,153
-- Moral Response: lyrics 62 | religious corpus 2,517
-- Worship And Community: lyrics 62 | religious corpus 1,666
-- Transformation: lyrics 57 | religious corpus 2,245
+- Mathematical Theophany: lyrics 7 | religious corpus 1,290
+- Quantum Probability: lyrics 0 | religious corpus 173
+- Life And Consciousness: lyrics 38 | religious corpus 7,524
+- Meaning And Logos: lyrics 47 | religious corpus 6,139
+- Moral Response: lyrics 62 | religious corpus 2,502
+- Worship And Community: lyrics 62 | religious corpus 1,665
+- Transformation: lyrics 57 | religious corpus 2,228
 
 Shared Theme Signals
 --------------------
-- God and Divine Attributes: lyrics 12 | religious corpus 25,468
-- Faith and Trust: lyrics 8 | religious corpus 3,682
+- God and Divine Attributes: lyrics 12 | religious corpus 25,457
+- Faith and Trust: lyrics 8 | religious corpus 3,650
 - Jesus and Christology: lyrics 1 | religious corpus 5,564
-- Holy Spirit and Pneumatology: lyrics 4 | religious corpus 1,010
-- Creation and Order: lyrics 11 | religious corpus 6,096
-- Moral Transformation: lyrics 11 | religious corpus 3,173
-- Theology and Logos: lyrics 8 | religious corpus 6,275
-- Spirituality and Worship: lyrics 8 | religious corpus 1,928
-- Biology and Neuroscience: lyrics 0 | religious corpus 129
-- Physics and Natural Law: lyrics 4 | religious corpus 3,109
-- Mathematics and Intelligibility: lyrics 6 | religious corpus 1,161
-- Mathematical Theophany: lyrics 7 | religious corpus 953
-- Quantum Physics and Uncertainty: lyrics 0 | religious corpus 139
-- Anthropology and Culture: lyrics 0 | religious corpus 3,292
-- AI and Pattern Recognition: lyrics 17 | religious corpus 790
-- Philosophy and Meaning: lyrics 0 | religious corpus 3,335
+- Holy Spirit and Pneumatology: lyrics 4 | religious corpus 997
+- Creation and Order: lyrics 11 | religious corpus 6,085
+- Moral Transformation: lyrics 11 | religious corpus 3,158
+- Theology and Logos: lyrics 8 | religious corpus 6,260
+- Spirituality and Worship: lyrics 8 | religious corpus 1,930
+- Biology and Neuroscience: lyrics 0 | religious corpus 132
+- Physics and Natural Law: lyrics 4 | religious corpus 3,106
+- Mathematics and Intelligibility: lyrics 6 | religious corpus 1,139
+- Mathematical Theophany: lyrics 7 | religious corpus 929
+- Quantum Physics and Uncertainty: lyrics 0 | religious corpus 138
+- Anthropology and Culture: lyrics 0 | religious corpus 3,286
+- AI and Pattern Recognition: lyrics 17 | religious corpus 756
+- Philosophy and Meaning: lyrics 0 | religious corpus 3,333
 
 Most Aligned Lyric Files
 ------------------------

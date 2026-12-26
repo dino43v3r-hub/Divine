@@ -41,13 +41,13 @@ Layer Comparison
 ----------------
 - Physical Order: theologians 218 | broader corpus 2,701
 - Mathematical Structure: theologians 11 | broader corpus 656
-- Mathematical Theophany: theologians 490 | broader corpus 1,314
-- Quantum Probability: theologians 2 | broader corpus 174
-- Life And Consciousness: theologians 2,225 | broader corpus 7,548
-- Meaning And Logos: theologians 199 | broader corpus 6,153
-- Moral Response: theologians 153 | broader corpus 2,517
-- Worship And Community: theologians 349 | broader corpus 1,666
-- Transformation: theologians 933 | broader corpus 2,245
+- Mathematical Theophany: theologians 490 | broader corpus 1,290
+- Quantum Probability: theologians 2 | broader corpus 173
+- Life And Consciousness: theologians 2,225 | broader corpus 7,524
+- Meaning And Logos: theologians 199 | broader corpus 6,139
+- Moral Response: theologians 153 | broader corpus 2,502
+- Worship And Community: theologians 349 | broader corpus 1,665
+- Transformation: theologians 933 | broader corpus 2,228
 
 Per-Source Findings
 -------------------

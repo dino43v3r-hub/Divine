@@ -1,9 +1,9 @@
 Cloud Research Findings Report
 ==============================
 
-Updated: 2026-12-25T19:48:20.448234+00:00
-Total references: 17,138
-New references this run: 31
+Updated: 2026-12-26T18:45:46.936207+00:00
+Total references: 17,158
+New references this run: 20
 
 Guardrails
 ----------
@@ -17,7 +17,7 @@ Online Collection Status
 ------------------------
 - Online scholarly/indexed metadata returned from provider APIs this run.
 - Self-directed query modifiers used this run: primary source, counterargument.
-- Discovery pagination: rotating across 12 page(s) with run index 2,831, so repeated runs do not keep rereading page one.
+- Discovery pagination: rotating across 12 page(s) with run index 2,841, so repeated runs do not keep rereading page one.
 - Auto-import to local lane notes is enabled for up to 40 new candidate(s) per run. These notes are candidate notes, not human-reviewed evidence.
 - Free/keyless metadata providers available: Crossref, OpenAlex, Europe PMC, PubMed, Internet Archive, and arXiv for science/music queries.
 - OpenCitations DOI enrichment checked 25 stored DOI source(s) this run.
@@ -25,100 +25,99 @@ Online Collection Status
 - Tavily budget: 5/5 basic searches used today; 0 remaining.
 - Open-web candidates returned this run: 15.
 - Provider results returned this run:
-  - Crossref: 465
   - Europe PMC: 322
-  - Internet Archive: 58
-  - OpenAlex: 429
-  - PubMed: 15
+  - Internet Archive: 49
+  - OpenAlex: 434
+  - PubMed: 10
   - Tavily Search: 15
   - arXiv: 50
 - Brand-new references added by provider:
-  - Crossref: 3
-  - Europe PMC: 3
-  - OpenAlex: 12
-  - Tavily Search: 13
+  - Internet Archive: 2
+  - OpenAlex: 5
+  - Tavily Search: 12
+  - arXiv: 1
 - Total stored references by provider:
   - Crossref: 5,345
   - Europe PMC: 601
-  - Internet Archive: 726
-  - OpenAlex: 8,684
+  - Internet Archive: 728
+  - OpenAlex: 8,689
   - PubMed: 182
-  - Tavily Search: 1,334
-  - arXiv: 266
+  - Tavily Search: 1,346
+  - arXiv: 267
 
 Reference Tags
 --------------
 - art_beauty: 967
 - biblical_language_source_depth: 395
-- biblical_languages: 454
+- biblical_languages: 456
 - cultural_practice_patterns: 803
 - general_research_methods: 2,070
 - global_text_traditions: 720
-- history_memory: 892
+- history_memory: 893
 - holy_spirit_gifts_global: 570
 - interreligious_dream_testimony: 583
-- modern_literature_meaning: 762
-- music_math: 838
-- pattern_perception_divine_response: 683
+- modern_literature_meaning: 763
+- music_math: 839
+- pattern_perception_divine_response: 684
 - podcast_testimony_patterns: 556
 - politics_justice: 830
 - psychology_patterns: 738
 - quantum_science_guardrails: 1,061
-- technology_ethics: 728
+- technology_ethics: 729
 - theologians_cross_era: 399
 - trinity: 843
 - unresolved_suffering: 710
 - video_teaching_patterns: 782
 - visual_media_patterns: 837
-- world_language_source_sampling: 707
-- world_languages_translation: 654
+- world_language_source_sampling: 714
+- world_languages_translation: 660
 
 Layer Routes
 ------------
-- all_texts: 4,314
-- biblical_languages: 959
-- cultural_inputs: 4,734
-- deep_sources: 5,481
-- history_inputs: 3,276
-- human_stories: 6,282
-- modern_literature: 1,691
-- music_notes: 838
-- other_religious_texts: 2,860
-- pattern_tests: 4,913
-- psychology_inputs: 4,396
+- all_texts: 4,328
+- biblical_languages: 963
+- cultural_inputs: 4,735
+- deep_sources: 5,484
+- history_inputs: 3,278
+- human_stories: 6,285
+- modern_literature: 1,692
+- music_notes: 839
+- other_religious_texts: 2,867
+- pattern_tests: 4,914
+- psychology_inputs: 4,398
 - research_documents: 2,869
-- research_documents/christian_sources: 1,164
-- theologians: 4,727
-- visual_art: 3,827
-- world_languages: 2,358
+- research_documents/christian_sources: 1,166
+- theologians: 4,729
+- visual_art: 3,836
+- world_languages: 2,374
 
 Layer Balance Watch
 -------------------
 - These layers are below 25% of the current largest layer count; prioritize direct source notes and targeted searches here:
-  - music_notes: 838
-  - biblical_languages: 959
-  - research_documents/christian_sources: 1,164
+  - music_notes: 839
+  - biblical_languages: 963
+  - research_documents/christian_sources: 1,166
 
 Quality Counts
 --------------
-- open web result: 1,334
-- reference metadata: 716
-- scholarly metadata: 14,812
-- scholarly preprint: 266
+- open web result: 1,346
+- reference metadata: 718
+- scholarly metadata: 14,817
+- scholarly preprint: 267
 - speculative-risk: 10
 
 Media Candidate Counts
 ----------------------
-- image: 585
-- podcast: 967
+- image: 586
+- podcast: 968
 - video: 1,046
 
 Automated Evidence Counts
 -------------------------
-- do_not_strengthen_claim: 203
-- moderate_scholarly_candidate: 4,769
-- strong_scholarly_candidate: 11,011
-- weak_scholarly_candidate: 1,155
+- do_not_strengthen_claim: 204
+- moderate_scholarly_candidate: 4,774
+- strong_scholarly_candidate: 11,014
+- weak_scholarly_candidate: 1,166
 
 Auto Review Approval Counts
 ---------------------------
@@ -126,286 +125,190 @@ Auto Review Approval Counts
 - Minimum score: 7
 - Open-web auto approval enabled: False
 - Warning-bearing source auto approval enabled: False
-- approved_for_review_queue: 13,244
-- not_auto_approved: 3,894
+- approved_for_review_queue: 13,251
+- not_auto_approved: 3,907
 
 New This Run By Tag
 -------------------
-- biblical_languages: 1
-- cultural_practice_patterns: 1
-- general_research_methods: 3
-- history_memory: 9
+- biblical_languages: 2
+- history_memory: 1
 - modern_literature_meaning: 1
 - music_math: 1
 - pattern_perception_divine_response: 1
-- podcast_testimony_patterns: 1
-- politics_justice: 1
-- quantum_science_guardrails: 1
 - technology_ethics: 1
-- theologians_cross_era: 2
-- video_teaching_patterns: 3
-- visual_media_patterns: 1
-- world_languages_translation: 4
+- world_language_source_sampling: 7
+- world_languages_translation: 6
 
 New This Run By Layer Route
 ---------------------------
-- all_texts: 8
-- biblical_languages: 1
-- cultural_inputs: 7
-- deep_sources: 6
-- history_inputs: 11
-- human_stories: 7
+- all_texts: 14
+- biblical_languages: 4
+- cultural_inputs: 1
+- deep_sources: 3
+- history_inputs: 2
+- human_stories: 3
 - modern_literature: 1
 - music_notes: 1
-- pattern_tests: 11
-- psychology_inputs: 7
-- research_documents: 3
-- research_documents/christian_sources: 3
-- theologians: 15
-- visual_art: 12
-- world_languages: 5
+- other_religious_texts: 7
+- pattern_tests: 1
+- psychology_inputs: 2
+- research_documents/christian_sources: 2
+- theologians: 2
+- visual_art: 9
+- world_languages: 16
 
 New Media Candidates
 --------------------
 - image: 1
 - podcast: 1
-- video: 3
 
 Newest Additions This Run
 ------------------------
-- Yoga Engineering and Technology as an Interdisciplinary Educational Programme. (2026)
-  Tags: quantum_science_guardrails
-  Layer routes: deep_sources, pattern_tests
-  Source: Europe PMC | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (10)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.1177/09727531261507885
-- Giuseppe Michele Stratico's treatises on music between theory and practrice: edition and commentary (2016)
+- MusicMorpher: Music Morphing via Style Tokens (2026)
   Tags: music_math
-  Layer routes: music_notes, deep_sources
+  Layer routes: music_notes, deep_sources, visual_art
+  Source: arXiv | scholarly preprint
+  Media candidate: image | review required before confidence change
+  Automated evidence: moderate_scholarly_candidate (7)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: http://arxiv.org/abs/2612.35949v1
+- CIA Reading Room cia-rdp82-00850r000400020020-3: JPRS ID: 9781 SUB-SAHARAN AFRICA REPORT (2016)
+  Tags: history_memory
+  Layer routes: history_inputs, theologians, world_languages
+  Source: Internet Archive | reference metadata
+  Automated evidence: moderate_scholarly_candidate (8)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://archive.org/details/cia-readingroom-document-cia-rdp82-00850r000400020020-3
+- Beyond Words: Language, Communication, and the Sacred Dimensions of Therapeutic Dialogue (2025)
+  Tags: world_languages_translation
+  Layer routes: world_languages, all_texts
+  Source: OpenAlex | scholarly metadata
+  Automated evidence: strong_scholarly_candidate (12)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://doi.org/10.70315/uloap.ulmhs.2025.0303004
+- (PDF) The Hermeneutical Abyss: Navigating the Complexities of Religious Translation | Academia (n.d.)
+  Tags: world_languages_translation
+  Layer routes: world_languages, all_texts, visual_art
+  Source: Tavily Search | open web result
+  Automated evidence: weak_scholarly_candidate (6)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://www.academia.edu/128078523/The_Hermeneutical_Abyss_Navigating_the_Complexities_of_Religious_Translation
+- https://ejournalunwmataram.org/index.php/trendi/article/download/2820/1211 (n.d.)
+  Tags: world_languages_translation
+  Layer routes: world_languages, all_texts, visual_art
+  Source: Tavily Search | open web result
+  Automated evidence: weak_scholarly_candidate (4)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://ejournalunwmataram.org/index.php/trendi/article/download/2820/1211
+- Translating Metaphor in Qur'an into English: Strategies and Challenges (n.d.)
+  Tags: world_languages_translation
+  Layer routes: world_languages, all_texts
+  Source: Tavily Search | open web result
+  Automated evidence: weak_scholarly_candidate (4)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://jash.qu.edu.sa/cgi/viewcontent.cgi?article=1148&context=journal
+- ????? ????? ??????? ??????? ?? ???? ?????? (n.d.)
+  Tags: world_languages_translation
+  Layer routes: world_languages, all_texts, visual_art
+  Source: Tavily Search | open web result
+  Automated evidence: weak_scholarly_candidate (4)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://drive.uqu.edu.sa/_/jll/files/13/6.pdf
+- https://journals.ust.edu/index.php/JSS/article/download/3296/2480 (n.d.)
+  Tags: world_languages_translation
+  Layer routes: world_languages, all_texts, visual_art
+  Source: Tavily Search | open web result
+  Automated evidence: weak_scholarly_candidate (6)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://journals.ust.edu/index.php/JSS/article/download/3296/2480
+- Studying World Christianity - Wild‐Wood - 2024 - Religious Studies Review - Wiley Online Library (n.d.)
+  Tags: world_language_source_sampling
+  Layer routes: world_languages, all_texts, other_religious_texts, history_inputs
+  Source: Tavily Search | open web result
+  Automated evidence: weak_scholarly_candidate (4)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://onlinelibrary.wiley.com/doi/full/10.1111/rsr.17250
+- (PDF) Introduction: Beyond Logos: Extensions of the Language Ideology Paradigm in the Study of Global Christianity (-ies) (n.d.)
+  Tags: world_language_source_sampling
+  Layer routes: world_languages, all_texts, other_religious_texts, biblical_languages
+  Source: Tavily Search | open web result
+  Automated evidence: weak_scholarly_candidate (6)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://www.academia.edu/3864864/Introduction_Beyond_Logos_Extensions_of_the_Language_Ideology_Paradigm_in_the_Study_of_Global_Christianity_ies_
+- Sanneh, Lamin - Dictionary of African Christian Biography (n.d.)
+  Tags: world_language_source_sampling
+  Layer routes: world_languages, all_texts, other_religious_texts, visual_art
+  Source: Tavily Search | open web result
+  Automated evidence: weak_scholarly_candidate (4)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://dacb.org/stories/gambia/sanneh-lamin2
+- First Nations Version: An Indigenous Bible Translation of the New Testament: Wildman, Terry M., Translation Council, First Nations Version: 9780830813506: Amazon.com: Books (n.d.)
+  Tags: world_language_source_sampling
+  Layer routes: world_languages, all_texts, other_religious_texts, visual_art
+  Source: Tavily Search | open web result
+  Automated evidence: weak_scholarly_candidate (4)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://www.amazon.com/First-Nations-Version-Indigenous-Translation/dp/0830813500/ref=zg_bs_g_11312_d_sccl_11/130-0916613-6416505?psc=1
+- Theology in the Mother Tongue: Oral Bible Translation and Embodied Faith (Fausto Liriano) Ep. #216 | The Biblical Mind (n.d.)
+  Tags: world_language_source_sampling
+  Layer routes: world_languages, all_texts, other_religious_texts, biblical_languages
+  Source: Tavily Search | open web result
+  Media candidate: podcast | review required before confidence change
+  Automated evidence: do_not_strengthen_claim (3)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://thebiblicalmind.org/podcast/theology-in-the-mother-tongue-oral-bible-translation-and-embodied-faith
+- Global South Theology as Theological and Missiological Imperative: Decolonising Christian Theological Discourse (n.d.)
+  Tags: world_language_source_sampling
+  Layer routes: world_languages, all_texts, other_religious_texts, visual_art
+  Source: Tavily Search | open web result
+  Automated evidence: weak_scholarly_candidate (4)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://www.mdpi.com/2077-1444/17/10/1151
+- How Do Contextual Theologies in Asia, Latin America, Africa, and Indigenous Settings Reframe the Gospel? — Anthony Delgado (n.d.)
+  Tags: world_language_source_sampling
+  Layer routes: world_languages, all_texts, other_religious_texts, theologians
+  Source: Tavily Search | open web result
+  Automated evidence: weak_scholarly_candidate (4)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  URL: https://www.anthonydelgado.net/blog-1/how-do-contextual-theologies-in-asia-latin-america-africa-and-indigenous-settings-reframe-the-gospel
+- A cognitive semantic analysis of the uses of toledoth in the Hebrew bible with special reference to its translation in the book of Genesis (2023)
+  Tags: biblical_languages
+  Layer routes: biblical_languages, research_documents/christian_sources, world_languages, psychology_inputs
   Source: OpenAlex | scholarly metadata
   Automated evidence: moderate_scholarly_candidate (8)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://phaidra.kug.ac.at/o:56905
-- Volume 32 — Gender, Society, and Religion: Can Christianity Challenge Women's' Oppression? (2020)
-  Tags: politics_justice
-  Layer routes: cultural_inputs, history_inputs
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://dsc.duq.edu/beth/32
-- Classifying Image Content in Visual Collections (2016)
-  Tags: visual_media_patterns
-  Layer routes: visual_art, human_stories, cultural_inputs, pattern_tests
-  Source: Crossref | scholarly metadata
-  Media candidate: image | review required before confidence change
-  Automated evidence: strong_scholarly_candidate (10)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://doi.org/10.4324/9781315298375-17
-- Deconverted Hearts in a Deconverted Church: The Therapeutization of Intra-Evangelical Deconversion (2024)
-  Tags: podcast_testimony_patterns
-  Layer routes: human_stories, psychology_inputs, theologians, pattern_tests, visual_art
-  Source: OpenAlex | scholarly metadata
-  Media candidate: podcast | review required before confidence change
-  Automated evidence: strong_scholarly_candidate (12)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://doi.org/10.46586/er.15.2024.11529
-- Mirrored Faith: Essays on the Church, Theology and Christian Witness (2026)
-  Tags: video_teaching_patterns
-  Layer routes: theologians, human_stories, cultural_inputs, pattern_tests
-  Source: OpenAlex | scholarly metadata
-  Media candidate: video | review required before confidence change
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://doi.org/10.5281/zenodo.22036018
-- How to Develop Spiritual Discernment as a Christian (Holy Spirit–Led) (n.d.)
-  Tags: video_teaching_patterns
-  Layer routes: theologians, human_stories, cultural_inputs, pattern_tests, all_texts
-  Source: Tavily Search | open web result
-  Media candidate: video | review required before confidence change
-  Automated evidence: weak_scholarly_candidate (5)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://www.youtube.com/watch?v=INsBmAt_7aU
-- Discernment » Watch Video & Full Sermon Transcript (n.d.)
-  Tags: video_teaching_patterns
-  Layer routes: theologians, human_stories, cultural_inputs, pattern_tests, visual_art
-  Source: Tavily Search | open web result
-  Media candidate: video | review required before confidence change
-  Automated evidence: do_not_strengthen_claim (3)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://sermons.love/tags/discernment
-- Frontiers | Land, church, and the politics of memory in post-1994 South Africa (n.d.)
-  Tags: history_memory
-  Layer routes: history_inputs, theologians, visual_art, psychology_inputs
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://www.frontiersin.org/journals/political-science/articles/10.3389/fpos.2025.1699497/full
-- Imperialism of the Mind: Decolonial Theological Approaches to Traumatic Memory: Political Theology: Vol 24, No 6 (n.d.)
-  Tags: history_memory
-  Layer routes: history_inputs, theologians, psychology_inputs
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://www.tandfonline.com/doi/abs/10.1080/1462317X.2022.2139227
-- (PDF) On historical injustice and the art of forgetting (n.d.)
-  Tags: history_memory
-  Layer routes: history_inputs, theologians, visual_art, psychology_inputs, pattern_tests
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (6)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://www.academia.edu/15062809/On_historical_injustice_and_the_art_of_forgetting
-- Religion, memory and the making of resilience: Post-secular insights from Central and Southeast Europe - Karin Roginer Hofmeister, Zuzanna Bogumił, 2026 (n.d.)
-  Tags: history_memory
-  Layer routes: history_inputs, theologians, visual_art, all_texts
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://journals.sagepub.com/doi/full/10.1177/17506980261504582
-- Memory and Hope - Reading Religion (n.d.)
-  Tags: history_memory
-  Layer routes: history_inputs, theologians, visual_art, all_texts, psychology_inputs, pattern_tests
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://readingreligion.org/9781498526388
-- Church History: An Introduction to Research Methods and Resources (2018)
-  Tags: history_memory
-  Layer routes: history_inputs, theologians
-  Source: Crossref | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (10)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.31046/tl.v11i1.504
-- Living at the edge of empire: can Christianity prevail and be effective? A theological response to the historical struggle between empire and Christianity (n.d.)
-  Tags: history_memory
-  Layer routes: history_inputs, theologians, pattern_tests
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (6)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://www.academia.edu/71470033/Living_at_the_edge_of_empire_can_Christianity_prevail_and_be_effective_A_theological_response_to_the_historical_struggle_between_empire_and_Christianity
-- Contra Imperium: (n.d.)
-  Tags: history_memory
-  Layer routes: history_inputs, theologians, visual_art, pattern_tests
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (6)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://repository.uwtsd.ac.uk/id/eprint/408/1/KIRAN%20LOTAY.pdf
-- Theology and Empire — Joerg Rieger (n.d.)
-  Tags: history_memory
-  Layer routes: history_inputs, theologians
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://www.joergrieger.com/theology-and-empire
-- (DOC) Translating Culture-specific Conceptual Metaphors in Religious Texts in translation practice course (n.d.)
-  Tags: world_languages_translation
-  Layer routes: world_languages, all_texts, visual_art
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (6)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://www.academia.edu/11599814/Translating_Culture_specific_Conceptual_Metaphors_in_Religious_Texts_in_translation_practice_course
-- Translating metaphors (n.d.)
-  Tags: world_languages_translation
-  Layer routes: world_languages, all_texts, visual_art
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://benjamins.com/catalog/aral.11.1.05cro
-- Speaking of Sin: Conceptual Metaphor and Cultural Divide | Dedicated Journal (n.d.)
-  Tags: world_languages_translation
-  Layer routes: world_languages, all_texts
-  Source: Tavily Search | open web result
-  Automated evidence: weak_scholarly_candidate (6)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  URL: https://blogs.corban.edu/ministry/index.php/2015/07/speaking-of-sin-conceptual-metaphor-and-cultural-divide
-- Re-Meaning the Sacred: Colonial Damage and Indigenous Cosmologies (2016)
-  Tags: world_languages_translation
-  Layer routes: world_languages, all_texts
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: http://hdl.handle.net/1974/15058
-- Cosmogonic presuppositions in Hebrews and its first-century philosophical context (2017)
+  URL: http://hdl.handle.net/10019.1/127299
+- Is the Critical, Academic Study of the Bible Inextricably Bound to the Destinies of Theology? (2016)
   Tags: biblical_languages
   Layer routes: biblical_languages, research_documents/christian_sources, world_languages
   Source: OpenAlex | scholarly metadata
-  Automated evidence: moderate_scholarly_candidate (9)
+  Automated evidence: strong_scholarly_candidate (11)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: http://hdl.handle.net/10019.1/102671
-- Religious credence is not factual belief (2014)
+  URL: https://doi.org/10.5040/9780567663818.ch-022
+- The Case for Universal Game Theory as a Synthesis of Science, Religion, and Ancient Knowledge (2026)
   Tags: pattern_perception_divine_response
   Layer routes: psychology_inputs, pattern_tests, human_stories, deep_sources
   Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (13)
+  Automated evidence: strong_scholarly_candidate (11)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.1016/j.cognition.2014.08.015
-- Acknowledgments (2020)
+  URL: https://doi.org/10.5281/zenodo.24989717
+- At the Back of My Ear. Essays on Poetry and Literary Crossings (2019)
   Tags: modern_literature_meaning
   Layer routes: modern_literature, all_texts, human_stories
-  Source: Crossref | scholarly metadata
-  Automated evidence: moderate_scholarly_candidate (9)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.18574/nyu/9781479818273.003.0012
-- Conflict, Repair, and Non-Domination: The Political Ethics of Civilizational Healing (2026)
-  Tags: cultural_practice_patterns
-  Layer routes: cultural_inputs, history_inputs, psychology_inputs
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.5281/zenodo.22181113
-- Marketplace Chaplaincy as Applied Business Theology (2026)
-  Tags: general_research_methods
-  Layer routes: research_documents, deep_sources
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://doi.org/10.65655/ocur.m41
-- The prior misalignment problem of human self-misalignment and the challenge of AI alignment (2026)
-  Tags: general_research_methods
-  Layer routes: research_documents, deep_sources
-  Source: Europe PMC | scholarly metadata
-  Automated evidence: moderate_scholarly_candidate (9)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13898482/?tool=EBI
-- The Interdisciplinary Turn in the Arts and Humanities (2016)
-  Tags: general_research_methods
-  Layer routes: research_documents, deep_sources, visual_art
-  Source: OpenAlex | scholarly metadata
-  Automated evidence: strong_scholarly_candidate (13)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://eric.ed.gov/?id=EJ1171320
-- From bioethics to artificial intelligence governance: selected European institutional models for ethics advice on artificial intelligence (n.d.)
-  Tags: technology_ethics
-  Layer routes: cultural_inputs, visual_art
-  Source: Europe PMC | scholarly metadata
-  Automated evidence: moderate_scholarly_candidate (7)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13898987/?tool=EBI
-- A critical analysis of David Coffey`s and Colin E. Gunton´s treatment of Augustine´s mutual-love theory (2009)
-  Tags: theologians_cross_era
-  Layer routes: theologians, research_documents/christian_sources
   Source: OpenAlex | scholarly metadata
   Automated evidence: moderate_scholarly_candidate (8)
   Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  URL: https://nva.sikt.no/registration/01999f0a8872-9772ed7d-2c18-416f-b94d-8c4b048a1588
+  URL: http://hdl.handle.net/10278/3724292
+- The Perceived Benefits of Integrating Civic Virtues in Zambian Society: Stakeholders’ Perspectives (2026)
+  Tags: technology_ethics
+  Layer routes: cultural_inputs, visual_art, human_stories, deep_sources
+  Source: Internet Archive | reference metadata
+  Automated evidence: moderate_scholarly_candidate (8)
+  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
+  URL: https://archive.org/details/jahss-3-2-2093
 
 Recent Candidate Sources
 ------------------------
-- Translation of Metaphor in the Qur’an: A Comparative Study of Three Selected Translations (2024)
-  Tags: world_languages_translation
-  Layer routes: world_languages, all_texts
-  Automated evidence: strong_scholarly_candidate (11)
-  Auto review approval: approved_for_review_queue | confidence effect: none_until_human_review
-  Authors: Ali Hashim Hammoodi, Mohamed Abdou Moindjie
-  Source: OpenAlex | scholarly metadata
-  URL: http://dx.doi.org/10.6007/ijarped/v13-i3/22921
-- Translation, "literal meaning," and the search for better metaphors - Faith & Science Conversation - The BioLogos Forum (n.d.)
-  Tags: world_languages_translation
-  Layer routes: world_languages, all_texts, biblical_languages, deep_sources
-  Automated evidence: weak_scholarly_candidate (4)
-  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
-  Source: Tavily Search | open web result
-  URL: https://discourse.biologos.org/t/translation-literal-meaning-and-the-search-for-better-metaphors/3227
 - Translations of Sacred Texts and the Shaping, Reshaping and Circulation of Religious Knowledge in Monotheistic Religions with Written Traditions: A South African Perspective: Van Selms Memorial Lecture | Journal for Semitics (n.d.)
   Tags: world_languages_translation
   Layer routes: world_languages, all_texts, visual_art
@@ -608,6 +511,20 @@ Recent Candidate Sources
   Auto review approval: not_auto_approved | confidence effect: none_until_human_review
   Source: Tavily Search | open web result
   URL: https://surface.syr.edu/cgi/viewcontent.cgi?article=1111&context=rel
+- https://ejournalunwmataram.org/index.php/trendi/article/download/2820/1211 (n.d.)
+  Tags: world_languages_translation
+  Layer routes: world_languages, all_texts, visual_art
+  Automated evidence: weak_scholarly_candidate (4)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  Source: Tavily Search | open web result
+  URL: https://ejournalunwmataram.org/index.php/trendi/article/download/2820/1211
+- https://journals.ust.edu/index.php/JSS/article/download/3296/2480 (n.d.)
+  Tags: world_languages_translation
+  Layer routes: world_languages, all_texts, visual_art
+  Automated evidence: weak_scholarly_candidate (6)
+  Auto review approval: not_auto_approved | confidence effect: none_until_human_review
+  Source: Tavily Search | open web result
+  URL: https://journals.ust.edu/index.php/JSS/article/download/3296/2480
 - “Nothing Sacred”: Violence, Time and Meaning in the Cinema of Possibilities (2017)
   Tags: world_languages_translation
   Layer routes: world_languages, all_texts
@@ -616,3 +533,8 @@ Recent Candidate Sources
   Authors: Sam B. Girgus
   Source: OpenAlex | scholarly metadata
   URL: https://doi.org/10.3390/rel8120275
+
+Collector Errors
+----------------
+- search_crossref failed for trinity: The read operation timed out
+- search_pubmed failed for politics_justice: HTTP Error 500: Internal Server Error
