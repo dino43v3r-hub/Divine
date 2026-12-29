@@ -16,7 +16,7 @@ It stores summaries and citations only, not full copyrighted source text.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.4324/9780203102893-45
 
 No summary available in metadata.
@@ -34,7 +34,7 @@ No summary available in metadata.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.4324/9780203102893.ch34
 
 No summary available in metadata.
@@ -52,7 +52,7 @@ No summary available in metadata.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6322
+- Corroborating routed candidates: 6336
 - URL: https://doi.org/10.3389/fpubh.2026.1800362
 
 This paper explores the critical role, experience, and wisdom of traditional healers in providing
@@ -77,7 +77,7 @@ Community-l
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 9067
+- Corroborating routed candidates: 9087
 - URL: https://doi.org/10.3390/languages4040077
 
 The study of metaphorization processes in scientific texts is essential in terminological studies
@@ -102,7 +102,7 @@ also discusses the i
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://www.doabooks.org/doab?func=search&query=rid:50519
 
 OpenAlex abstract metadata available.
@@ -120,7 +120,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://ecommons.luc.edu/luc_diss/280
 
 OpenAlex abstract metadata available.
@@ -138,7 +138,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.1093/acprof:oso/9780198700302.001.0001
 
 OpenAlex abstract metadata available.
@@ -156,7 +156,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4013
+- Corroborating routed candidates: 4018
 - URL: https://plato.stanford.edu/entries/meaning
 
 No two languages have the same semantics; no two languages are comprised of just the same words,
@@ -179,7 +179,7 @@ sense to be
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 7260
+- Corroborating routed candidates: 7275
 - URL: https://doi.org/10.30819/4701
 
 OpenAlex abstract metadata available.
@@ -197,7 +197,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6234
+- Corroborating routed candidates: 6241
 - URL: https://www.euppublishing.com/doi/10.3366/tal.2011.0030
 
 The introduction reviews highpoints in the long history of discussions of metaphor and translation,
@@ -216,7 +216,7 @@ from the Platonic objection to metaphor as
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.1057/s41599-020-00566-z
 
 OpenAlex abstract metadata available.
@@ -234,7 +234,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.32332/an-nabighoh.v27i2.379-400
 
 OpenAlex abstract metadata available.
@@ -252,7 +252,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.4324/9781003756835
 
 OpenAlex abstract metadata available.
@@ -270,7 +270,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://journals.tdl.org/jodi/index.php/jodi/article/view/113
 
 OpenAlex abstract metadata available.
@@ -288,7 +288,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://commons.und.edu/theses/11616
 
 OpenAlex abstract metadata available.
@@ -306,7 +306,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: http://dx.doi.org/10.23889/suthesis.65162
 
 OpenAlex abstract metadata available.
@@ -324,7 +324,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6233
+- Corroborating routed candidates: 6240
 - URL: https://doi.org/10.46362/ijr.v8i2.74
 
 OpenAlex abstract metadata available.
@@ -342,7 +342,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6322
+- Corroborating routed candidates: 6336
 - URL: https://doi.org/10.1111/j.1468-2400.2004.00116.x
 
 Abstract: Having defined ‘tradition’ and ‘sacred texts’, this article traces the developing Roman
@@ -367,7 +367,7 @@ that they have gr
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 5055
+- Corroborating routed candidates: 5064
 - URL: https://doi.org/10.63939/ajts.x2ft4t58
 
 OpenAlex abstract metadata available.
@@ -385,7 +385,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6323
+- Corroborating routed candidates: 6337
 - URL: https://www.academia.edu/108110935/Translate_Me_but_Dont_Translate_Me_Challenges_of_Religious_Text_Translation_A_Case_Study
 
 The translation of sacred texts is particularly challenging due to the inherent ineffability of
@@ -404,7 +404,7 @@ their spiritual messages and the limitations of language. As
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4152
+- Corroborating routed candidates: 4157
 - URL: http://hdl.handle.net/11427/8100
 
 OpenAlex abstract metadata available.
@@ -422,7 +422,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6323
+- Corroborating routed candidates: 6337
 - URL: https://brill.com/view/journals/me/26/4-5/article-p333_1.xml
 
 In introducing the following five articles on late medieval and early modern translations of Jewish,
@@ -441,7 +441,7 @@ Christian, and Muslim sacred texts.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6323
+- Corroborating routed candidates: 6337
 - URL: https://brill.com/view/journals/me/26/4-5/article-p333_1.xml?language=en
 
 In introducing the following five articles on late medieval and early modern translations of Jewish,
@@ -460,7 +460,7 @@ Christian, and Muslim sacred texts.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4013
+- Corroborating routed candidates: 4018
 - URL: https://jash.qu.edu.sa/cgi/viewcontent.cgi?article=1148&context=journal
 
 # Translating Metaphor in Qur'an into English: Strategies and Challenges Abstract Metaphor, or
@@ -485,7 +485,7 @@ goals, the study was
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.21608/cpijlt.2025.460067
 
 No summary available in metadata.
@@ -503,7 +503,7 @@ No summary available in metadata.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 8410
+- Corroborating routed candidates: 8428
 - URL: https://esiculture.com/index.php/esiculture/article/view/3076
 
 OpenAlex abstract metadata available.
@@ -521,7 +521,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: http://hdl.handle.net/11073/37
 
 OpenAlex abstract metadata available.
@@ -539,7 +539,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: http://hdl.handle.net/11073/37
 
 OpenAlex abstract metadata available.
@@ -557,7 +557,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.54848/yd5psk16
 
 OpenAlex abstract metadata available.
@@ -575,7 +575,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.17507/tpls.1608.32
 
 OpenAlex abstract metadata available.
@@ -593,7 +593,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6323
+- Corroborating routed candidates: 6337
 - URL: https://benjamins.com/catalog/aral.11.1.05cro
 
 # Translating metaphors We may 1) leave the metaphor literal, 2) render it a simile, 3) make
@@ -615,7 +615,7 @@ of God. Dallas, TX, Summer Institute of Linguistics.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4101
+- Corroborating routed candidates: 4106
 - URL: https://doi.org/10.5842/33-0-24
 
 OpenAlex abstract metadata available.
@@ -633,7 +633,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6323
+- Corroborating routed candidates: 6337
 - URL: https://www.diva-portal.org/smash/get/diva2:1670123/FULLTEXT03
 
 are different from metaphors since they are so conventionalized compared to metaphors. The
@@ -658,7 +658,7 @@ more firmly based on phys
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.63332/joph.v5i6.2268
 
 OpenAlex abstract metadata available.
@@ -676,7 +676,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4013
+- Corroborating routed candidates: 4018
 - URL: https://www.esv.org/about/translation-philosophy
 
 As an essentially literal translation, taking into account grammar and syntax, the ESV thus seeks to
@@ -695,7 +695,7 @@ carry over every possible nuance of meaning in the original
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.5772/intechopen.1011239
 
 No summary available in metadata.
@@ -713,7 +713,7 @@ No summary available in metadata.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.1016/b0-08-044854-2/00486-7
 
 No summary available in metadata.
@@ -731,7 +731,7 @@ No summary available in metadata.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.5901/mjss.2014.v5n13p515
 
 OpenAlex abstract metadata available.
@@ -749,7 +749,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.4324/9781315760018
 
 OpenAlex abstract metadata available.
@@ -767,7 +767,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 7261
+- Corroborating routed candidates: 7276
 - URL: https://www.tandfonline.com/doi/full/10.1080/0048721X.2019.1635332
 
 translation involves comparative moves across linguistic and sacred domains, the work of translation
@@ -786,7 +786,7 @@ translation involves comparative moves across linguistic and sacred domains, the
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6233
+- Corroborating routed candidates: 6240
 - URL: https://doi.org/10.4324/9781315753638-5
 
 No summary available in metadata.
@@ -804,7 +804,7 @@ No summary available in metadata.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.4324/9781315753638-6
 
 No summary available in metadata.
@@ -822,7 +822,7 @@ No summary available in metadata.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 7263
+- Corroborating routed candidates: 7278
 - URL: https://doi.org/10.47012/jjmll.16.2.1
 
 This study suggests a form-based approach to the translation of sacred texts, particularly the Holy
@@ -847,7 +847,7 @@ sugge
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.47012/jjmll.16.2.1
 
 OpenAlex abstract metadata available.
@@ -865,7 +865,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://lirias.kuleuven.be/handle/123456789/384436
 
 OpenAlex abstract metadata available.
@@ -883,7 +883,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.32996/jcsts.2025.7.8.33
 
 OpenAlex abstract metadata available.
@@ -901,7 +901,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: http://dx.doi.org/10.21608/jwadi.2023.295151
 
 OpenAlex abstract metadata available.
@@ -919,7 +919,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 5055
+- Corroborating routed candidates: 5064
 - URL: http://hdl.handle.net/11073/8701
 
 OpenAlex abstract metadata available.
@@ -937,7 +937,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: http://dx.doi.org/10.6007/ijarped/v13-i3/22921
 
 OpenAlex abstract metadata available.
@@ -955,7 +955,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 8745
+- Corroborating routed candidates: 8761
 - URL: https://discourse.biologos.org/t/translation-literal-meaning-and-the-search-for-better-metaphors/3227
 
 # Translation, "literal meaning," and the search for better metaphors Powered by Discourse, best
@@ -974,7 +974,7 @@ viewed with JavaScript enabled
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6323
+- Corroborating routed candidates: 6337
 - URL: https://unisapressjournals.co.za/index.php/JSEM/article/view/8005
 
 Translation is centrally important for religion in two ways. First, most religious communities
@@ -999,7 +999,7 @@ cultural cont
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.1093/ahr/120.4.1185
 
 OpenAlex abstract metadata available.
@@ -1017,7 +1017,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 9241
+- Corroborating routed candidates: 9262
 - URL: https://doi.org/10.5871/jba/014.a42
 
 This article discusses the formation of modern Ukrainian linguistic identity through sacred
@@ -1042,7 +1042,7 @@ the vernacular was
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: http://hdl.handle.net/10459.1/68528
 
 OpenAlex abstract metadata available.
@@ -1060,7 +1060,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: http://hdl.handle.net/10459.1/68528
 
 OpenAlex abstract metadata available.
@@ -1078,7 +1078,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 5055
+- Corroborating routed candidates: 5064
 - URL: https://doi.org/10.35552/anujr.a.a2893
 
 OpenAlex abstract metadata available.
@@ -1096,7 +1096,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.60149/wgfj2229
 
 OpenAlex abstract metadata available.
@@ -1114,7 +1114,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://eprints.nottingham.ac.uk/27640/1/602813.pdf
 
 OpenAlex abstract metadata available.
@@ -1132,7 +1132,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 5056
+- Corroborating routed candidates: 5065
 - URL: https://parliamentofreligions.org/programs/what-is-a-sacred-text
 
 Religious traditions have formative texts they deem as sacred and to which they turn to for
@@ -1157,7 +1157,7 @@ Nutachi (Missouria), and B
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6391
+- Corroborating routed candidates: 6405
 - URL: https://betterbibles.wordpress.com/2011/07/09/whats-your-metaphor
 
 What an intriguing question! I imagine effective metaphors for translation abound, as every culture
@@ -1182,7 +1182,7 @@ source te
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://summit.sfu.ca/_flysystem/fedora/sfu_migrate/12585/etd7589_NChaney.pdf
 
 OpenAlex abstract metadata available.
@@ -1200,7 +1200,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.32058/lamicus-2018-009
 
 No summary available in metadata.
@@ -1218,7 +1218,7 @@ No summary available in metadata.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.54395/jot-khflg
 
 OpenAlex abstract metadata available.
@@ -1236,7 +1236,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 8233
+- Corroborating routed candidates: 8248
 - URL: https://vananservices.com/blog/why-sacred-text-translation-requires-more-language-knowledge
 
 The Assumption of Mary, observed on August 15, offers a clear example of why sacred text translation
@@ -1261,7 +1261,7 @@ for generations. Te
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4013
+- Corroborating routed candidates: 4018
 - URL: https://www.quora.com/Why-do-sacred-texts-often-speak-in-metaphor-and-what-happens-when-they-re-interpreted-literally
 
 You don't interpret the original text, you translate it. An interpretation requires reading into
@@ -1280,7 +1280,7 @@ what the text already says. Most translations
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.4324/9781315443485-12
 
 No summary available in metadata.
@@ -1298,7 +1298,7 @@ No summary available in metadata.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 8927
+- Corroborating routed candidates: 8941
 - URL: https://vocal.media/education/words-that-changed-history-famous-translation-errors-that-shaped-our-world
 
 Language barriers have shaped civilization in unexpected ways. When words cross linguistic
@@ -1323,7 +1323,7 @@ the Protestant Reform
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.14318/hau4.1.002
 
 OpenAlex abstract metadata available.
@@ -1341,7 +1341,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.7202/037280ar
 
 OpenAlex abstract metadata available.
@@ -1359,7 +1359,7 @@ OpenAlex abstract metadata available.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.5040/9780755625437.ch-002
 
 No summary available in metadata.
@@ -1377,7 +1377,7 @@ No summary available in metadata.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.5040/9780755625437.ch-003
 
 No summary available in metadata.
@@ -1395,7 +1395,7 @@ No summary available in metadata.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.5040/9780755625437.ch-004
 
 No summary available in metadata.
@@ -1413,7 +1413,7 @@ No summary available in metadata.
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.5040/9780755625437.ch-005
 
 No summary available in metadata.
@@ -1431,7 +1431,7 @@ No summary available in metadata.
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4013
+- Corroborating routed candidates: 4018
 - URL: https://www.skase.sk/Volumes/JTI18/pdf_doc/02.pdf
 
 Translation of sacred texts (in the European Christian culture it is mainly the Bible – the Old and
@@ -1453,7 +1453,7 @@ finding the perfect equivalent, but it also means interpretation of the source t
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6323
+- Corroborating routed candidates: 6337
 - URL: https://www.academypublication.com/issues/past/jltr/vol04/03/11.pdf
 
 These names are established in language and these metaphorical concepts naturally become part of
@@ -1478,7 +1478,7 @@ AND RES
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4013
+- Corroborating routed candidates: 4018
 - URL: https://ccsenet.org/journal/index.php/ells/article/download/66718/36207
 
 English and Chinese metaphors hold the same semantic meaning, but have different cultural meanings.
@@ -1496,7 +1496,7 @@ English and Chinese metaphors hold the same semantic meaning, but have different
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 7480
+- Corroborating routed candidates: 7493
 - URL: https://surface.syr.edu/cgi/viewcontent.cgi?article=1111&context=rel
 
 Religious language amplifies this effect through beliefs that a deity or ultimate reality can
@@ -1515,7 +1515,7 @@ influence readers by means of sacred texts (e.g. Augustine).
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6323
+- Corroborating routed candidates: 6337
 - URL: https://ejournalunwmataram.org/index.php/trendi/article/download/2820/1211
 
 As far as the study of the sacred texts of any religion is concerned, semantic change becomes a
@@ -1540,7 +1540,7 @@ processes operate across linguistic bounds, investigating semantic developments 
 - Auto review approval: not_auto_approved
 - Auto approval scope: manual_review_required
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 6323
+- Corroborating routed candidates: 6337
 - URL: https://journals.ust.edu/index.php/JSS/article/download/3296/2480
 
 (9), 2025 44 Sacred Text Constraints: Metaphor Translation in the Qur’an Beyond Newmark’s Framework
@@ -1565,7 +1565,7 @@ used
 - Auto review approval: approved_for_review_queue
 - Auto approval scope: routing_and_queue_only_not_claim_confidence
 - Confidence effect: none_until_human_review
-- Corroborating routed candidates: 4012
+- Corroborating routed candidates: 4017
 - URL: https://doi.org/10.3390/rel8120275
 
 OpenAlex abstract metadata available.
