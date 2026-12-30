@@ -8,46 +8,46 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Theologian documents analyzed: 865
-Total theologian words analyzed: 148,192
+Theologian documents analyzed: 868
+Total theologian words analyzed: 148,694
 
 Era Coverage
 ------------
 - Patristic: 140
 - Medieval: 84
-- Reformation: 88
-- Modern: 138
+- Reformation: 90
+- Modern: 144
 - Contemporary: 38
 
 Concept Coverage
 ----------------
-- Trinity: 765
+- Trinity: 768
 - Pneumatology: 514
-- Christology: 401
-- Theodicy And Suffering: 344
+- Christology: 402
+- Theodicy And Suffering: 346
 - Creation: 230
-- Church And Practice: 198
+- Church And Practice: 199
 - Grace And Transformation: 157
 - Justice And Public Life: 132
 
 Trinitarian Lens
 ----------------
 Signal: strong Trinitarian signal
-- Father: 4,869
-- Son: 531
+- Father: 4,884
+- Son: 532
 - Holy Spirit: 1,008
 
 Layer Comparison
 ----------------
-- Physical Order: theologians 218 | broader corpus 2,704
-- Mathematical Structure: theologians 11 | broader corpus 659
-- Mathematical Theophany: theologians 492 | broader corpus 1,339
-- Quantum Probability: theologians 2 | broader corpus 178
-- Life And Consciousness: theologians 2,233 | broader corpus 7,585
-- Meaning And Logos: theologians 199 | broader corpus 6,187
-- Moral Response: theologians 153 | broader corpus 2,532
-- Worship And Community: theologians 349 | broader corpus 1,662
-- Transformation: theologians 933 | broader corpus 2,239
+- Physical Order: theologians 218 | broader corpus 2,702
+- Mathematical Structure: theologians 11 | broader corpus 661
+- Mathematical Theophany: theologians 492 | broader corpus 1,336
+- Quantum Probability: theologians 2 | broader corpus 187
+- Life And Consciousness: theologians 2,239 | broader corpus 7,626
+- Meaning And Logos: theologians 199 | broader corpus 6,195
+- Moral Response: theologians 154 | broader corpus 2,530
+- Worship And Community: theologians 350 | broader corpus 1,671
+- Transformation: theologians 933 | broader corpus 2,242
 
 Per-Source Findings
 -------------------
@@ -2725,6 +2725,17 @@ Meaning arc:
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (0)
 
+el_problema_del_mal_en_el_protestantismo_lutero_calvino_barth_moltmann_the_probl_8f7543174822.md
+------------------------------------------------------------------------------------------------
+Words: 226
+Strongest era signal: Modern (6)
+Strongest concept signal: Theodicy And Suffering (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Creation And Order (0)
+- Middle: Desire And Longing (1)
+- Ending: Creation And Order (0)
+
 elisha_and_balaam_the_enabling_and_disabling_of_discernment_04332c20487b.md
 ---------------------------------------------------------------------------
 Words: 141
@@ -2788,6 +2799,17 @@ Strongest concept signal: Christology (1)
 Meaning confidence: word-level signal only
 Meaning arc:
 - Opening: Desire And Longing (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+
+english_translation_of_book_of_the_holy_trinity_bfda9cb582bd.md
+---------------------------------------------------------------
+Words: 139
+Strongest era signal: Patristic (0)
+Strongest concept signal: Trinity (2)
+Meaning confidence: thin meaning signal
+Meaning arc:
+- Opening: Creation And Order (1)
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (0)
 
@@ -3692,6 +3714,17 @@ Meaning arc:
 - Opening: Creation And Order (1)
 - Middle: Creation And Order (0)
 - Ending: Creation And Order (1)
+
+henry_edward_manning_and_the_teaching_office_of_the_church_33ebeb269801.md
+--------------------------------------------------------------------------
+Words: 137
+Strongest era signal: Patristic (0)
+Strongest concept signal: Trinity (1)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
 
 hiv_aids_and_the_bible_in_tanzania_a_contextual_re_reading_of_2_samuel_13_1_14_3_b20be2645c55.md
 ------------------------------------------------------------------------------------------------

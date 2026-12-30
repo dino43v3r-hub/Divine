@@ -13,14 +13,14 @@ Father creates and sustains order; Son/Logos reveals meaning and redeems disorde
 
 Test Overview
 -------------
-Test documents analyzed: 285
-Test words analyzed: 43,156
+Test documents analyzed: 288
+Test words analyzed: 43,598
 
 Pressure Types
 --------------
-- Science Guardrail: 575
-- Suffering Without Resolution: 482
-- Counterexample Pressure: 280
+- Science Guardrail: 581
+- Suffering Without Resolution: 487
+- Counterexample Pressure: 283
 - Injustice And Corruption: 71
 - Practical Case Study: 39
 - Disconfirming Failure Condition: 38
@@ -30,20 +30,20 @@ Pressure Types
 
 Source Quality Markers
 ----------------------
-- Scholarly Or Scientific Source: 618
-- Primary Or Classical Source: 262
+- Scholarly Or Scientific Source: 624
+- Primary Or Classical Source: 265
 - Practical Lived Source: 119
 - Speculative Source: 3
 
 Confidence Results
 ------------------
-- needs deeper review but still plausible: 163
-- resilient under pressure: 122
+- needs deeper review but still plausible: 164
+- resilient under pressure: 124
 
 Hold Assessment
 ---------------
-- not enough friction to judge hold: 161
-- pressure present but hold question is underdeveloped: 113
+- not enough friction to judge hold: 162
+- pressure present but hold question is underdeveloped: 115
 - provisionally holds; needs stronger review: 8
 - does not hold yet under this friction: 2
 - holds under added friction: 1
@@ -52,28 +52,28 @@ Trinitarian Test Lens
 ---------------------
 Test-set signal: moderate Trinitarian signal
 Research-corpus signal: strong Trinitarian signal
-- Father: test set 1,413 | research corpus 8,556
-- Son: test set 42 | research corpus 6,829
-- Holy Spirit: test set 52 | research corpus 1,853
+- Father: test set 1,428 | research corpus 8,589
+- Son: test set 42 | research corpus 6,825
+- Holy Spirit: test set 52 | research corpus 1,854
 
 Layer Pressure Comparison
 -------------------------
-- Physical Order: test set 59 | research corpus 2,704
-- Mathematical Structure: test set 19 | research corpus 659
-- Mathematical Theophany: test set 668 | research corpus 1,339
-- Quantum Probability: test set 25 | research corpus 178
-- Life And Consciousness: test set 842 | research corpus 7,585
-- Meaning And Logos: test set 49 | research corpus 6,187
-- Moral Response: test set 56 | research corpus 2,532
-- Worship And Community: test set 137 | research corpus 1,662
-- Transformation: test set 70 | research corpus 2,239
+- Physical Order: test set 59 | research corpus 2,702
+- Mathematical Structure: test set 19 | research corpus 661
+- Mathematical Theophany: test set 674 | research corpus 1,336
+- Quantum Probability: test set 25 | research corpus 187
+- Life And Consciousness: test set 852 | research corpus 7,626
+- Meaning And Logos: test set 49 | research corpus 6,195
+- Moral Response: test set 56 | research corpus 2,530
+- Worship And Community: test set 137 | research corpus 1,671
+- Transformation: test set 70 | research corpus 2,242
 
 Meaning Contexts Under Pressure
 --------------------------------
-- Creation And Order: 697
-- Desire And Longing: 303
+- Creation And Order: 703
+- Desire And Longing: 306
+- Alienation And Lament: 108
 - Communal Practice: 108
-- Alienation And Lament: 107
 - Transformation And Hope: 87
 - Moral Confrontation: 52
 
@@ -1694,6 +1694,26 @@ Recommendations:
 - Name explicit failure conditions so the pattern can be revised or rejected.
 - Add rival natural, psychological, social, or comparative explanations.
 
+lament_and_spiritual_resilience_in_the_book_of_job_a_trauma_theological_reading_353b617c93e4.md
+-----------------------------------------------------------------------------------------------
+Words: 151
+Meaning confidence: plausible meaning pattern
+Test confidence: resilient under pressure
+Hold assessment: pressure present but hold question is underdeveloped
+Pressure signals:
+- Suffering Without Resolution: 2
+- Science Guardrail: 2
+- Counterexample Pressure: 1
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
 learning_to_lament_billie_eilish_trauma_theology_and_the_pastoral_imagination_c9ccec46d09f.md
 ---------------------------------------------------------------------------------------------
 Words: 145
@@ -2438,6 +2458,26 @@ Recommendations:
 trauma_memory_and_spiritual_care_pastoral_psychological_perspectives_on_collecti_1d47ffc1ca94.md
 ------------------------------------------------------------------------------------------------
 Words: 151
+Meaning confidence: thin meaning signal
+Test confidence: resilient under pressure
+Hold assessment: pressure present but hold question is underdeveloped
+Pressure signals:
+- Suffering Without Resolution: 2
+- Science Guardrail: 2
+- Counterexample Pressure: 1
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
+ukrainian_women_s_resilience_and_resistance_through_the_lens_of_marian_trauma_th_82b17176ab84.md
+------------------------------------------------------------------------------------------------
+Words: 146
 Meaning confidence: thin meaning signal
 Test confidence: resilient under pressure
 Hold assessment: pressure present but hold question is underdeveloped
@@ -3347,6 +3387,26 @@ Pressure signals:
 Meaning arc:
 - Opening: Creation And Order (2)
 - Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
+daughters_of_jerusalem_weep_with_us_lamentations_and_the_communal_liturgy_of_bla_6c89eb20c4fd.md
+------------------------------------------------------------------------------------------------
+Words: 145
+Meaning confidence: thin meaning signal
+Test confidence: needs deeper review but still plausible
+Hold assessment: not enough friction to judge hold
+Pressure signals:
+- Science Guardrail: 2
+- Counterexample Pressure: 1
+- Suffering Without Resolution: 1
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Desire And Longing (1)
 - Ending: Creation And Order (0)
 Recommendations:
 - Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.

@@ -12,7 +12,7 @@ Overview
 --------
 Lyric documents analyzed: 13
 Total lyric words analyzed: 794
-Religious research documents used for comparison: 934
+Religious research documents used for comparison: 940
 
 Strongest Lyric Motifs
 ---------------------
@@ -62,34 +62,34 @@ Meaning Guardrails
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: lyrics 12 | religious corpus 2,704
-- Mathematical Structure: lyrics 2 | religious corpus 659
-- Mathematical Theophany: lyrics 7 | religious corpus 1,339
-- Quantum Probability: lyrics 0 | religious corpus 178
-- Life And Consciousness: lyrics 38 | religious corpus 7,585
-- Meaning And Logos: lyrics 47 | religious corpus 6,187
-- Moral Response: lyrics 62 | religious corpus 2,532
-- Worship And Community: lyrics 62 | religious corpus 1,662
-- Transformation: lyrics 57 | religious corpus 2,239
+- Physical Order: lyrics 12 | religious corpus 2,702
+- Mathematical Structure: lyrics 2 | religious corpus 661
+- Mathematical Theophany: lyrics 7 | religious corpus 1,336
+- Quantum Probability: lyrics 0 | religious corpus 187
+- Life And Consciousness: lyrics 38 | religious corpus 7,626
+- Meaning And Logos: lyrics 47 | religious corpus 6,195
+- Moral Response: lyrics 62 | religious corpus 2,530
+- Worship And Community: lyrics 62 | religious corpus 1,671
+- Transformation: lyrics 57 | religious corpus 2,242
 
 Shared Theme Signals
 --------------------
-- God and Divine Attributes: lyrics 12 | religious corpus 25,455
-- Faith and Trust: lyrics 8 | religious corpus 3,745
-- Jesus and Christology: lyrics 1 | religious corpus 5,562
+- God and Divine Attributes: lyrics 12 | religious corpus 25,461
+- Faith and Trust: lyrics 8 | religious corpus 3,780
+- Jesus and Christology: lyrics 1 | religious corpus 5,559
 - Holy Spirit and Pneumatology: lyrics 4 | religious corpus 998
-- Creation and Order: lyrics 11 | religious corpus 6,124
-- Moral Transformation: lyrics 11 | religious corpus 3,181
-- Theology and Logos: lyrics 8 | religious corpus 6,315
-- Spirituality and Worship: lyrics 8 | religious corpus 1,948
-- Biology and Neuroscience: lyrics 0 | religious corpus 130
+- Creation and Order: lyrics 11 | religious corpus 6,132
+- Moral Transformation: lyrics 11 | religious corpus 3,182
+- Theology and Logos: lyrics 8 | religious corpus 6,321
+- Spirituality and Worship: lyrics 8 | religious corpus 1,944
+- Biology and Neuroscience: lyrics 0 | religious corpus 131
 - Physics and Natural Law: lyrics 4 | religious corpus 3,107
 - Mathematics and Intelligibility: lyrics 6 | religious corpus 1,185
-- Mathematical Theophany: lyrics 7 | religious corpus 978
-- Quantum Physics and Uncertainty: lyrics 0 | religious corpus 142
-- Anthropology and Culture: lyrics 0 | religious corpus 3,367
-- AI and Pattern Recognition: lyrics 17 | religious corpus 828
-- Philosophy and Meaning: lyrics 0 | religious corpus 3,354
+- Mathematical Theophany: lyrics 7 | religious corpus 974
+- Quantum Physics and Uncertainty: lyrics 0 | religious corpus 150
+- Anthropology and Culture: lyrics 0 | religious corpus 3,409
+- AI and Pattern Recognition: lyrics 17 | religious corpus 817
+- Philosophy and Meaning: lyrics 0 | religious corpus 3,355
 
 Most Aligned Lyric Files
 ------------------------
