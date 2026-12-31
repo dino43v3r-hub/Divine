@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-31",
+  "generated_at_utc": "2026-12-31T20:56:25Z",
+  "reader_role": "priest",
+  "lens": "faithful response",
+  "theologian": "Augustine",
+  "pattern_name": "Trinity-As-Behavior Pattern",
+  "public_final_claim_count": 0,
+  "candidate_reference_count": 45,
+  "review_queue_count": 1030,
+  "strongest_routed_lane": "deep_sources",
+  "strongest_routed_lane_count": 23,
+  "freshness_status": "2026-12-31 20:55 UTC",
+  "source_digest_date": "2026-12-31"
+}

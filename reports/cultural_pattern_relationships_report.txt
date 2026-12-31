@@ -9,23 +9,23 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Cultural documents analyzed: 1,019
-Total cultural words analyzed: 156,899
+Cultural documents analyzed: 1,021
+Total cultural words analyzed: 157,188
 
 Cultural Domains
 ----------------
-- Science And Discovery: 2,145
+- Science And Discovery: 2,149
 - Politics And Justice: 1,321
-- History And Memory: 838
+- History And Memory: 840
 - Technology And AI: 634
-- Psychology And Human Behavior: 419
+- Psychology And Human Behavior: 421
 - Family And Community: 219
 - Health And Suffering: 217
 - Art And Beauty: 209
 - Global Text Traditions: 173
 - Economics And Work: 121
 - World Languages: 115
-- Education And Formation: 96
+- Education And Formation: 97
 - Visual Art And Iconography: 82
 - Ecology And Creation Care: 57
 - Biblical Greek And Hebrew: 3
@@ -33,13 +33,13 @@ Cultural Domains
 Trinitarian Lens
 ----------------
 Signal: thin but complete Trinitarian signal
-- Father: 5,150
+- Father: 5,160
 - Son: 62
 - Holy Spirit: 5
 
 Meaning Guardrails
 ------------------
-- Desire And Longing: 1,109
+- Desire And Longing: 1,111
 - Moral Confrontation: 694
 - Creation And Order: 184
 - Transformation And Hope: 160
@@ -48,15 +48,15 @@ Meaning Guardrails
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: cultural inputs 2,265 | religious/science corpus 2,702
-- Mathematical Structure: cultural inputs 2,797 | religious/science corpus 661
-- Mathematical Theophany: cultural inputs 60 | religious/science corpus 1,336
-- Quantum Probability: cultural inputs 6 | religious/science corpus 187
-- Life And Consciousness: cultural inputs 3,147 | religious/science corpus 7,626
-- Meaning And Logos: cultural inputs 3,723 | religious/science corpus 6,195
-- Moral Response: cultural inputs 4,368 | religious/science corpus 2,530
-- Worship And Community: cultural inputs 2,341 | religious/science corpus 1,671
-- Transformation: cultural inputs 2,010 | religious/science corpus 2,242
+- Physical Order: cultural inputs 2,269 | religious/science corpus 2,703
+- Mathematical Structure: cultural inputs 2,801 | religious/science corpus 663
+- Mathematical Theophany: cultural inputs 60 | religious/science corpus 1,329
+- Quantum Probability: cultural inputs 6 | religious/science corpus 188
+- Life And Consciousness: cultural inputs 3,153 | religious/science corpus 7,598
+- Meaning And Logos: cultural inputs 3,730 | religious/science corpus 6,170
+- Moral Response: cultural inputs 4,372 | religious/science corpus 2,532
+- Worship And Community: cultural inputs 2,341 | religious/science corpus 1,661
+- Transformation: cultural inputs 2,015 | religious/science corpus 2,229
 
 Per-Domain Findings
 -------------------
@@ -15426,6 +15426,29 @@ Practical domain applications:
 - Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
 - Use translation carefully: compare semantic range, metaphor, grammar, and cultural context before turning a word match into a conclusion.
 
+cultural_practices_of_the_dungoanon_manobo_and_their_values_towards_education_04a16125e4d8.md
+---------------------------------------------------------------------------------------------
+Words: 145
+Strongest cultural domain: Science And Discovery (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Meaning And Logos: 4
+- Life And Consciousness: 3
+- Transformation: 3
+- Physical Order: 2
+- Mathematical Structure: 2
+- Moral Response: 2
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Treat learning as formation, not just information: knowledge should shape wisdom, character, and service.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+
 culture_tolerance_and_gender_0a5fa9f806f6.md
 --------------------------------------------
 Words: 139
@@ -19378,6 +19401,29 @@ Practical domain applications:
 ethnobotanical_study_of_medicinal_plants_used_by_ribeirinhos_in_the_north_aragua_c1cb1bf1e989.md
 ------------------------------------------------------------------------------------------------
 Words: 149
+Strongest cultural domain: Science And Discovery (2)
+Meaning confidence: word-level signal only
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Layer interpretation:
+- Life And Consciousness: 3
+- Meaning And Logos: 3
+- Physical Order: 2
+- Mathematical Structure: 2
+- Moral Response: 2
+- Transformation: 2
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+Practical domain applications:
+- Use science as disciplined wonder: observe order carefully while staying humble about what the evidence can and cannot claim.
+- Place patterns in time: test whether a pattern survives historical complexity, conflict, reform, memory, and unintended consequences.
+- Use psychology to examine perception, attachment, habit, trauma, desire, and change without reducing faith to mental process.
+
+explorations_in_the_anthropology_of_religion_essays_in_honour_of_jan_van_baal_656005e2df18.md
+---------------------------------------------------------------------------------------------
+Words: 144
 Strongest cultural domain: Science And Discovery (2)
 Meaning confidence: word-level signal only
 Meaning arc:

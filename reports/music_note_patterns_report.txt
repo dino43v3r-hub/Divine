@@ -10,9 +10,9 @@ Trinitarian guardrail: Father, Son, and Holy Spirit are distinct persons, not in
 
 Overview
 --------
-Music-note files analyzed: 344
-Note/chord events analyzed: 653
-Individual notes analyzed: 687
+Music-note files analyzed: 347
+Note/chord events analyzed: 656
+Individual notes analyzed: 690
 Intervals analyzed: 363
 Consonance ratio: 81.82%
 Tension ratio: 18.18%
@@ -43,37 +43,37 @@ Science And Math Relationships
 Trinitarian Lens
 ----------------
 Signal: partial Trinitarian signal
-- Father: 1,748
+- Father: 1,763
 - Son: 4
 - Holy Spirit: 0
 
 Meaning Guardrails
 ------------------
-- Desire And Longing: 383
+- Desire And Longing: 386
 - Creation And Order: 106
-- Communal Practice: 19
+- Communal Practice: 20
 - Transformation And Hope: 16
 - Alienation And Lament: 3
 
 Shared Divine-Pattern Layers
 ----------------------------
-- Physical Order: music notes 363 | religious/science corpus 2,702
-- Mathematical Structure: music notes 589 | religious/science corpus 661
-- Mathematical Theophany: music notes 0 | religious/science corpus 1,336
-- Quantum Probability: music notes 0 | religious/science corpus 187
-- Life And Consciousness: music notes 0 | religious/science corpus 7,626
-- Meaning And Logos: music notes 216 | religious/science corpus 6,195
-- Moral Response: music notes 0 | religious/science corpus 2,530
-- Worship And Community: music notes 16 | religious/science corpus 1,671
-- Transformation: music notes 66 | religious/science corpus 2,242
+- Physical Order: music notes 363 | religious/science corpus 2,703
+- Mathematical Structure: music notes 589 | religious/science corpus 663
+- Mathematical Theophany: music notes 0 | religious/science corpus 1,329
+- Quantum Probability: music notes 0 | religious/science corpus 188
+- Life And Consciousness: music notes 0 | religious/science corpus 7,598
+- Meaning And Logos: music notes 216 | religious/science corpus 6,170
+- Moral Response: music notes 0 | religious/science corpus 2,532
+- Worship And Community: music notes 16 | religious/science corpus 1,661
+- Transformation: music notes 66 | religious/science corpus 2,229
 
 Relevant Research Domains
 -------------------------
 - Philosophy Of Mathematics: corpus signal 573
-- Physics And Quantum Mechanics: corpus signal 1,458
+- Physics And Quantum Mechanics: corpus signal 1,459
 - Philosophy Of Science: corpus signal 2,889
-- Cognitive Science: corpus signal 1,061
-- Anthropology And Psychology Of Worship: corpus signal 899
+- Cognitive Science: corpus signal 1,057
+- Anthropology And Psychology Of Worship: corpus signal 878
 
 Per-Composition Findings
 ------------------------
@@ -1901,6 +1901,27 @@ Layer interpretation:
 - Mathematical Structure: 1
 - Physical Order: 1
 - Meaning And Logos: 1
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+
+14_carsten_nicolai_s_art_of_disturbance_sound_science_and_interference_0e64be8e9e82.md
+--------------------------------------------------------------------------------------
+Events: 1
+Notes: 1
+Chord events: 0
+Melodic intervals: 0
+Harmonic intervals: 0
+Consonant intervals: 0
+Tension intervals: 0
+Return motifs: 0
+Meaning confidence: word-level signal only
+Most common intervals:
+- No intervals detected.
+Layer interpretation:
 Meaning arc:
 - Opening: Desire And Longing (1)
 - Middle: Creation And Order (0)
@@ -6008,6 +6029,27 @@ Practical theology applications:
 - Make room for honest lament: name grief without rushing to easy answers, especially in counseling, prayer, music, and community care.
 - Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
 
+perception_of_dissonance_in_time_varying_technical_sounds_71079377d7d1.md
+-------------------------------------------------------------------------
+Events: 1
+Notes: 1
+Chord events: 0
+Melodic intervals: 0
+Harmonic intervals: 0
+Consonant intervals: 0
+Tension intervals: 0
+Return motifs: 0
+Meaning confidence: word-level signal only
+Most common intervals:
+- No intervals detected.
+Layer interpretation:
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+
 perception_of_musical_tension_for_nontonal_orchestral_timbres_and_its_relation_t_fb49739010ee.md
 ------------------------------------------------------------------------------------------------
 Events: 1
@@ -7171,6 +7213,28 @@ Meaning arc:
 - Ending: Creation And Order (0)
 Practical theology applications:
 - Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+
+the_nature_of_music_original_harmony_in_one_voice_fbb08fac760b.md
+-----------------------------------------------------------------
+Events: 1
+Notes: 1
+Chord events: 0
+Melodic intervals: 0
+Harmonic intervals: 0
+Consonant intervals: 0
+Tension intervals: 0
+Return motifs: 0
+Meaning confidence: thin meaning signal
+Most common intervals:
+- No intervals detected.
+Layer interpretation:
+Meaning arc:
+- Opening: Desire And Longing (1)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Practical theology applications:
+- Discern desire: ask what loves are shaping the person, family, church, or culture, and whether those loves are ordered toward life.
+- Turn belief into embodied habit: worship, service, shared meals, reconciliation, and repeated practices that form character.
 
 the_neural_basis_of_pitch_and_harmony_in_the_auditory_system_5e43b3dd9792.md
 ----------------------------------------------------------------------------
