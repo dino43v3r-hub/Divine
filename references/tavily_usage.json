@@ -7343,6 +7343,42 @@
         }
       ],
       "searches_used": 5
+    },
+    "2027-01-02": {
+      "credits_used": 5,
+      "queries": [
+        {
+          "credits_used": 1,
+          "query": "AI ethics human dignity theology technology",
+          "searched_at": "2027-01-02T19:17:46.868817+00:00",
+          "tag": "technology_ethics"
+        },
+        {
+          "credits_used": 1,
+          "query": "technology ethics human dignity community",
+          "searched_at": "2027-01-02T19:17:52.912219+00:00",
+          "tag": "technology_ethics"
+        },
+        {
+          "credits_used": 1,
+          "query": "Athanasius Trinity Augustine Trinity Aquinas grace Luther theology Calvin church Barth revelation Bonhoeffer discipleship Moltmann hope",
+          "searched_at": "2027-01-02T19:18:00.505835+00:00",
+          "tag": "theologians_cross_era"
+        },
+        {
+          "credits_used": 1,
+          "query": "patristic medieval reformation modern contemporary theologians Trinity creation Christology pneumatology",
+          "searched_at": "2027-01-02T19:18:06.684847+00:00",
+          "tag": "theologians_cross_era"
+        },
+        {
+          "credits_used": 1,
+          "query": "Irenaeus Athanasius Augustine Aquinas Luther Calvin Barth Bonhoeffer Moltmann theology",
+          "searched_at": "2027-01-02T19:18:13.042613+00:00",
+          "tag": "theologians_cross_era"
+        }
+      ],
+      "searches_used": 5
     }
   }
 }

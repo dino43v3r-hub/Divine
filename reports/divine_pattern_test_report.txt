@@ -13,14 +13,14 @@ Father creates and sustains order; Son/Logos reveals meaning and redeems disorde
 
 Test Overview
 -------------
-Test documents analyzed: 292
-Test words analyzed: 44,194
+Test documents analyzed: 293
+Test words analyzed: 44,337
 
 Pressure Types
 --------------
-- Science Guardrail: 589
-- Suffering Without Resolution: 494
-- Counterexample Pressure: 287
+- Science Guardrail: 591
+- Suffering Without Resolution: 495
+- Counterexample Pressure: 288
 - Injustice And Corruption: 71
 - Practical Case Study: 39
 - Disconfirming Failure Condition: 38
@@ -30,19 +30,19 @@ Pressure Types
 
 Source Quality Markers
 ----------------------
-- Scholarly Or Scientific Source: 632
-- Primary Or Classical Source: 269
-- Practical Lived Source: 120
+- Scholarly Or Scientific Source: 634
+- Primary Or Classical Source: 270
+- Practical Lived Source: 121
 - Speculative Source: 3
 
 Confidence Results
 ------------------
-- needs deeper review but still plausible: 166
+- needs deeper review but still plausible: 167
 - resilient under pressure: 126
 
 Hold Assessment
 ---------------
-- not enough friction to judge hold: 164
+- not enough friction to judge hold: 165
 - pressure present but hold question is underdeveloped: 117
 - provisionally holds; needs stronger review: 8
 - does not hold yet under this friction: 2
@@ -52,26 +52,26 @@ Trinitarian Test Lens
 ---------------------
 Test-set signal: moderate Trinitarian signal
 Research-corpus signal: strong Trinitarian signal
-- Father: test set 1,448 | research corpus 8,596
-- Son: test set 43 | research corpus 6,830
-- Holy Spirit: test set 52 | research corpus 1,854
+- Father: test set 1,453 | research corpus 8,638
+- Son: test set 43 | research corpus 6,832
+- Holy Spirit: test set 52 | research corpus 1,862
 
 Layer Pressure Comparison
 -------------------------
-- Physical Order: test set 59 | research corpus 2,703
-- Mathematical Structure: test set 19 | research corpus 663
-- Mathematical Theophany: test set 682 | research corpus 1,329
-- Quantum Probability: test set 25 | research corpus 188
-- Life And Consciousness: test set 865 | research corpus 7,598
-- Meaning And Logos: test set 49 | research corpus 6,170
-- Moral Response: test set 56 | research corpus 2,532
-- Worship And Community: test set 138 | research corpus 1,661
-- Transformation: test set 70 | research corpus 2,229
+- Physical Order: test set 59 | research corpus 2,708
+- Mathematical Structure: test set 19 | research corpus 659
+- Mathematical Theophany: test set 684 | research corpus 1,324
+- Quantum Probability: test set 25 | research corpus 195
+- Life And Consciousness: test set 868 | research corpus 7,609
+- Meaning And Logos: test set 49 | research corpus 6,173
+- Moral Response: test set 56 | research corpus 2,515
+- Worship And Community: test set 138 | research corpus 1,675
+- Transformation: test set 70 | research corpus 2,235
 
 Meaning Contexts Under Pressure
 --------------------------------
-- Creation And Order: 711
-- Desire And Longing: 310
+- Creation And Order: 713
+- Desire And Longing: 311
 - Alienation And Lament: 108
 - Communal Practice: 108
 - Transformation And Hope: 87
@@ -2758,6 +2758,26 @@ a_neo_free_methodism_shadow_work_as_a_model_for_racial_justice_21ddaa0a0c2b.md
 ------------------------------------------------------------------------------
 Words: 143
 Meaning confidence: plausible meaning pattern
+Test confidence: needs deeper review but still plausible
+Hold assessment: not enough friction to judge hold
+Pressure signals:
+- Science Guardrail: 2
+- Counterexample Pressure: 1
+- Suffering Without Resolution: 1
+Meaning arc:
+- Opening: Creation And Order (2)
+- Middle: Creation And Order (0)
+- Ending: Creation And Order (0)
+Recommendations:
+- Add non-Christian and secular comparison sources to identify what is uniquely Trinitarian.
+- Add concrete daily-life case studies so the pattern can be used, not just admired.
+- Name explicit failure conditions so the pattern can be revised or rejected.
+- Add rival natural, psychological, social, or comparative explanations.
+
+a_pastoral_theology_of_congregational_care_and_leadership_nurturing_emergence_feabd9c9a961.md
+---------------------------------------------------------------------------------------------
+Words: 143
+Meaning confidence: thin meaning signal
 Test confidence: needs deeper review but still plausible
 Hold assessment: not enough friction to judge hold
 Pressure signals:

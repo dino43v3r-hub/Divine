@@ -18,48 +18,48 @@ Required source types:
 - Scripture/Theology: present (74)
 - Pastoral/Clinical: present (24)
 - Lived Case: present (13)
-- Counterargument: present (494)
+- Counterargument: present (500)
 
 Quantum And Science Claims
 --------------------------
 Status: source-supported
-Area signal: 1,313
+Area signal: 1,336
 Guardrail: Do not use quantum physics as vague proof of God. Keep science claims tied to evidence, scope, and qualified sources.
 Required source types:
-- Physicist/Primary Science: present (98)
-- Peer-Reviewed/Academic: present (1,188)
-- Philosophy Of Science: present (222)
-- Counterargument: present (494)
+- Physicist/Primary Science: present (99)
+- Peer-Reviewed/Academic: present (1,207)
+- Philosophy Of Science: present (224)
+- Counterargument: present (500)
 
 Mathematics Statistics And Logic
 --------------------------------
 Status: source-supported
-Area signal: 205
+Area signal: 207
 Guardrail: Do not treat repeated patterns, analogies, or mathematical beauty as proof. Check validity, statistical inference, base rates, and alternative explanations.
 Required source types:
 - Mathematics/Logic: present (69)
 - Statistics/Inference: present (37)
-- Peer-Reviewed/Academic: present (1,188)
-- Counterargument: present (494)
+- Peer-Reviewed/Academic: present (1,207)
+- Counterargument: present (500)
 
 Mathematical Theophany And Beauty
 ---------------------------------
 Status: source-supported
-Area signal: 555
+Area signal: 561
 Guardrail: Treat mathematical order and beauty as possible signs, not proof. Strengthen the analysis by naming naturalistic, Platonist, constructivist, cognitive, cultural, and aesthetic alternatives.
 Required source types:
 - Scripture/Theology: present (74)
 - Mathematics/Logic: present (69)
 - Aesthetics/Beauty: present (24)
 - Alternative Interpretation: present (18)
-- Counterargument: present (494)
+- Counterargument: present (500)
 
 All Source-Type Signals
 -----------------------
-- Peer-Reviewed/Academic: 1,188
-- Counterargument: 494
-- Philosophy Of Science: 222
-- Physicist/Primary Science: 98
+- Peer-Reviewed/Academic: 1,207
+- Counterargument: 500
+- Philosophy Of Science: 224
+- Physicist/Primary Science: 99
 - Scripture/Theology: 74
 - Mathematics/Logic: 69
 - Statistics/Inference: 37
@@ -80,15 +80,15 @@ Math / Statistics / Logic Congruence Filters
   Rule: Mathematical proof applies inside formal systems; it cannot be transferred directly into theology without philosophical argument.
 - Theophany Interpretation Filter: active (54)
   Rule: Mathematical order, symmetry, logic, infinity, and beauty may be explored as secondary creaturely signs only under Christ and Scripture, and only after contrasting non-theistic, Platonist, constructivist, cognitive, and cultural explanations are named.
-- Physics Scale Filter: active (945)
+- Physics Scale Filter: active (963)
   Rule: Do not move from quantum, cosmic, or thermodynamic claims to daily spiritual claims without a justified bridge.
-- Causality Filter: active (32)
+- Causality Filter: active (33)
   Rule: Distinguish causation, correlation, compatibility, analogy, and theological interpretation.
 
 Quality And Risk Markers
 ------------------------
-- Scholarly Or Scientific Source: 1,047
-- Primary Or Classical Source: 461
+- Scholarly Or Scientific Source: 1,062
+- Primary Or Classical Source: 467
 - Practical Lived Source: 17
 - Speculative Source: 11
 - Reviewed Cloud Reference: 3
@@ -452,6 +452,19 @@ Source types:
 Active congruence filters:
 - Physics Scale Filter
 
+a_study_on_evaluating_the_quality_of_interdisciplinary_mathematics_teaching_in_s_c10c87679e0b.md
+------------------------------------------------------------------------------------------------
+Words: 215
+Area scores:
+- Quantum And Science Claims: partially sourced (2)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Peer-Reviewed/Academic: 6
+- Counterargument: 1
+- Physicist/Primary Science: 1
+Active congruence filters:
+- Physics Scale Filter
+
 a_suggested_answer_to_wallstrom_s_criticism_zitterbewegung_stochastic_mechanics_537da379e5b0.md
 -----------------------------------------------------------------------------------------------
 Words: 143
@@ -757,6 +770,19 @@ Source types:
 - Peer-Reviewed/Academic: 1
 Active congruence filters:
 - Physics Scale Filter
+
+between_possibility_and_actuality_a_quantum_phenomenological_account_of_selfhood_dd20320688ce.md
+------------------------------------------------------------------------------------------------
+Words: 203
+Area scores:
+- Quantum And Science Claims: under-sourced (9)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Peer-Reviewed/Academic: 2
+- Counterargument: 1
+Active congruence filters:
+- Physics Scale Filter
+- Causality Filter
 
 beyond_objectivity_the_quantum_shift_in_science_s_understanding_philosophy_insti_00d3a697ef36.md
 ------------------------------------------------------------------------------------------------
@@ -1403,6 +1429,18 @@ Source types:
 Active congruence filters:
 - Physics Scale Filter
 
+emergent_quantum_mechanics_9a0576dd003a.md
+------------------------------------------
+Words: 139
+Area scores:
+- Quantum And Science Claims: under-sourced (2)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Peer-Reviewed/Academic: 3
+- Counterargument: 1
+Active congruence filters:
+- Physics Scale Filter
+
 emergent_time_and_time_travel_in_quantum_physics_1f3afd322f30.md
 ----------------------------------------------------------------
 Words: 142
@@ -1932,6 +1970,20 @@ hiof_p_ii_not_probability_paper_v_determinism_is_not_probability_4b0cdd3dd754.md
 Words: 142
 Area scores:
 - Quantum And Science Claims: partially sourced (3)
+- Mathematics Statistics And Logic: under-sourced (2)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Peer-Reviewed/Academic: 3
+- Philosophy Of Science: 2
+- Counterargument: 1
+Active congruence filters:
+- Physics Scale Filter
+
+hiof_probability_paper_0_why_probability_keeps_haunting_physics_42182fb59895.md
+-------------------------------------------------------------------------------
+Words: 144
+Area scores:
+- Quantum And Science Claims: partially sourced (4)
 - Mathematics Statistics And Logic: under-sourced (2)
 - Mathematical Theophany And Beauty: under-sourced (1)
 Source types:
@@ -3888,6 +3940,18 @@ Active congruence filters:
 - Statistical Inference Filter
 - Physics Scale Filter
 
+quantum_mechanics_at_the_address_schr_dinger_at_the_quantum_address_quantum_mech_b19c125eaa3d.md
+------------------------------------------------------------------------------------------------
+Words: 147
+Area scores:
+- Quantum And Science Claims: under-sourced (4)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Peer-Reviewed/Academic: 3
+- Counterargument: 1
+Active congruence filters:
+- Physics Scale Filter
+
 quantum_mechanics_for_thinkers_db81bce00b3d.md
 ----------------------------------------------
 Words: 137
@@ -4309,6 +4373,18 @@ Source types:
 - Physicist/Primary Science: 1
 - Peer-Reviewed/Academic: 1
 - Philosophy Of Science: 1
+Active congruence filters:
+- Physics Scale Filter
+
+quantum_universe_and_its_elusive_classicality_949ae2479502.md
+-------------------------------------------------------------
+Words: 141
+Area scores:
+- Quantum And Science Claims: under-sourced (2)
+- Mathematical Theophany And Beauty: under-sourced (1)
+Source types:
+- Peer-Reviewed/Academic: 2
+- Counterargument: 1
 Active congruence filters:
 - Physics Scale Filter
 
